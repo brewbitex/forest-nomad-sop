@@ -94,6 +94,10 @@
     "uN": "fat cloves"
    },
    "short": {
+    "n": 8,
+    "u": "g"
+   },
+   "count": {
     "n": 2,
     "u": "clove",
     "uN": "cloves"
@@ -127,13 +131,18 @@
    },
    "s": null,
    "e": {
-    "n": 0.75,
-    "u": "cup",
-    "uN": "cups"
+    "n": 4,
+    "u": "whole tomato",
+    "uN": "whole tomatoes"
    },
    "short": {
     "n": 200,
     "u": "g"
+   },
+   "count": {
+    "n": 4,
+    "u": "whole tomato",
+    "uN": "whole tomatoes"
    }
   },
   {
@@ -144,12 +153,16 @@
    },
    "s": null,
    "e": {
-    "n": 20,
-    "u": "g each colour"
+    "n": 10,
+    "u": "dice each colour"
    },
    "short": {
     "n": 60,
     "u": "g"
+   },
+   "count": {
+    "n": 30,
+    "u": "dice"
    }
   },
   {
@@ -167,6 +180,11 @@
    "short": {
     "n": 50,
     "u": "g"
+   },
+   "count": {
+    "n": 6,
+    "u": "floret",
+    "uN": "florets"
    }
   },
   {
@@ -182,6 +200,10 @@
     "uN": "olives"
    },
    "short": {
+    "n": 15,
+    "u": "g"
+   },
+   "count": {
     "n": 6,
     "u": "olive",
     "uN": "olives"
@@ -380,14 +402,14 @@
     "d": "{penne} penne in. Timer = packet minus 1 min."
    },
    {
-    "d": "Cold pan: {oil} oil, {garlic} garlic, {chilli}. Med-low 2 min.",
+    "d": "Cold pan: {oil} oil, garlic {garlic}, {chilli}. Med-low 2 min.",
     "crit": "Pale gold. Never brown."
    },
    {
-    "d": "{peppers} peppers in. Med-high 2 min. Keep the bite."
+    "d": "Peppers {peppers} in. Med-high 2 min. Keep the bite."
    },
    {
-    "d": "{tomato} San Marzano, crushed by hand, + {saltSauce} salt. Simmer 6-8 min."
+    "d": "San Marzano {tomato}, crushed by hand, + {saltSauce} salt. Simmer 6-8 min."
    },
    {
     "d": "Taste. Sharp? {sugar} sugar."
@@ -469,14 +491,14 @@
     "d": "{penne} पेन्ने डालें। Timer = packet से 1 min कम।"
    },
    {
-    "d": "ठंडा pan: {oil} तेल, {garlic} लहसुन, {chilli}। धीमी-मध्यम 2 min।",
+    "d": "ठंडा pan: {oil} तेल, लहसुन {garlic}, {chilli}। धीमी-मध्यम 2 min।",
     "crit": "हल्का सुनहरा। भूरा कभी नहीं।"
    },
    {
-    "d": "{peppers} शिमला मिर्च। तेज़ आंच 2 min। कड़क रहे।"
+    "d": "शिमला मिर्च {peppers}। तेज़ आंच 2 min। कड़क रहे।"
    },
    {
-    "d": "{tomato} San Marzano हाथ से मसलकर + {saltSauce} नमक। 6-8 min पकाएं।"
+    "d": "San Marzano {tomato} हाथ से मसलकर + {saltSauce} नमक। 6-8 min पकाएं।"
    },
    {
     "d": "चखें। खट्टा लगे? {sugar} चीनी।"

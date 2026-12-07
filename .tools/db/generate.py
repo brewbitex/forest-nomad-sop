@@ -168,7 +168,11 @@ function amount(m) {{
 function resolve(text) {{
   return text.replace(/\\{{(\\w+)\\}}/g, function (_, id) {{
     var q = QTY[id];
-    return q ? amount(q.short || q.w) : '?';
+    if (!q) return '?';
+    var out = amount(q.short || q.w);
+    // a weight alone means nothing at a station: give the piece count too
+    if (q.count) out += ' (' + amount(q.count) + ')';
+    return out;
   }});
 }}
 

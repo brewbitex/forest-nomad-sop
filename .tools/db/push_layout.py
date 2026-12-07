@@ -34,9 +34,13 @@ def amount(m, portions):
 
 
 def resolve(text, qty, portions):
-    return re.sub(r"\{(\w+)\}",
-                  lambda mo: amount(qty[mo.group(1)].get("short") or qty[mo.group(1)]["w"], portions),
-                  text)
+    def one(mo):
+        q = qty[mo.group(1)]
+        out = amount(q.get("short") or q["w"], portions)
+        if q.get("count"):
+            out += f" ({amount(q['count'], portions)})"
+        return out
+    return re.sub(r"\{(\w+)\}", one, text)
 
 
 def lit(s):
