@@ -39,6 +39,36 @@ body { margin: 0; background: #ffffff; }
   box-shadow: inset 0 1px 0 rgba(255,255,255,.28), 0 3px 0 var(--edge);
 }
 .badge.ghost { background: #fff; color: #57534e; box-shadow: 0 0 0 1.5px #e7e5e4; }
+.portions {
+  display: inline-flex; align-items: center; gap: 3px;
+  padding: 3px; border-radius: 999px; background: #f5f4f1;
+  box-shadow: inset 0 0 0 1.5px #e7e5e4;
+}
+.pbtn {
+  min-width: 28px; height: 24px; padding: 0 9px; border: none; border-radius: 999px;
+  cursor: pointer; font-family: inherit; font-size: 13px; font-weight: 800;
+  background: transparent; color: #78716c;
+  transition: background 90ms ease, color 90ms ease;
+}
+.pbtn.on {
+  background: var(--deep); color: var(--on, #fff);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.28);
+}
+.plabel {
+  padding: 0 9px 0 5px; font-size: 11px; font-weight: 700;
+  letter-spacing: .04em; text-transform: uppercase; color: #78716c;
+}
+.scalenote {
+  flex: 0 0 auto; font-size: 12.5px; font-weight: 700; color: #7A5C00;
+  background: #FDF4D8; border: 1px solid #F0D78A; border-radius: 9px;
+  padding: 6px 12px;
+}
+.sheet .forwhat {
+  display: inline-block; margin: 0 0 10px; padding: 3px 11px; border-radius: 999px;
+  font-size: 12px; font-weight: 800; letter-spacing: .02em;
+  background: var(--deep); color: var(--on, #fff);
+}
+
 .measure, .lang {
   display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 15px;
   border-radius: 999px; cursor: pointer; border: none; font-family: inherit;
@@ -159,6 +189,10 @@ table.mise-t td.alt, table.mise-t td.eye { color: #57534e; }
   .lang { order: 1; height: 30px; padding: 0 13px; font-size: 12px; }
   .badge { order: 3; height: 22px; font-size: 10.5px; padding: 0 9px; }
   .measure { order: 3; margin-left: auto; height: 26px; font-size: 11.5px; padding: 0 12px; }
+  .portions { order: 3; padding: 2px; }
+  .pbtn { height: 22px; min-width: 24px; padding: 0 8px; font-size: 12px; }
+  .plabel { padding: 0 7px 0 4px; font-size: 9.5px; }
+  .scalenote { font-size: 11.5px; padding: 5px 10px; }
   .mstep { grid-template-columns: 22px 1fr; gap: 8px; padding: 4px 0 5px; }
   .mstep .n { width: 22px; height: 22px; font-size: 11.5px; border-radius: 7px; }
   .mstep p { font-size: 13.5px; line-height: 1.28; }

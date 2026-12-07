@@ -1,103 +1,524 @@
 {
-  "slug": "SOP_CF_Arrabbiata",
-  "en": {
-    "portion": "1 portion",
-    "time": "12 min",
-    "measureLabel": "Measurements",
-    "methodTitle": "Method",
-    "method": [
-      {"d": "Salt the water hard. 1 L + 10 g. Rolling boil."},
-      {"d": "Broccoli 60 sec. Lift out. Keep the water."},
-      {"d": "Penne in. Timer = packet minus 1 min."},
-      {"d": "Cold pan: oil, garlic, chilli. Med-low 2 min.", "crit": "Pale gold. Never brown."},
-      {"d": "Peppers in. Med-high 2 min. Keep the bite."},
-      {"d": "San Marzano, crushed by hand, + salt. Simmer 6-8 min."},
-      {"d": "Taste. Sharp? One pinch of sugar."},
-      {"d": "Fold in olives + broccoli. 1 min."},
-      {"d": "Drain 1 min early, save 60 ml water. Pasta + 40 ml into the pan. Toss hard 60-90 sec."},
-      {"d": "Off the heat: basil + 1 tsp oil. Toss once.", "crit": "Heat kills basil."},
-      {"d": "Warm bowl, twist it tall. Cheese, 2 basil leaves."}
-    ],
-    "watchTitle": "Non-negotiable",
-    "watch": [
-      "Garlic pale gold, never brown",
-      "Basil only off the heat",
-      "Sauce clings, no pool in the bowl",
-      "Penne with a bite"
-    ],
-    "pass": "Ticket 12 min",
-    "miseTitle": "Measurements",
-    "miseNote": "Three ways to measure the same thing. Use whichever you are quickest with.",
-    "cols": ["Item", "Weigh", "Spoon", "By eye"],
-    "mise": [
-      ["Penne, dry", "100 g", "—", "1 fistful"],
-      ["Water, for boiling", "1 litre", "—", "2 L pot, half"],
-      ["Salt, for the water", "10 g", "2 tsp", "1 small palmful"],
-      ["Olive oil", "20 ml", "1 1/2 tbsp", "coats the pan"],
-      ["Garlic, sliced thin", "8 g", "—", "2 fat cloves"],
-      ["Dried red chilli", "1 g", "1/2 tsp flakes", "1 whole, crushed"],
-      ["Canned San Marzano", "200 g", "—", "3/4 cup"],
-      ["Bell peppers, 3 colours", "60 g", "—", "20 g each, 2 cm dice"],
-      ["Broccoli", "50 g", "—", "5-6 small florets"],
-      ["Black olives, sliced", "15 g", "—", "6 olives"],
-      ["Salt, for the sauce", "2 g", "1/3 tsp", "2 pinches"],
-      ["Sugar, only if sharp", "1 g", "1/4 tsp", "1 pinch"],
-      ["Fresh basil", "2 g", "—", "6-8 leaves"],
-      ["Parmesan-style cheese", "10 g", "2 tbsp grated", "small handful"],
-      ["Pasta water, reserved", "60 ml", "4 tbsp", "half a teacup"]
-    ],
-    "equipTitle": "Kit",
-    "equipment": ["2 L pot", "24 cm saute pan", "Spider", "Scale", "Timer"],
-    "close": "Close"
+ "slug": "SOP_CF_Arrabbiata",
+ "scales": true,
+ "portions": [
+  1,
+  2,
+  3
+ ],
+ "qty": [
+  {
+   "id": "penne",
+   "w": {
+    "n": 100,
+    "u": "g"
+   },
+   "s": null,
+   "e": {
+    "n": 1,
+    "u": "fistful",
+    "uN": "fistfuls"
+   },
+   "short": {
+    "n": 100,
+    "u": "g"
+   }
   },
-  "hi": {
-    "portion": "1 portion",
-    "time": "12 min",
-    "measureLabel": "माप",
-    "methodTitle": "तरीका",
-    "method": [
-      {"d": "पानी में खूब नमक। 1 L + 10 g। तेज़ उबाल।"},
-      {"d": "ब्रोकली 60 sec। निकाल लें। पानी रखें।"},
-      {"d": "पेन्ने डालें। Timer = packet से 1 min कम।"},
-      {"d": "ठंडा pan: तेल, लहसुन, मिर्च। धीमी-मध्यम 2 min।", "crit": "हल्का सुनहरा। भूरा कभी नहीं।"},
-      {"d": "शिमला मिर्च। तेज़ आंच 2 min। कड़क रहे।"},
-      {"d": "San Marzano हाथ से मसलकर + नमक। 6-8 min पकाएं।"},
-      {"d": "चखें। खट्टा लगे? एक चुटकी चीनी।"},
-      {"d": "Olives + ब्रोकली मिलाएं। 1 min।"},
-      {"d": "1 min पहले छानें, 60 ml पानी रखें। पास्ता + 40 ml pan में। 60-90 sec तेज़ toss।"},
-      {"d": "आंच बंद: basil + 1 tsp तेल। एक बार toss।", "crit": "आंच basil मार देती है।"},
-      {"d": "गरम bowl, ऊंचा घुमाकर। Cheese, 2 basil पत्ते।"}
-    ],
-    "watchTitle": "इनमें छूट नहीं",
-    "watch": [
-      "लहसुन हल्का सुनहरा, भूरा कभी नहीं",
-      "Basil सिर्फ आंच बंद करके",
-      "Sauce चिपके, bowl में पानी नहीं",
-      "पेन्ने में हल्की कड़क"
-    ],
-    "pass": "Ticket 12 min",
-    "miseTitle": "माप",
-    "miseNote": "एक ही चीज़ नापने के तीन तरीके। जो आसान लगे वही लें।",
-    "cols": ["सामान", "तौलकर", "चम्मच से", "अंदाज़े से"],
-    "mise": [
-      ["पेन्ने, सूखा", "100 g", "—", "एक मुट्ठी"],
-      ["पानी, उबालने के लिए", "1 litre", "—", "2 L पतीला, आधा"],
-      ["नमक, पानी में", "10 g", "2 tsp", "एक छोटी हथेली"],
-      ["Olive oil", "20 ml", "1 1/2 tbsp", "pan की तली ढके"],
-      ["लहसुन, पतला कटा", "8 g", "—", "2 मोटी कलियाँ"],
-      ["सूखी लाल मिर्च", "1 g", "1/2 tsp flakes", "1 साबुत, कुटी"],
-      ["Canned San Marzano", "200 g", "—", "3/4 cup"],
-      ["शिमला मिर्च, 3 रंग", "60 g", "—", "हर रंग 20 g, 2 cm"],
-      ["ब्रोकली", "50 g", "—", "5-6 छोटे फूल"],
-      ["काले olives, कटे", "15 g", "—", "6 olives"],
-      ["नमक, sauce में", "2 g", "1/3 tsp", "2 चुटकी"],
-      ["चीनी, सिर्फ खट्टा हो तो", "1 g", "1/4 tsp", "1 चुटकी"],
-      ["ताज़ा basil", "2 g", "—", "6-8 पत्ते"],
-      ["Parmesan जैसा cheese", "10 g", "2 tbsp कद्दूकस", "छोटी मुट्ठी"],
-      ["Pasta का पानी, बचाकर", "60 ml", "4 tbsp", "आधी प्याली"]
-    ],
-    "equipTitle": "सामान",
-    "equipment": ["2 L पतीला", "24 cm saute pan", "Spider", "तराज़ू", "Timer"],
-    "close": "बंद करें"
+  {
+   "id": "water",
+   "w": {
+    "n": 1,
+    "u": "litre",
+    "uN": "litres"
+   },
+   "s": null,
+   "e": {
+    "n": 1,
+    "u": "litre jug",
+    "uN": "litre jugs"
+   },
+   "short": {
+    "n": 1,
+    "u": "L"
+   }
+  },
+  {
+   "id": "saltWater",
+   "w": {
+    "n": 10,
+    "u": "g"
+   },
+   "s": {
+    "n": 2,
+    "u": "tsp"
+   },
+   "e": {
+    "n": 1,
+    "u": "small palmful",
+    "uN": "small palmfuls"
+   },
+   "short": {
+    "n": 10,
+    "u": "g"
+   }
+  },
+  {
+   "id": "oil",
+   "w": {
+    "n": 20,
+    "u": "ml"
+   },
+   "s": {
+    "n": 1.5,
+    "u": "tbsp"
+   },
+   "e": {
+    "n": 0,
+    "u": "coats the pan"
+   },
+   "short": {
+    "n": 20,
+    "u": "ml"
+   }
+  },
+  {
+   "id": "garlic",
+   "w": {
+    "n": 8,
+    "u": "g"
+   },
+   "s": null,
+   "e": {
+    "n": 2,
+    "u": "fat clove",
+    "uN": "fat cloves"
+   },
+   "short": {
+    "n": 2,
+    "u": "clove",
+    "uN": "cloves"
+   }
+  },
+  {
+   "id": "chilli",
+   "w": {
+    "n": 1,
+    "u": "g"
+   },
+   "s": {
+    "n": 0.5,
+    "u": "tsp flakes"
+   },
+   "e": {
+    "n": 1,
+    "u": "whole, crushed"
+   },
+   "short": {
+    "n": 1,
+    "u": "chilli",
+    "uN": "chillies"
+   }
+  },
+  {
+   "id": "tomato",
+   "w": {
+    "n": 200,
+    "u": "g"
+   },
+   "s": null,
+   "e": {
+    "n": 0.75,
+    "u": "cup",
+    "uN": "cups"
+   },
+   "short": {
+    "n": 200,
+    "u": "g"
+   }
+  },
+  {
+   "id": "peppers",
+   "w": {
+    "n": 60,
+    "u": "g"
+   },
+   "s": null,
+   "e": {
+    "n": 20,
+    "u": "g each colour"
+   },
+   "short": {
+    "n": 60,
+    "u": "g"
+   }
+  },
+  {
+   "id": "broccoli",
+   "w": {
+    "n": 50,
+    "u": "g"
+   },
+   "s": null,
+   "e": {
+    "n": 6,
+    "u": "small floret",
+    "uN": "small florets"
+   },
+   "short": {
+    "n": 50,
+    "u": "g"
+   }
+  },
+  {
+   "id": "olives",
+   "w": {
+    "n": 15,
+    "u": "g"
+   },
+   "s": null,
+   "e": {
+    "n": 6,
+    "u": "olive",
+    "uN": "olives"
+   },
+   "short": {
+    "n": 6,
+    "u": "olive",
+    "uN": "olives"
+   }
+  },
+  {
+   "id": "saltSauce",
+   "w": {
+    "n": 2,
+    "u": "g"
+   },
+   "s": {
+    "n": 0.3333,
+    "u": "tsp"
+   },
+   "e": {
+    "n": 2,
+    "u": "pinch",
+    "uN": "pinches"
+   },
+   "short": {
+    "n": 2,
+    "u": "g"
+   }
+  },
+  {
+   "id": "sugar",
+   "w": {
+    "n": 1,
+    "u": "g"
+   },
+   "s": {
+    "n": 0.25,
+    "u": "tsp"
+   },
+   "e": {
+    "n": 1,
+    "u": "pinch",
+    "uN": "pinches"
+   },
+   "short": {
+    "n": 1,
+    "u": "pinch",
+    "uN": "pinches"
+   }
+  },
+  {
+   "id": "basil",
+   "w": {
+    "n": 2,
+    "u": "g"
+   },
+   "s": null,
+   "e": {
+    "n": 6,
+    "u": "leaf",
+    "uN": "leaves"
+   },
+   "short": {
+    "n": 6,
+    "u": "basil leaf",
+    "uN": "basil leaves"
+   }
+  },
+  {
+   "id": "basilTop",
+   "w": {
+    "n": 0.5,
+    "u": "g"
+   },
+   "s": null,
+   "e": {
+    "n": 2,
+    "u": "leaf",
+    "uN": "leaves"
+   },
+   "short": {
+    "n": 2,
+    "u": "basil leaf",
+    "uN": "basil leaves"
+   }
+  },
+  {
+   "id": "cheese",
+   "w": {
+    "n": 10,
+    "u": "g"
+   },
+   "s": {
+    "n": 2,
+    "u": "tbsp grated"
+   },
+   "e": {
+    "n": 1,
+    "u": "small handful",
+    "uN": "small handfuls"
+   },
+   "short": {
+    "n": 10,
+    "u": "g"
+   }
+  },
+  {
+   "id": "oilFinish",
+   "w": {
+    "n": 5,
+    "u": "ml"
+   },
+   "s": {
+    "n": 1,
+    "u": "tsp"
+   },
+   "e": {
+    "n": 0,
+    "u": "a drizzle"
+   },
+   "short": {
+    "n": 1,
+    "u": "tsp"
+   }
+  },
+  {
+   "id": "pastaWater",
+   "w": {
+    "n": 60,
+    "u": "ml"
+   },
+   "s": {
+    "n": 4,
+    "u": "tbsp"
+   },
+   "e": {
+    "n": 0.5,
+    "u": "teacup",
+    "uN": "teacups"
+   },
+   "short": {
+    "n": 60,
+    "u": "ml"
+   }
+  },
+  {
+   "id": "waterAdd",
+   "w": {
+    "n": 40,
+    "u": "ml"
+   },
+   "s": {
+    "n": 2.6666,
+    "u": "tbsp"
+   },
+   "e": {
+    "n": 0,
+    "u": "a splash"
+   },
+   "short": {
+    "n": 40,
+    "u": "ml"
+   }
   }
+ ],
+ "en": {
+  "names": {
+   "penne": "Penne, dry",
+   "water": "Water, for boiling",
+   "saltWater": "Salt, for the water",
+   "oil": "Olive oil",
+   "garlic": "Garlic, sliced thin",
+   "chilli": "Dried red chilli",
+   "tomato": "Canned San Marzano",
+   "peppers": "Bell peppers, 3 colours",
+   "broccoli": "Broccoli",
+   "olives": "Black olives, sliced",
+   "saltSauce": "Salt, for the sauce",
+   "sugar": "Sugar, only if sharp",
+   "basil": "Fresh basil, in the pan",
+   "basilTop": "Basil, to finish",
+   "cheese": "Parmesan-style cheese",
+   "oilFinish": "Olive oil, to finish",
+   "pastaWater": "Pasta water, reserved",
+   "waterAdd": "Pasta water, into the pan"
+  },
+  "portionWord": "portion",
+  "portionWordN": "portions",
+  "time": "12 min",
+  "measureLabel": "Measurements",
+  "scaleNote": "Bigger batch: a bigger pot and a wider pan, and give the sauce 2-3 min longer. Times on the card are for one pan.",
+  "method": [
+   {
+    "d": "Salt the water hard. {water} + {saltWater}. Rolling boil."
+   },
+   {
+    "d": "Broccoli {broccoli} for 60 sec. Lift out. Keep the water."
+   },
+   {
+    "d": "{penne} penne in. Timer = packet minus 1 min."
+   },
+   {
+    "d": "Cold pan: {oil} oil, {garlic} garlic, {chilli}. Med-low 2 min.",
+    "crit": "Pale gold. Never brown."
+   },
+   {
+    "d": "{peppers} peppers in. Med-high 2 min. Keep the bite."
+   },
+   {
+    "d": "{tomato} San Marzano, crushed by hand, + {saltSauce} salt. Simmer 6-8 min."
+   },
+   {
+    "d": "Taste. Sharp? {sugar} sugar."
+   },
+   {
+    "d": "Fold in {olives} + the broccoli. 1 min."
+   },
+   {
+    "d": "Drain 1 min early, save {pastaWater} water. Pasta + {waterAdd} into the pan. Toss hard 60-90 sec."
+   },
+   {
+    "d": "Off the heat: {basil} + {oilFinish} oil. Toss once.",
+    "crit": "Heat kills basil."
+   },
+   {
+    "d": "Warm bowl, twist it tall. {cheese} cheese, {basilTop} on top."
+   }
+  ],
+  "watchTitle": "Non-negotiable",
+  "watch": [
+   "Garlic pale gold, never brown",
+   "Basil only off the heat",
+   "Sauce clings, no pool in the bowl",
+   "Penne with a bite"
+  ],
+  "pass": "Ticket 12 min",
+  "miseTitle": "Measurements",
+  "miseNote": "Three ways to measure the same thing. Use whichever you are quickest with.",
+  "cols": [
+   "Item",
+   "Weigh",
+   "Spoon",
+   "By eye"
+  ],
+  "equipTitle": "Kit",
+  "equipment": [
+   "2 L pot",
+   "24 cm saute pan",
+   "Spider",
+   "Scale",
+   "Timer"
+  ],
+  "close": "Close"
+ },
+ "hi": {
+  "names": {
+   "penne": "पेन्ने, सूखा",
+   "water": "पानी, उबालने के लिए",
+   "saltWater": "नमक, पानी में",
+   "oil": "Olive oil",
+   "garlic": "लहसुन, पतला कटा",
+   "chilli": "सूखी लाल मिर्च",
+   "tomato": "Canned San Marzano",
+   "peppers": "शिमला मिर्च, 3 रंग",
+   "broccoli": "ब्रोकली",
+   "olives": "काले olives, कटे",
+   "saltSauce": "नमक, sauce में",
+   "sugar": "चीनी, सिर्फ खट्टा हो तो",
+   "basil": "ताज़ा basil, pan में",
+   "basilTop": "Basil, ऊपर से",
+   "cheese": "Parmesan जैसा cheese",
+   "oilFinish": "Olive oil, ऊपर से",
+   "pastaWater": "Pasta का पानी, बचाकर",
+   "waterAdd": "Pasta का पानी, pan में"
+  },
+  "portionWord": "portion",
+  "portionWordN": "portion",
+  "time": "12 min",
+  "measureLabel": "माप",
+  "scaleNote": "बड़ा batch: बड़ा पतीला और चौड़ा pan लें, और sauce को 2-3 min ज़्यादा दें। Card के समय एक pan के हैं।",
+  "method": [
+   {
+    "d": "पानी में खूब नमक। {water} + {saltWater}। तेज़ उबाल।"
+   },
+   {
+    "d": "ब्रोकली {broccoli} 60 sec। निकाल लें। पानी रखें।"
+   },
+   {
+    "d": "{penne} पेन्ने डालें। Timer = packet से 1 min कम।"
+   },
+   {
+    "d": "ठंडा pan: {oil} तेल, {garlic} लहसुन, {chilli}। धीमी-मध्यम 2 min।",
+    "crit": "हल्का सुनहरा। भूरा कभी नहीं।"
+   },
+   {
+    "d": "{peppers} शिमला मिर्च। तेज़ आंच 2 min। कड़क रहे।"
+   },
+   {
+    "d": "{tomato} San Marzano हाथ से मसलकर + {saltSauce} नमक। 6-8 min पकाएं।"
+   },
+   {
+    "d": "चखें। खट्टा लगे? {sugar} चीनी।"
+   },
+   {
+    "d": "{olives} + ब्रोकली मिलाएं। 1 min।"
+   },
+   {
+    "d": "1 min पहले छानें, {pastaWater} पानी रखें। पास्ता + {waterAdd} pan में। 60-90 sec तेज़ toss।"
+   },
+   {
+    "d": "आंच बंद: {basil} + {oilFinish} तेल। एक बार toss।",
+    "crit": "आंच basil मार देती है।"
+   },
+   {
+    "d": "गरम bowl, ऊंचा घुमाकर। {cheese} cheese, ऊपर {basilTop}।"
+   }
+  ],
+  "watchTitle": "इनमें छूट नहीं",
+  "watch": [
+   "लहसुन हल्का सुनहरा, भूरा कभी नहीं",
+   "Basil सिर्फ आंच बंद करके",
+   "Sauce चिपके, bowl में पानी नहीं",
+   "पेन्ने में हल्की कड़क"
+  ],
+  "pass": "Ticket 12 min",
+  "miseTitle": "माप",
+  "miseNote": "एक ही चीज़ नापने के तीन तरीके। जो आसान लगे वही लें।",
+  "cols": [
+   "सामान",
+   "तौलकर",
+   "चम्मच से",
+   "अंदाज़े से"
+  ],
+  "equipTitle": "सामान",
+  "equipment": [
+   "2 L पतीला",
+   "24 cm saute pan",
+   "Spider",
+   "तराज़ू",
+   "Timer"
+  ],
+  "close": "बंद करें"
+ }
 }

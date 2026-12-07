@@ -47,8 +47,19 @@ first; styling is in `sop-rich.css`.
 python3 -c "import json;print(open('.tools/db/arrabbiata.json').read())"   # the shape
 ```
 
-Set one with `set_sop_layout(slug, layout, note)`, which derives the flat
-`steps_en` / `steps_hi` from the layout so the two can never drift apart.
+A layout can scale. Quantities live in a `qty` list as numbers and units,
+not as text, and the method steps refer to them by `{token}`. The card then
+renders at 1, 2 or 3 portions from the same data, and the Measurements sheet
+follows the selection. Load one with:
+
+```
+python3 .tools/db/push_layout.py .tools/db/arrabbiata.json "why it changed"
+```
+
+That resolves the tokens at one portion and stores the result in the flat
+`steps_en` / `steps_hi` as well, so nobody reading the plain columns ever
+sees a raw `{token}`. `set_sop_layout(slug, layout, note)` is still there for
+a layout whose steps carry no tokens.
 
 ## Files
 

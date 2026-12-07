@@ -133,6 +133,9 @@ RICH_PAGE = """<!doctype html>
 var DATA = {data};
 var BACK = "{back}";
 var TITLE = "{title_js}";
+var QTY = {{}};
+(DATA.qty || []).forEach(function (q) {{ QTY[q.id] = q; }});
+var PORTIONS = 1;
 
 function lang() {{
   try {{ return localStorage.getItem('fn_sop_lang') === 'hi' ? 'hi' : 'en'; }} catch (e) {{ return 'en'; }}
@@ -144,24 +147,52 @@ function el(tag, cls, text) {{
   return n;
 }}
 
+/* 100 -> "100", 1.5 -> "1 1/2", 0.3333 -> "1/3" */
+function num(n) {{
+  var r = Math.round(n * 100) / 100;
+  if (Math.abs(r - Math.round(r)) < 0.01) return String(Math.round(r));
+  var whole = Math.floor(r), frac = r - whole;
+  var map = [[0.125, '1/8'], [0.25, '1/4'], [1 / 3, '1/3'], [0.5, '1/2'], [2 / 3, '2/3'], [0.75, '3/4']];
+  for (var i = 0; i < map.length; i++) {{
+    if (Math.abs(frac - map[i][0]) < 0.04) return (whole ? whole + ' ' : '') + map[i][1];
+  }}
+  return String(r);
+}}
+function amount(m) {{
+  if (!m) return '\u2014';
+  var n = (m.n || 0) * PORTIONS;
+  if (!n) return m.u || '';
+  var unit = (n > 1 && m.uN) ? m.uN : (m.u || '');
+  return (num(n) + ' ' + unit).trim();
+}}
+function resolve(text) {{
+  return text.replace(/\\{{(\\w+)\\}}/g, function (_, id) {{
+    var q = QTY[id];
+    return q ? amount(q.short || q.w) : '?';
+  }});
+}}
+
 function renderSheet(d) {{
   var sheet = document.getElementById('sheet');
   sheet.innerHTML = '';
   var card = el('div', 'card');
   card.appendChild(el('h2', null, d.miseTitle));
   card.appendChild(el('p', 'note', d.miseNote));
+  // not amount(): that would multiply the portion count by itself
+  card.appendChild(el('p', 'forwhat',
+    PORTIONS + ' ' + (PORTIONS > 1 ? d.portionWordN : d.portionWord)));
 
   var t = el('table', 'mise-t');
   var thead = el('thead'), hr = el('tr');
   d.cols.forEach(function (c) {{ hr.appendChild(el('th', null, c)); }});
   thead.appendChild(hr); t.appendChild(thead);
   var tb = el('tbody');
-  d.mise.forEach(function (row) {{
+  (DATA.qty || []).forEach(function (q) {{
     var tr = el('tr');
-    tr.appendChild(el('td', null, row[0]));
-    tr.appendChild(el('td', 'num', row[1]));
-    tr.appendChild(el('td', 'alt', row[2]));
-    tr.appendChild(el('td', 'eye', row[3]));
+    tr.appendChild(el('td', null, d.names[q.id] || q.id));
+    tr.appendChild(el('td', 'num', amount(q.w)));
+    tr.appendChild(el('td', 'alt', amount(q.s)));
+    tr.appendChild(el('td', 'eye', amount(q.e)));
     tb.appendChild(tr);
   }});
   t.appendChild(tb);
@@ -176,7 +207,6 @@ function renderSheet(d) {{
   close.type = 'button';
   close.addEventListener('click', hideSheet);
   card.appendChild(close);
-
   card.addEventListener('click', function (e) {{ e.stopPropagation(); }});
   sheet.appendChild(card);
   sheet.addEventListener('click', hideSheet);
@@ -188,6 +218,7 @@ document.addEventListener('keydown', function (e) {{ if (e.key === 'Escape') hid
 function render() {{
   var L = lang(), d = DATA[L] || DATA.en;
   var app = document.getElementById('app');
+  var wasOpen = !document.getElementById('sheet').hidden;
   app.innerHTML = '';
 
   var top = el('div', 'topline');
@@ -197,7 +228,17 @@ function render() {{
     'stroke-linecap="round" stroke-linejoin="round"/></svg>BACK';
   top.appendChild(back);
   top.appendChild(el('h1', null, TITLE));
-  top.appendChild(el('span', 'badge', d.portion));
+
+  var pw = el('div', 'portions');
+  (DATA.portions || [1]).forEach(function (p) {{
+    var b = el('button', 'pbtn' + (p === PORTIONS ? ' on' : ''), String(p));
+    b.type = 'button';
+    b.setAttribute('aria-pressed', p === PORTIONS ? 'true' : 'false');
+    b.addEventListener('click', function () {{ PORTIONS = p; render(); }});
+    pw.appendChild(b);
+  }});
+  pw.appendChild(el('span', 'plabel', PORTIONS > 1 ? d.portionWordN : d.portionWord));
+  top.appendChild(pw);
   top.appendChild(el('span', 'badge ghost', d.time));
 
   var mb = el('button', 'measure', d.measureLabel);
@@ -223,12 +264,14 @@ function render() {{
   }});
   app.appendChild(bar);
 
+  if (PORTIONS > 1 && d.scaleNote) app.appendChild(el('div', 'scalenote', d.scaleNote));
+
   var m = el('div', 'method');
   d.method.forEach(function (s, i) {{
     var row = el('div', 'mstep');
     row.appendChild(el('span', 'n', String(i + 1)));
     var body = el('div');
-    body.appendChild(el('p', null, s.d));
+    body.appendChild(el('p', null, resolve(s.d)));
     if (s.crit) body.appendChild(el('span', 'crit', s.crit));
     row.appendChild(body);
     m.appendChild(row);
@@ -244,6 +287,7 @@ function render() {{
   app.appendChild(foot);
 
   renderSheet(d);
+  document.getElementById('sheet').hidden = !wasOpen;
   document.documentElement.lang = L;
 }}
 render();
