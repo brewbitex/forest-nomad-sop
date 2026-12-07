@@ -14,6 +14,10 @@ if [ -z "$(git status --porcelain -- '*.html')" ]; then
 fi
 
 echo
+echo "== stamping the asset links so the update takes effect at once =="
+python3 .tools/stamp_assets.py "$(date +%Y%m%d%H%M)"
+
+echo
 echo "== checking the pages still work =="
 node -e '
 const fs=require("fs"),vm=require("vm");let bad=0;
