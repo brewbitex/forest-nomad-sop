@@ -1,0 +1,4398 @@
+{
+ "kitchens": [
+  {
+   "slug": "cafe",
+   "page": "Cafe.html",
+   "position": 1,
+   "columns": 8,
+   "name_en": "Cafe",
+   "name_hi": "कैफे",
+   "groups": [
+    {
+     "position": 1,
+     "name_en": "Hot Latte",
+     "name_hi": "गरम लाटे",
+     "colour": "red",
+     "icon": "☕",
+     "items": [
+      {
+       "slug": "SOP_CF_CafeLatte",
+       "label_en": "Cafe Latte",
+       "position": 1
+      },
+      {
+       "slug": "SOP_CF_VanillaLatte",
+       "label_en": "Vanilla Latte",
+       "position": 2
+      },
+      {
+       "slug": "SOP_CF_CaramelLatte",
+       "label_en": "Caramel Latte",
+       "position": 3
+      },
+      {
+       "slug": "SOP_CF_SpanishLatteHot",
+       "label_en": "Spanish Latte",
+       "position": 4
+      }
+     ]
+    },
+    {
+     "position": 2,
+     "name_en": "Espresso Bar",
+     "name_hi": "एस्प्रेसो बार",
+     "colour": "yellow",
+     "icon": "🫘",
+     "items": [
+      {
+       "slug": "SOP_CF_Cappuccino",
+       "label_en": "Cappuccino",
+       "position": 1
+      },
+      {
+       "slug": "SOP_CF_Americano",
+       "label_en": "Americano",
+       "position": 2
+      },
+      {
+       "slug": "SOP_CF_Espresso",
+       "label_en": "Espresso",
+       "position": 3
+      },
+      {
+       "slug": "SOP_CF_HazelnutCortado",
+       "label_en": "Hazelnut Cortado",
+       "position": 4
+      },
+      {
+       "slug": "SOP_CF_Affogato",
+       "label_en": "Affogato",
+       "position": 5
+      }
+     ]
+    },
+    {
+     "position": 3,
+     "name_en": "Hot Chocolate",
+     "name_hi": "हॉट चॉकलेट",
+     "colour": "green",
+     "icon": "🍫",
+     "items": [
+      {
+       "slug": "SOP_CF_HotChocClassic",
+       "label_en": "Classic",
+       "position": 1
+      },
+      {
+       "slug": "SOP_CF_HotChocDark",
+       "label_en": "Dark 65%",
+       "position": 2
+      },
+      {
+       "slug": "SOP_CF_HotChocHazelnut",
+       "label_en": "Hazelnut",
+       "position": 3
+      }
+     ]
+    },
+    {
+     "position": 4,
+     "name_en": "Hot Tea",
+     "name_hi": "गरम चाय",
+     "colour": "blue",
+     "icon": "🫖",
+     "items": [
+      {
+       "slug": "SOP_CF_KadakChai",
+       "label_en": "Kadak Chai",
+       "position": 1
+      },
+      {
+       "slug": "SOP_CF_LemonHoneyGinger",
+       "label_en": "Lemon Honey Ginger",
+       "position": 2
+      },
+      {
+       "slug": "SOP_CF_TandooriChai",
+       "label_en": "Tandoori Chai",
+       "position": 3
+      },
+      {
+       "slug": "SOP_CF_KashmiriKahwa",
+       "label_en": "Kashmiri Kahwa",
+       "position": 4
+      }
+     ]
+    },
+    {
+     "position": 5,
+     "name_en": "Manual Brew",
+     "name_hi": "मैनुअल ब्रू",
+     "colour": "red",
+     "icon": "⏳",
+     "items": [
+      {
+       "slug": "SOP_CF_HoneyV60",
+       "label_en": "Honey-Process V60",
+       "position": 1
+      },
+      {
+       "slug": "SOP_CF_JapaneseIcedV60",
+       "label_en": "Japanese Iced V60",
+       "position": 2
+      },
+      {
+       "slug": "SOP_CF_V60SingleOrigin",
+       "label_en": "V60 Single Origin",
+       "position": 3
+      },
+      {
+       "slug": "SOP_CF_FrenchPress",
+       "label_en": "French Press",
+       "position": 4
+      },
+      {
+       "slug": "SOP_CF_AeroPress",
+       "label_en": "AeroPress",
+       "position": 5
+      }
+     ]
+    },
+    {
+     "position": 6,
+     "name_en": "Cold Brew",
+     "name_hi": "कोल्ड ब्रू",
+     "colour": "yellow",
+     "icon": "🧊",
+     "items": [
+      {
+       "slug": "SOP_CF_ColdBrewClassic",
+       "label_en": "Classic Cold Brew",
+       "position": 1
+      },
+      {
+       "slug": "SOP_CF_SweetCreamColdBrew",
+       "label_en": "Sweet Cream",
+       "position": 2
+      },
+      {
+       "slug": "SOP_CF_OrangeColdBrewFizz",
+       "label_en": "Orange Fizz",
+       "position": 3
+      },
+      {
+       "slug": "SOP_CF_CoconutColdBrew",
+       "label_en": "Coconut Cold Brew",
+       "position": 4
+      }
+     ]
+    },
+    {
+     "position": 7,
+     "name_en": "Iced Latte / Cloud",
+     "name_hi": "आइस्ड लाटे / क्लाउड",
+     "colour": "blue",
+     "icon": "🥤",
+     "items": [
+      {
+       "slug": "SOP_CF_SaltedCaramelIced",
+       "label_en": "Salted Caramel",
+       "position": 1
+      },
+      {
+       "slug": "SOP_CF_BrownButterIced",
+       "label_en": "Brown Butter",
+       "position": 2
+      },
+      {
+       "slug": "SOP_CF_CoconutIced",
+       "label_en": "Coconut",
+       "position": 3
+      },
+      {
+       "slug": "SOP_CF_SpanishIced",
+       "label_en": "Spanish",
+       "position": 4
+      },
+      {
+       "slug": "SOP_CF_HazelnutIced",
+       "label_en": "Hazelnut",
+       "position": 5
+      },
+      {
+       "slug": "SOP_CF_ClassicIced",
+       "label_en": "Classic",
+       "position": 6
+      }
+     ]
+    },
+    {
+     "position": 8,
+     "name_en": "Matcha",
+     "name_hi": "माचा",
+     "colour": "green",
+     "icon": "🍵",
+     "items": [
+      {
+       "slug": "SOP_CF_BlueberryMatcha",
+       "label_en": "Blueberry",
+       "position": 1
+      },
+      {
+       "slug": "SOP_CF_StrawberryMatcha",
+       "label_en": "Strawberry",
+       "position": 2
+      },
+      {
+       "slug": "SOP_CF_CoconutMatcha",
+       "label_en": "Coconut (Vegan)",
+       "position": 3
+      },
+      {
+       "slug": "SOP_CF_MangoMatcha",
+       "label_en": "Mango (Seasonal)",
+       "position": 4
+      },
+      {
+       "slug": "SOP_CF_CoconutMangoMatcha",
+       "label_en": "Coconut Mango",
+       "position": 5
+      },
+      {
+       "slug": "SOP_CF_HotMatcha",
+       "label_en": "Hot Matcha Latte",
+       "position": 6
+      }
+     ]
+    },
+    {
+     "position": 9,
+     "name_en": "Frappe",
+     "name_hi": "फ्रापे",
+     "colour": "red",
+     "icon": "🧋",
+     "items": [
+      {
+       "slug": "SOP_CF_FrappeClassic",
+       "label_en": "Classic",
+       "position": 1
+      },
+      {
+       "slug": "SOP_CF_FrappeIrish",
+       "label_en": "Irish Cream",
+       "position": 2
+      },
+      {
+       "slug": "SOP_CF_FrappeHazelnut",
+       "label_en": "Hazelnut Chocolate",
+       "position": 3
+      },
+      {
+       "slug": "SOP_CF_FrappeBiscoff",
+       "label_en": "Biscoff",
+       "position": 4
+      },
+      {
+       "slug": "SOP_CF_FrappePeanut",
+       "label_en": "Peanut Butter",
+       "position": 5
+      },
+      {
+       "slug": "SOP_CF_FrappeDoubleChoc",
+       "label_en": "Double Choc Chip",
+       "position": 6
+      },
+      {
+       "slug": "SOP_CF_FrappeCaramel",
+       "label_en": "Caramel",
+       "position": 7
+      }
+     ]
+    },
+    {
+     "position": 10,
+     "name_en": "Shakes",
+     "name_hi": "शेक",
+     "colour": "yellow",
+     "icon": "🥛",
+     "items": [
+      {
+       "slug": "SOP_CF_VanillaShake",
+       "label_en": "Vanilla Shake",
+       "position": 1
+      },
+      {
+       "slug": "SOP_CF_HazelnutShake",
+       "label_en": "Hazelnut Choc Shake",
+       "position": 2
+      },
+      {
+       "slug": "SOP_CF_BiscoffShake",
+       "label_en": "Biscoff Shake",
+       "position": 3
+      },
+      {
+       "slug": "SOP_CF_PeanutShake",
+       "label_en": "Peanut Butter Shake",
+       "position": 4
+      },
+      {
+       "slug": "SOP_CF_DryFruitShake",
+       "label_en": "Dry Fruit Shake",
+       "position": 5
+      }
+     ]
+    },
+    {
+     "position": 11,
+     "name_en": "Soda & Coolers",
+     "name_hi": "सोडा & कूलर",
+     "colour": "green",
+     "icon": "🥂",
+     "items": [
+      {
+       "slug": "SOP_CF_Shikanji",
+       "label_en": "Masala Shikanji",
+       "position": 1
+      },
+      {
+       "slug": "SOP_CF_PineappleLemonade",
+       "label_en": "Pineapple Lemonade",
+       "position": 2
+      },
+      {
+       "slug": "SOP_CF_WatermelonLime",
+       "label_en": "Watermelon Lime",
+       "position": 3
+      },
+      {
+       "slug": "SOP_CF_PeachSabja",
+       "label_en": "Peach & Sabja",
+       "position": 4
+      }
+     ]
+    },
+    {
+     "position": 12,
+     "name_en": "Iced Tea",
+     "name_hi": "आइस्ड टी",
+     "colour": "blue",
+     "icon": "🧉",
+     "items": [
+      {
+       "slug": "SOP_CF_IcedLemonTea",
+       "label_en": "Iced Lemon Tea",
+       "position": 1
+      },
+      {
+       "slug": "SOP_CF_IcedPeachTea",
+       "label_en": "Iced Peach Tea",
+       "position": 2
+      }
+     ]
+    },
+    {
+     "position": 13,
+     "name_en": "Sandwich",
+     "name_hi": "सैंडविच",
+     "colour": "red",
+     "icon": "🥪",
+     "items": [
+      {
+       "slug": "SOP_CF_BombayVegCheese",
+       "label_en": "Bombay Veg Cheese",
+       "position": 1
+      },
+      {
+       "slug": "SOP_CF_GarlicChutneyCheese",
+       "label_en": "Garlic Chutney Cheese",
+       "position": 2
+      },
+      {
+       "slug": "SOP_CF_PeriPeriCorn",
+       "label_en": "Peri Peri Corn",
+       "position": 3
+      },
+      {
+       "slug": "SOP_CF_PestoPaneerSandwich",
+       "label_en": "Pesto Paneer",
+       "position": 4
+      },
+      {
+       "slug": "SOP_CF_PaneerPita",
+       "label_en": "Paneer Pita Pocket",
+       "position": 5
+      },
+      {
+       "slug": "SOP_CF_AsliBombay",
+       "label_en": "Asli Bombay",
+       "position": 6
+      },
+      {
+       "slug": "SOP_CF_WhiteCreamyPaneer",
+       "label_en": "White Creamy Paneer",
+       "position": 7
+      },
+      {
+       "slug": "SOP_CF_SuratVegCheese",
+       "label_en": "Surat Veg Cheese",
+       "position": 8
+      }
+     ]
+    },
+    {
+     "position": 14,
+     "name_en": "Toast",
+     "name_hi": "टोस्ट",
+     "colour": "yellow",
+     "icon": "🍞",
+     "items": [
+      {
+       "slug": "SOP_CF_CheeseGarlicToast",
+       "label_en": "Cheese Garlic Toast",
+       "position": 1
+      },
+      {
+       "slug": "SOP_CF_AvocadoSalsaToast",
+       "label_en": "Avocado Salsa Toast",
+       "position": 2
+      },
+      {
+       "slug": "SOP_CF_AvocadoThechaToast",
+       "label_en": "Avocado Thecha Toast",
+       "position": 3
+      }
+     ]
+    },
+    {
+     "position": 15,
+     "name_en": "Pizza",
+     "name_hi": "पिज़्ज़ा",
+     "colour": "green",
+     "icon": "🍕",
+     "items": [
+      {
+       "slug": "SOP_CF_MargheritaClassic",
+       "label_en": "Margherita Classic",
+       "position": 1
+      },
+      {
+       "slug": "SOP_CF_MargheritaThin",
+       "label_en": "Margherita Thin",
+       "position": 2
+      },
+      {
+       "slug": "SOP_CF_FarmFreshClassic",
+       "label_en": "Farm Fresh Classic",
+       "position": 3
+      },
+      {
+       "slug": "SOP_CF_FarmFreshThin",
+       "label_en": "Farm Fresh Thin",
+       "position": 4
+      },
+      {
+       "slug": "SOP_CF_PestoPaneerClassic",
+       "label_en": "Pesto Paneer Classic",
+       "position": 5
+      },
+      {
+       "slug": "SOP_CF_PestoPaneerThin",
+       "label_en": "Pesto Paneer Thin",
+       "position": 6
+      }
+     ]
+    },
+    {
+     "position": 16,
+     "name_en": "Pasta",
+     "name_hi": "पास्ता",
+     "colour": "blue",
+     "icon": "🍝",
+     "items": [
+      {
+       "slug": "SOP_CF_Arrabbiata",
+       "label_en": "Arrabbiata Basil",
+       "position": 1
+      },
+      {
+       "slug": "SOP_CF_Alfredo",
+       "label_en": "Alfredo Cream",
+       "position": 2
+      },
+      {
+       "slug": "SOP_CF_CreamyPesto",
+       "label_en": "Creamy Pesto",
+       "position": 3
+      }
+     ]
+    },
+    {
+     "position": 17,
+     "name_en": "Burger",
+     "name_hi": "बर्गर",
+     "colour": "red",
+     "icon": "🍔",
+     "items": [
+      {
+       "slug": "SOP_CF_GochujangBurger",
+       "label_en": "Korean Gochujang",
+       "position": 1
+      },
+      {
+       "slug": "SOP_CF_VegBurger",
+       "label_en": "Grilled Mixed Veg",
+       "position": 2
+      }
+     ]
+    },
+    {
+     "position": 18,
+     "name_en": "Sides & Snacks",
+     "name_hi": "साइड & स्नैक्स",
+     "colour": "yellow",
+     "icon": "🧀",
+     "items": [
+      {
+       "slug": "SOP_CF_GarlicBread",
+       "label_en": "Garlic Bread",
+       "position": 1
+      },
+      {
+       "slug": "SOP_CF_CheeseGarlicBread",
+       "label_en": "Cheese Garlic Bread",
+       "position": 2
+      },
+      {
+       "slug": "SOP_CF_LoadedNachos",
+       "label_en": "Loaded Nachos",
+       "position": 3
+      }
+     ]
+    },
+    {
+     "position": 19,
+     "name_en": "Salad & Bowls",
+     "name_hi": "सलाद & बाउल",
+     "colour": "green",
+     "icon": "🥗",
+     "items": [
+      {
+       "slug": "SOP_CF_ProteinBowl",
+       "label_en": "Nomad High-Protein",
+       "position": 1
+      },
+      {
+       "slug": "SOP_CF_TandooriPaneerSalad",
+       "label_en": "Tandoori Paneer",
+       "position": 2
+      },
+      {
+       "slug": "SOP_CF_PeriPeriSalad",
+       "label_en": "Peri Peri Sprout",
+       "position": 3
+      },
+      {
+       "slug": "SOP_CF_RajmaChaatSalad",
+       "label_en": "Rajma Chaat",
+       "position": 4
+      }
+     ]
+    },
+    {
+     "position": 20,
+     "name_en": "Dessert",
+     "name_hi": "डेज़र्ट",
+     "colour": "blue",
+     "icon": "🍰",
+     "items": [
+      {
+       "slug": "SOP_CF_BiscoffCheesecake",
+       "label_en": "Biscoff Cheesecake",
+       "position": 1
+      },
+      {
+       "slug": "SOP_CF_BlueberryCheesecake",
+       "label_en": "Blueberry Cheesecake",
+       "position": 2
+      },
+      {
+       "slug": "SOP_CF_ChocChipCookie",
+       "label_en": "Choc Chip Cookie",
+       "position": 3
+      },
+      {
+       "slug": "SOP_CF_WarmBrownie",
+       "label_en": "Warm Brownie",
+       "position": 4
+      }
+     ]
+    },
+    {
+     "position": 21,
+     "name_en": "Bakery",
+     "name_hi": "बेकरी",
+     "colour": "red",
+     "icon": "🥐",
+     "items": [
+      {
+       "slug": "SOP_CF_BunMaska",
+       "label_en": "Bun Maska",
+       "position": 1
+      },
+      {
+       "slug": "SOP_CF_Croissant",
+       "label_en": "Butter Croissant",
+       "position": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "indian-kitchen",
+   "page": "IndianKitchen.html",
+   "position": 2,
+   "columns": 4,
+   "name_en": "Indian Kitchen",
+   "name_hi": "इंडियन किचन",
+   "groups": [
+    {
+     "position": 1,
+     "name_en": "Tandoor Starter",
+     "name_hi": "तंदूर स्टार्टर",
+     "colour": "red",
+     "icon": "🔥",
+     "items": [
+      {
+       "slug": "SOP_IK_ChimichurriTikka",
+       "label_en": "Chimichurri Tikka",
+       "position": 1
+      },
+      {
+       "slug": "SOP_IK_ThechaTikka",
+       "label_en": "Kolhapuri Thecha Tikka",
+       "position": 2
+      },
+      {
+       "slug": "SOP_IK_GheeRoastTikka",
+       "label_en": "Mangalore Ghee Tikka",
+       "position": 3
+      },
+      {
+       "slug": "SOP_IK_CurryLeafTikka",
+       "label_en": "Curry Leaf Paneer Tikka",
+       "position": 4
+      },
+      {
+       "slug": "SOP_IK_ClassicTikka",
+       "label_en": "Classic Tandoori Tikka",
+       "position": 5
+      },
+      {
+       "slug": "SOP_IK_MalaiTikka",
+       "label_en": "Malai Tikka",
+       "position": 6
+      }
+     ]
+    },
+    {
+     "position": 2,
+     "name_en": "Soup",
+     "name_hi": "सूप",
+     "colour": "yellow",
+     "icon": "🍲",
+     "items": [
+      {
+       "slug": "SOP_IK_Shorba",
+       "label_en": "Tomato Garlic Shorba",
+       "position": 1
+      },
+      {
+       "slug": "SOP_IK_Thukpa",
+       "label_en": "Himalayan Veg Thukpa",
+       "position": 2
+      },
+      {
+       "slug": "SOP_IK_BajraRaab",
+       "label_en": "Bajra Raab (Winter)",
+       "position": 3
+      }
+     ]
+    },
+    {
+     "position": 3,
+     "name_en": "Veg Main",
+     "name_hi": "वेज मेन",
+     "colour": "green",
+     "icon": "🍛",
+     "items": [
+      {
+       "slug": "SOP_IK_GheeRoast",
+       "label_en": "Mangalore Ghee Roast",
+       "position": 1
+      },
+      {
+       "slug": "SOP_IK_PaneerBhurji",
+       "label_en": "Amritsari Paneer Bhurji",
+       "position": 2
+      },
+      {
+       "slug": "SOP_IK_JaipuriMixVeg",
+       "label_en": "Jaipuri Mix Veg",
+       "position": 3
+      },
+      {
+       "slug": "SOP_IK_PahadiRajma",
+       "label_en": "Manali Pahadi Rajma",
+       "position": 4
+      },
+      {
+       "slug": "SOP_IK_DumAloo",
+       "label_en": "Dum Aloo",
+       "position": 5
+      },
+      {
+       "slug": "SOP_IK_GoanCashew",
+       "label_en": "Goan Cashew Curry",
+       "position": 6
+      },
+      {
+       "slug": "SOP_IK_Paneer4",
+       "label_en": "Paneer (4 Styles)",
+       "position": 7
+      },
+      {
+       "slug": "SOP_IK_MalaiMethiKofta",
+       "label_en": "Malai Methi / Kofta",
+       "position": 8
+      }
+     ]
+    },
+    {
+     "position": 4,
+     "name_en": "One Pot",
+     "name_hi": "वन पॉट",
+     "colour": "blue",
+     "icon": "🍳",
+     "items": [
+      {
+       "slug": "SOP_IK_PaneerSlab",
+       "label_en": "Tandoori Paneer Slab",
+       "position": 1
+      },
+      {
+       "slug": "SOP_IK_ChimichurriPot",
+       "label_en": "Chimichurri Cheese Pot",
+       "position": 2
+      },
+      {
+       "slug": "SOP_IK_PepperPot",
+       "label_en": "Black Pepper Cream Pot",
+       "position": 3
+      }
+     ]
+    },
+    {
+     "position": 5,
+     "name_en": "Dal",
+     "name_hi": "दाल",
+     "colour": "red",
+     "icon": "🥘",
+     "items": [
+      {
+       "slug": "SOP_IK_Chainsoo",
+       "label_en": "Garhwali Chainsoo",
+       "position": 1
+      },
+      {
+       "slug": "SOP_IK_DalFry",
+       "label_en": "Dal Fry",
+       "position": 2
+      },
+      {
+       "slug": "SOP_IK_DalTadka",
+       "label_en": "Dal Tadka",
+       "position": 3
+      },
+      {
+       "slug": "SOP_IK_DalMakhani",
+       "label_en": "Dal Makhani",
+       "position": 4
+      }
+     ]
+    },
+    {
+     "position": 6,
+     "name_en": "Rice",
+     "name_hi": "चावल",
+     "colour": "yellow",
+     "icon": "🍚",
+     "items": [
+      {
+       "slug": "SOP_IK_SteamedRice",
+       "label_en": "Steamed Basmati",
+       "position": 1
+      },
+      {
+       "slug": "SOP_IK_JeeraRice",
+       "label_en": "Jeera Rice",
+       "position": 2
+      },
+      {
+       "slug": "SOP_IK_VegPulao",
+       "label_en": "Nomad Veg Pulao",
+       "position": 3
+      }
+     ]
+    },
+    {
+     "position": 7,
+     "name_en": "Roti",
+     "name_hi": "रोटी",
+     "colour": "green",
+     "icon": "🫓",
+     "items": [
+      {
+       "slug": "SOP_IK_MilletRoti",
+       "label_en": "Millet Roti",
+       "position": 1
+      },
+      {
+       "slug": "SOP_IK_MultigrainRoti",
+       "label_en": "Multigrain Roti",
+       "position": 2
+      },
+      {
+       "slug": "SOP_IK_WheatRoti",
+       "label_en": "Wheat Roti (4 Styles)",
+       "position": 3
+      }
+     ]
+    },
+    {
+     "position": 8,
+     "name_en": "Naan",
+     "name_hi": "नान",
+     "colour": "blue",
+     "icon": "🥖",
+     "items": [
+      {
+       "slug": "SOP_IK_Naan",
+       "label_en": "Naan (4 Styles)",
+       "position": 1
+      }
+     ]
+    },
+    {
+     "position": 9,
+     "name_en": "Baked Paratha",
+     "name_hi": "बेक्ड पराठा",
+     "colour": "red",
+     "icon": "🧈",
+     "items": [
+      {
+       "slug": "SOP_IK_AlooPyazParatha",
+       "label_en": "Baked Aloo-Pyaz",
+       "position": 1
+      },
+      {
+       "slug": "SOP_IK_HerbedPaneerParatha",
+       "label_en": "Baked Herbed Paneer",
+       "position": 2
+      },
+      {
+       "slug": "SOP_IK_ThechaCheeseParatha",
+       "label_en": "Baked Thecha Cheese",
+       "position": 3
+      }
+     ]
+    },
+    {
+     "position": 10,
+     "name_en": "Raita & Chaas",
+     "name_hi": "रायता & छाछ",
+     "colour": "yellow",
+     "icon": "🥛",
+     "items": [
+      {
+       "slug": "SOP_IK_SannataRaita",
+       "label_en": "Marwari Sannata Raita",
+       "position": 1
+      },
+      {
+       "slug": "SOP_IK_Raita",
+       "label_en": "Raita",
+       "position": 2
+      },
+      {
+       "slug": "SOP_IK_Chaas",
+       "label_en": "Chaas",
+       "position": 3
+      }
+     ]
+    },
+    {
+     "position": 11,
+     "name_en": "Papad & Salad",
+     "name_hi": "पापड़ & सलाद",
+     "colour": "green",
+     "icon": "🥗",
+     "items": [
+      {
+       "slug": "SOP_IK_PapadChuri",
+       "label_en": "Marwari Papad Churi",
+       "position": 1
+      },
+      {
+       "slug": "SOP_IK_AvocadoPapad",
+       "label_en": "Avocado Salsa Papad",
+       "position": 2
+      },
+      {
+       "slug": "SOP_IK_SalsaPapad",
+       "label_en": "Salsa Roasted Papad",
+       "position": 3
+      },
+      {
+       "slug": "SOP_IK_GreenSalad",
+       "label_en": "Garden Green Salad",
+       "position": 4
+      }
+     ]
+    },
+    {
+     "position": 12,
+     "name_en": "Dessert",
+     "name_hi": "डेज़र्ट",
+     "colour": "blue",
+     "icon": "🍮",
+     "items": [
+      {
+       "slug": "SOP_IK_GajarHalwa",
+       "label_en": "Gajar Halwa Sizzler",
+       "position": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "south-indian",
+   "page": "SouthIndian.html",
+   "position": 3,
+   "columns": 2,
+   "name_en": "South Indian",
+   "name_hi": "साउथ इंडियन",
+   "groups": [
+    {
+     "position": 1,
+     "name_en": "Dosa · Benne",
+     "name_hi": "दोसा · बेन्ने",
+     "colour": "yellow",
+     "icon": "🥞",
+     "items": [
+      {
+       "slug": "SOP_SI_BenneMasala",
+       "label_en": "Benne Masala",
+       "position": 1
+      },
+      {
+       "slug": "SOP_SI_BennePlain",
+       "label_en": "Benne Plain",
+       "position": 2
+      },
+      {
+       "slug": "SOP_SI_GheePodi",
+       "label_en": "Ghee Podi",
+       "position": 3
+      },
+      {
+       "slug": "SOP_SI_GheePodiMasala",
+       "label_en": "Ghee Podi Masala",
+       "position": 4
+      },
+      {
+       "slug": "SOP_SI_GheeRoast",
+       "label_en": "Ghee Roast",
+       "position": 5
+      },
+      {
+       "slug": "SOP_SI_GarlicRoast",
+       "label_en": "Garlic Roast",
+       "position": 6
+      },
+      {
+       "slug": "SOP_SI_HighProtein",
+       "label_en": "High-Protein",
+       "position": 7
+      },
+      {
+       "slug": "SOP_SI_ThechaCheese",
+       "label_en": "Thecha Cheese",
+       "position": 8
+      },
+      {
+       "slug": "SOP_SI_KidsChocHazelnut",
+       "label_en": "Kids' Choc Hazelnut",
+       "position": 9
+      }
+     ]
+    },
+    {
+     "position": 2,
+     "name_en": "Vada",
+     "name_hi": "वड़ा",
+     "colour": "red",
+     "icon": "🍩",
+     "items": [
+      {
+       "slug": "SOP_SI_MeduVada",
+       "label_en": "Medu Vada",
+       "position": 1
+      }
+     ]
+    },
+    {
+     "position": 3,
+     "name_en": "Idli",
+     "name_hi": "इडली",
+     "colour": "blue",
+     "icon": "🍘",
+     "items": [
+      {
+       "slug": "SOP_SI_SteamedIdli",
+       "label_en": "Steamed Idli",
+       "position": 1
+      },
+      {
+       "slug": "SOP_SI_GheeThatte",
+       "label_en": "Ghee Thatte Idli",
+       "position": 2
+      },
+      {
+       "slug": "SOP_SI_GheePodiThatte",
+       "label_en": "Ghee Podi Thatte",
+       "position": 3
+      },
+      {
+       "slug": "SOP_SI_IdliVadaPlate",
+       "label_en": "Idli Vada Plate",
+       "position": 4
+      }
+     ]
+    },
+    {
+     "position": 4,
+     "name_en": "Uttapam",
+     "name_hi": "उत्तपम",
+     "colour": "green",
+     "icon": "🫓",
+     "items": [
+      {
+       "slug": "SOP_SI_MixedVegUttapam",
+       "label_en": "Mixed Veg",
+       "position": 1
+      },
+      {
+       "slug": "SOP_SI_OnionTomatoUttapam",
+       "label_en": "Onion Tomato",
+       "position": 2
+      }
+     ]
+    },
+    {
+     "position": 5,
+     "name_en": "Drinks",
+     "name_hi": "ड्रिंक्स",
+     "colour": "red",
+     "icon": "☕",
+     "items": [
+      {
+       "slug": "SOP_SI_FilterCoffee",
+       "label_en": "Filter Coffee",
+       "position": 1
+      },
+      {
+       "slug": "SOP_SI_BunMaska",
+       "label_en": "Bun Maska & Badam Milk",
+       "position": 2
+      },
+      {
+       "slug": "SOP_SI_NeerMor",
+       "label_en": "Neer Mor",
+       "position": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "og-chats",
+   "page": "OGChats.html",
+   "position": 4,
+   "columns": 3,
+   "name_en": "OG Chats",
+   "name_hi": "OG चाट",
+   "groups": [
+    {
+     "position": 1,
+     "name_en": "Signature Chaat",
+     "name_hi": "सिग्नेचर चाट",
+     "colour": "blue",
+     "icon": "⭐",
+     "items": [
+      {
+       "slug": "SOP_OG_AvocadoSprout",
+       "label_en": "Avocado Sprout Chaat",
+       "position": 1
+      },
+      {
+       "slug": "SOP_OG_AvocadoPapadi",
+       "label_en": "Avocado Papadi Chaat",
+       "position": 2
+      },
+      {
+       "slug": "SOP_OG_TokriChaat",
+       "label_en": "Lucknowi Tokri Chaat",
+       "position": 3
+      },
+      {
+       "slug": "SOP_OG_RajKachori",
+       "label_en": "Nomad's Raj Kachori",
+       "position": 4
+      },
+      {
+       "slug": "SOP_OG_PalakPatta",
+       "label_en": "Banarasi Palak Patta",
+       "position": 5
+      },
+      {
+       "slug": "SOP_OG_DalPakwan",
+       "label_en": "Sindhi Dal Pakwan",
+       "position": 6
+      }
+     ]
+    },
+    {
+     "position": 2,
+     "name_en": "Tikki & Fried",
+     "name_hi": "टिक्की & फ्राइड",
+     "colour": "red",
+     "icon": "🥔",
+     "items": [
+      {
+       "slug": "SOP_OG_AlooTikki",
+       "label_en": "Aloo Tikki Chhole",
+       "position": 1
+      },
+      {
+       "slug": "SOP_OG_AlooKachalu",
+       "label_en": "Aloo Kachalu Chaat",
+       "position": 2
+      },
+      {
+       "slug": "SOP_OG_KhichiyaPapad",
+       "label_en": "Masala Khichiya Papad",
+       "position": 3
+      }
+     ]
+    },
+    {
+     "position": 3,
+     "name_en": "Puri & Golgappa",
+     "name_hi": "पूरी & गोलगप्पा",
+     "colour": "green",
+     "icon": "🥟",
+     "items": [
+      {
+       "slug": "SOP_OG_DahiPuri",
+       "label_en": "Special Dahi Puri",
+       "position": 1
+      },
+      {
+       "slug": "SOP_OG_SevPuri",
+       "label_en": "Baked Sev Puri",
+       "position": 2
+      },
+      {
+       "slug": "SOP_OG_MasalaPuri",
+       "label_en": "Bangalore Masala Puri",
+       "position": 3
+      },
+      {
+       "slug": "SOP_OG_AnarPani",
+       "label_en": "Anar Pani Golgappa",
+       "position": 4
+      }
+     ]
+    },
+    {
+     "position": 4,
+     "name_en": "Dahi & Bhalla",
+     "name_hi": "दही & भल्ला",
+     "colour": "yellow",
+     "icon": "🍶",
+     "items": [
+      {
+       "slug": "SOP_OG_PapdiChaat",
+       "label_en": "Baked Papdi Chaat",
+       "position": 1
+      }
+     ]
+    },
+    {
+     "position": 5,
+     "name_en": "Pav",
+     "name_hi": "पाव",
+     "colour": "blue",
+     "icon": "🍞",
+     "items": [
+      {
+       "slug": "SOP_OG_PavBhaji",
+       "label_en": "Pav Bhaji (3 Styles)",
+       "position": 1
+      },
+      {
+       "slug": "SOP_OG_PavBhajiFondue",
+       "label_en": "Pav Bhaji Fondue",
+       "position": 2
+      },
+      {
+       "slug": "SOP_OG_MatarPav",
+       "label_en": "Matar Pav",
+       "position": 3
+      }
+     ]
+    },
+    {
+     "position": 6,
+     "name_en": "No-Fry",
+     "name_hi": "नो-फ्राई",
+     "colour": "red",
+     "icon": "🥬",
+     "items": [
+      {
+       "slug": "SOP_OG_JhalMuri",
+       "label_en": "Kolkata Jhal Muri",
+       "position": 1
+      },
+      {
+       "slug": "SOP_OG_SpecialBhel",
+       "label_en": "Nomad's Special Bhel",
+       "position": 2
+      },
+      {
+       "slug": "SOP_OG_MatarSprout",
+       "label_en": "Matar & Sprout Chaat",
+       "position": 3
+      }
+     ]
+    },
+    {
+     "position": 7,
+     "name_en": "Mini Combos",
+     "name_hi": "मिनी कॉम्बो",
+     "colour": "green",
+     "icon": "🍱",
+     "items": [
+      {
+       "slug": "SOP_OG_MiniCombo1",
+       "label_en": "Mini Combo 1",
+       "position": 1
+      },
+      {
+       "slug": "SOP_OG_MiniCombo2",
+       "label_en": "Mini Combo 2",
+       "position": 2
+      },
+      {
+       "slug": "SOP_OG_MiniCombo3",
+       "label_en": "Mini Combo 3",
+       "position": 3
+      },
+      {
+       "slug": "SOP_OG_MiniCombo4",
+       "label_en": "Mini Combo 4",
+       "position": 4
+      }
+     ]
+    },
+    {
+     "position": 8,
+     "name_en": "Platters",
+     "name_hi": "प्लैटर",
+     "colour": "yellow",
+     "icon": "🍽️",
+     "items": [
+      {
+       "slug": "SOP_OG_Platter1",
+       "label_en": "Platter 1 · Classics",
+       "position": 1
+      },
+      {
+       "slug": "SOP_OG_Platter2",
+       "label_en": "Platter 2 · No-Fry",
+       "position": 2
+      },
+      {
+       "slug": "SOP_OG_Platter3",
+       "label_en": "Platter 3 · Fondue",
+       "position": 3
+      },
+      {
+       "slug": "SOP_OG_Platter4",
+       "label_en": "Platter 4 · Chaat Board",
+       "position": 4
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sops": {
+  "SOP_CF_AeroPress": {
+   "title_en": "AeroPress Americano",
+   "steps_en": [
+    "Inverted method: 17 g coffee, fine-medium grind, 100 g water at 90C.",
+    "Stir 10 sec, steep 1:30.",
+    "Flip onto the cup and press slowly over 30 sec. Stop at the hiss - pressing past it pulls bitterness.",
+    "Dilute the concentrate with 120 ml hot water to Americano strength.",
+    "Serve in a pre-warmed cup. Fastest manual brew on the bar - use it when the queue builds. Ticket 4 min."
+   ],
+   "steps_hi": [
+    "Inverted तरीका: 17 g coffee, fine-medium grind, 100 g पानी 90C पर।",
+    "10 second चलाएं, 1:30 भीगने दें।",
+    "Cup पर पलटें और 30 second में धीरे-धीरे दबाएं। जहां सिसकारी आए वहीं रुक जाएं - उसके आगे दबाने से कड़वाहट आती है।",
+    "Concentrate में 120 ml गरम पानी मिलाकर Americano की strength पर लाएं।",
+    "पहले से गरम cup में दें। Bar की सबसे तेज़ manual brew - queue लगने पर यही बनाएं। Ticket 4 min।"
+   ]
+  },
+  "SOP_CF_Affogato": {
+   "title_en": "Affogato",
+   "steps_en": [
+    "Chill the serving glass in the freezer - the whole dish lives or dies on temperature contrast.",
+    "Place 1 scoop of good vanilla ice cream in the glass. Higher fat holds up better.",
+    "Pull a double espresso FRESH and pour it over at the table.",
+    "Never pre-pour and hold it; it will be soup by the time it lands.",
+    "Garnish a wafer and chocolate shavings. Best dessert-coffee upsell after dinner. Ticket 2 min."
+   ],
+   "steps_hi": [
+    "Glass को freezer में ठंडा करें - पूरी dish गरम-ठंडे के फर्क पर टिकी है।",
+    "Glass में अच्छी vanilla ice cream का 1 scoop रखें। ज़्यादा fat वाली ज़्यादा देर टिकती है।",
+    "Double espresso ताज़ा निकालें और guest की table पर ऊपर डालें।",
+    "पहले से डालकर कभी न रखें; पहुंचने तक सूप बन जाएगा।",
+    "Wafer और chocolate की कतरन से garnish करें। खाने के बाद सबसे अच्छा dessert-coffee upsell। Ticket 2 min।"
+   ]
+  },
+  "SOP_CF_Alfredo": {
+   "title_en": "Alfredo Cream Pasta",
+   "steps_en": [
+    "Alfredo is butter, cream and cheese - NO flour roux. A floury alfredo is the commonest cafe mistake.",
+    "Melt butter, add garlic, then cream. Reduce gently 3 min.",
+    "Whisk in grated cheese OFF the heat so it emulsifies instead of splitting.",
+    "Toss the al dente pasta through with a splash of pasta water.",
+    "Finish cracked black pepper, parsley and more cheese. Serve at once - alfredo thickens fast and cannot be held. Ticket 9 min."
+   ],
+   "steps_hi": [
+    "Alfredo सिर्फ butter, cream और cheese से बनता है - आटे का roux नहीं। आटे वाला alfredo cafe की सबसे आम गलती है।",
+    "Butter पिघलाएं, लहसुन डालें, फिर cream। धीमी आंच पर 3 min गाढ़ा करें।",
+    "आंच से उतारकर कद्दूकस cheese फेंटते हुए मिलाएं ताकि emulsify हो, फटे नहीं।",
+    "Al dente pasta डालकर थोड़े pasta के पानी के साथ toss करें।",
+    "कुटी काली मिर्च, parsley और थोड़ा cheese डालें। तुरंत दें - alfredo जल्दी गाढ़ा हो जाता है और रखा नहीं जा सकता। Ticket 9 min।"
+   ]
+  },
+  "SOP_CF_Americano": {
+   "title_en": "Americano",
+   "steps_en": [
+    "Pull a double espresso.",
+    "Pour 120 ml hot water at 90C INTO the cup first, then the espresso on top - this preserves the crema.",
+    "Never pour water through the puck, or into the shot from height.",
+    "Serve black, with milk on the side if asked.",
+    "Highest margin hot coffee on the bar. Ticket 2 min."
+   ],
+   "steps_hi": [
+    "Double espresso निकालें।",
+    "पहले cup में 120 ml गरम पानी 90C पर डालें, फिर ऊपर espresso - इससे crema बची रहती है।",
+    "कभी puck के रास्ते पानी न डालें, और shot पर ऊंचाई से भी नहीं।",
+    "Black दें, मांगने पर दूध अलग से।",
+    "Bar की सबसे ज़्यादा margin वाली गरम coffee। Ticket 2 min।"
+   ]
+  },
+  "SOP_CF_Arrabbiata": {
+   "title_en": "Arrabbiata Basil Pasta",
+   "steps_en": [
+    "Arrabbiata base: San Marzano-style tomato, garlic, dry red chilli, olive oil. Cook 25 min till it darkens and sweetens. Batch daily.",
+    "Cook the pasta in heavily salted water to al dente - 1 min UNDER the packet time. RESERVE a cup of the pasta water.",
+    "Toss the pasta in the sauce in the pan with a splash of pasta water. The starch is what makes the sauce cling.",
+    "Finish with torn fresh basil OFF the heat.",
+    "Plate with parmesan-style cheese and olive oil. Ticket 9 min."
+   ],
+   "steps_hi": [
+    "Arrabbiata base: San Marzano जैसा टमाटर, लहसुन, सूखी लाल मिर्च, olive oil। 25 min पकाएं जब तक रंग गहरा और स्वाद मीठा हो। रोज़ batch बनाएं।",
+    "Pasta खूब नमक वाले पानी में al dente तक उबालें - packet के समय से 1 min कम। एक cup pasta का पानी बचाकर रखें।",
+    "Pan में pasta को sauce में toss करें और थोड़ा pasta का पानी डालें। उसी starch से sauce चिपकती है।",
+    "आंच से उतारकर हाथ से तोड़ा ताज़ा basil डालें।",
+    "Parmesan जैसा cheese और olive oil डालकर plate करें। Ticket 9 min।"
+   ]
+  },
+  "SOP_CF_AsliBombay": {
+   "title_en": "Asli Bombay Sandwich (No-Grill)",
+   "steps_en": [
+    "This is the street original - NOT grilled, never toasted. Do not let staff shortcut it.",
+    "Soft white bread, crusts trimmed.",
+    "Butter both faces, then a generous layer of green chutney.",
+    "Layer thin cucumber, tomato, boiled potato, onion and beetroot, dusting chaat masala between the layers.",
+    "Cut into 4 triangles, top with sev and serve immediately. Make to order only - it goes soggy in 5 min. Ticket 4 min."
+   ],
+   "steps_hi": [
+    "यह असली street वाला है - grill नहीं होता, toast कभी नहीं। Staff को shortcut न लेने दें।",
+    "नरम सफेद ब्रेड, किनारे काटे हुए।",
+    "दोनों तरफ butter लगाएं, फिर खूब सारी हरी चटनी।",
+    "पतला खीरा, टमाटर, उबला आलू, प्याज और चुकंदर की परतें लगाएं, हर परत के बीच चाट मसाला छिड़कें।",
+    "4 तिकोने टुकड़े करें, ऊपर सेव डालें और तुरंत दें। सिर्फ order पर बनाएं - 5 min में गीला हो जाता है। Ticket 4 min।"
+   ]
+  },
+  "SOP_CF_AvocadoSalsaToast": {
+   "title_en": "Avocado & Salsa Sourdough Toast",
+   "steps_en": [
+    "Toast thick-cut sourdough properly - a limp base ruins the dish.",
+    "Rub the hot toast with a cut garlic clove and brush with olive oil.",
+    "Smash ripe avocado with lime, salt and chilli flakes AT THE PASS. Avocado browns in 10 min and it is the costliest input in the cafe.",
+    "Top with fresh tomato-onion-coriander salsa, drained of liquid.",
+    "Finish feta or paneer crumble, seeds and cracked pepper. Track avocado ripeness daily - over-ripe stock is pure loss. Ticket 6 min."
+   ],
+   "steps_hi": [
+    "मोटी कटी sourdough को ठीक से toast करें - नरम base पूरी dish खराब कर देता है।",
+    "गरम toast पर कटे लहसुन की कली रगड़ें और olive oil लगाएं।",
+    "पका avocado नींबू, नमक और chilli flakes के साथ pass पर ही मसलें। Avocado 10 min में काला पड़ता है और cafe की सबसे महंगी चीज़ है।",
+    "ऊपर ताज़ा टमाटर-प्याज-धनिया salsa डालें, पानी निकालकर।",
+    "Feta या पनीर का चूरा, seeds और कुटी काली मिर्च डालें। Avocado कितना पका है यह रोज़ देखें - ज़्यादा पका stock सीधा नुकसान है। Ticket 6 min।"
+   ]
+  },
+  "SOP_CF_AvocadoThechaToast": {
+   "title_en": "Avocado, Thecha & Paneer Toast",
+   "steps_en": [
+    "Uses the Indian Kitchen thecha batch - one prep serving two kiosks.",
+    "Toast sourdough thick, rub with garlic and brush olive oil.",
+    "Smash avocado with lime and salt at the pass.",
+    "Crumble tawa-seared paneer over, then dot 15 g thecha on top.",
+    "Finish coriander, lime and a drizzle of olive oil. The cross-cultural signature toast - worth featuring. Ticket 7 min."
+   ],
+   "steps_hi": [
+    "इसमें Indian Kitchen वाला ठेचा batch लगता है - एक prep, दो kiosk।",
+    "Sourdough मोटी toast करें, लहसुन रगड़ें और olive oil लगाएं।",
+    "Pass पर avocado नींबू और नमक के साथ मसलें।",
+    "तवे पर sear किया पनीर तोड़कर ऊपर डालें, फिर 15 g ठेचा जगह-जगह लगाएं।",
+    "धनिया, नींबू और olive oil की drizzle से finish करें। दो संस्कृतियों को जोड़ने वाला signature toast - इसे खास तौर पर दिखाएं। Ticket 7 min।"
+   ]
+  },
+  "SOP_CF_BiscoffCheesecake": {
+   "title_en": "Biscoff Cheesecake",
+   "steps_en": [
+    "Base: crushed speculoos biscuits and melted butter, pressed firm into a lined tin, chilled 30 min.",
+    "Filling: cream cheese, cream, condensed milk and speculoos spread, set with agar for a no-bake version, or baked in a water bath.",
+    "Set 6 hrs minimum, overnight is better. Do not sell an under-set cheesecake.",
+    "Pour a warmed spread glaze on top just before service.",
+    "Cut with a hot, wiped knife between EVERY slice. Serve with a biscuit shard. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "Base: कुटे speculoos biscuit और पिघला butter, tin में दबाकर 30 min ठंडा करें।",
+    "भरावन: cream cheese, cream, condensed milk और speculoos spread - बिना bake वाले के लिए agar से जमाएं, या water bath में bake करें।",
+    "कम से कम 6 घंटे जमाएं, रात भर और बेहतर। आधा जमा cheesecake कभी न बेचें।",
+    "देने से ठीक पहले ऊपर गरम किया spread glaze डालें।",
+    "हर slice के बीच चाकू गरम करके और पोंछकर काटें। Biscuit का टुकड़ा साथ दें। Ticket 3 min।"
+   ]
+  },
+  "SOP_CF_BiscoffShake": {
+   "title_en": "Biscoff Thick Shake",
+   "steps_en": [
+    "Warm 20 g speculoos spread for 10 sec so it blends smooth instead of clumping.",
+    "Blend with 2 scoops vanilla ice cream, 150 ml milk and 2 crushed biscuits.",
+    "Line the glass with spread, then pour the shake.",
+    "Top whipped cream, a whole biscuit and a spread drizzle.",
+    "Watch the cost - imported spread is the single most expensive input on the cold bar. Portion it with a scoop, never by eye. Ticket 4 min."
+   ],
+   "steps_hi": [
+    "20 g speculoos spread 10 second गरम करें ताकि वह चिकना घुले, गुठली न बने।",
+    "2 scoop vanilla ice cream, 150 ml दूध और 2 कुटे biscuit के साथ blend करें।",
+    "Glass की दीवार पर spread लगाएं, फिर shake डालें।",
+    "ऊपर whipped cream, एक पूरा biscuit और spread की drizzle।",
+    "लागत पर नज़र रखें - imported spread cold bar की सबसे महंगी चीज़ है। Scoop से नापकर डालें, अंदाज़े से कभी नहीं। Ticket 4 min।"
+   ]
+  },
+  "SOP_CF_BlueberryCheesecake": {
+   "title_en": "Blueberry Cheesecake",
+   "steps_en": [
+    "Base: digestive biscuit crumb and melted butter, pressed and chilled.",
+    "Filling: cream cheese, cream, condensed milk, lemon zest and juice - the acid is what keeps it from tasting flat.",
+    "Set 6 hrs minimum.",
+    "Blueberry compote made in-house: berries, sugar and lemon cooked to a light set, and COOLED before it goes on. Hot compote melts the top.",
+    "Cut with a hot knife. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "Base: digestive biscuit का चूरा और पिघला butter, दबाकर ठंडा करें।",
+    "भरावन: cream cheese, cream, condensed milk, नींबू का छिलका और रस - इसी खटास से स्वाद सपाट नहीं लगता।",
+    "कम से कम 6 घंटे जमाएं।",
+    "Blueberry compote घर पर बनाएं: berry, चीनी और नींबू हल्का गाढ़ा होने तक पकाएं, और ऊपर डालने से पहले ठंडा करें। गरम compote ऊपर की परत पिघला देता है।",
+    "गरम चाकू से काटें। Ticket 3 min।"
+   ]
+  },
+  "SOP_CF_BlueberryMatcha": {
+   "title_en": "Blueberry Matcha Latte",
+   "steps_en": [
+    "Sift 3 g ceremonial matcha - always sift. Unsifted matcha clumps and will not whisk out.",
+    "Whisk with 50 ml water at 80C, never boiling - boiling water makes matcha bitter. Use a chasen or a frother.",
+    "Build over ice: 25 ml blueberry compote, 150 ml milk, then float the matcha on top.",
+    "Serve layered and unstirred - purple base, green top. The layering is the product.",
+    "Ticket 4 min."
+   ],
+   "steps_hi": [
+    "3 g ceremonial माचा छानें - हमेशा छानें। बिना छना माचा गुठली बना देता है जो फेंटने से नहीं जाती।",
+    "50 ml पानी 80C पर लेकर फेंटें, उबलता पानी कभी नहीं - उबलते पानी से माचा कड़वा हो जाता है। Chasen या frother इस्तेमाल करें।",
+    "बर्फ पर बनाएं: 25 ml blueberry compote, 150 ml दूध, फिर ऊपर माचा तैराएं।",
+    "Layer में बिना मिलाए दें - नीचे बैंगनी, ऊपर हरा। यही layer इसकी जान है।",
+    "Ticket 4 min।"
+   ]
+  },
+  "SOP_CF_BombayVegCheese": {
+   "title_en": "Bombay Veg Cheese Grilled Sandwich",
+   "steps_en": [
+    "Slice cucumber, tomato, boiled potato, onion and beetroot THIN and even - thick slices make the sandwich fall apart.",
+    "Butter both slices of bread edge to edge. Butter waterproofs the bread against the chutney.",
+    "Spread green chutney, layer the veg, dust chaat masala, blanket with grated cheese.",
+    "Grill 4-5 min till the cheese melts and the outside is golden.",
+    "Cut diagonally and serve with ketchup and fries or wedges. Ticket 7 min."
+   ],
+   "steps_hi": [
+    "खीरा, टमाटर, उबला आलू, प्याज और चुकंदर पतला और बराबर काटें - मोटे slice से sandwich बिखर जाता है।",
+    "दोनों slice पर किनारे तक butter लगाएं। Butter ब्रेड को चटनी से बचाता है।",
+    "हरी चटनी लगाएं, सब्ज़ी की परत लगाएं, चाट मसाला छिड़कें, ऊपर कद्दूकस cheese बिछाएं।",
+    "4-5 min grill करें जब तक cheese पिघले और बाहर से सुनहरा हो।",
+    "तिरछा काटकर ketchup और fries या wedges के साथ दें। Ticket 7 min।"
+   ]
+  },
+  "SOP_CF_BrownButterIced": {
+   "title_en": "Brown Butter Iced Latte / Cloud",
+   "steps_en": [
+    "RECIPE NOT YET DEFINED in the menu file - the SOP cell for this dish is blank. Confirm the brown butter element with the owner before selling it.",
+    "Standard iced latte build meanwhile: pull a double espresso, 18 g in / 36 g out.",
+    "Build over ice: the sweetener, espresso, then 150 ml chilled milk. Stir.",
+    "Cloud version: blend the milk with ice to a foam and float it over the espresso.",
+    "TO CONFIRM: the brown butter form (browned-butter syrup, a solid butter whisked in, or a brown-butter sugar), its dose, and whether it is held hot or cold. Ticket 3 min once locked."
+   ],
+   "steps_hi": [
+    "RECIPE अभी तय नहीं है - menu file में इस dish का SOP खाली है। बेचने से पहले brown butter का हिस्सा owner से confirm करें।",
+    "तब तक आम iced latte की तरह बनाएं: double espresso निकालें, 18 g in / 36 g out।",
+    "बर्फ पर बनाएं: मीठा, espresso, फिर 150 ml ठंडा दूध। चलाएं।",
+    "Cloud version: दूध को बर्फ के साथ blend करके foam बनाएं और espresso के ऊपर तैराएं।",
+    "CONFIRM करना है: brown butter किस रूप में (browned-butter syrup, फेंटा हुआ butter, या brown-butter चीनी), कितना, और गरम रखा जाएगा या ठंडा। तय होने पर ticket 3 min।"
+   ]
+  },
+  "SOP_CF_BunMaska": {
+   "title_en": "Bun Maska",
+   "steps_en": [
+    "Use a soft milk bun, ideally baked in-house the same morning.",
+    "Split it horizontally and griddle the cut faces in butter till golden.",
+    "Load 20 g COLD white butter on the hot bun so it melts in streaks. Butter goes on after griddling, never before.",
+    "Optional: a dust of sugar or a smear of jam.",
+    "Serve with chai or filter coffee. Best-margin bakery item - make it the default chai partner. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "नरम milk bun लें, सबसे अच्छा हो कि उसी सुबह घर पर bake किया हो।",
+    "बीच से चीरें और कटे हिस्से butter में तवे पर सुनहरा सेकें।",
+    "गरम bun पर 20 g ठंडा सफेद मक्खन रखें ताकि वह धारियों में पिघले। मक्खन सेकने के बाद लगता है, पहले कभी नहीं।",
+    "चाहें तो थोड़ी चीनी छिड़कें या jam लगाएं।",
+    "चाय या filter coffee के साथ दें। Bakery का सबसे अच्छा margin वाला item - चाय के साथ यही default रखें। Ticket 3 min।"
+   ]
+  },
+  "SOP_CF_CafeLatte": {
+   "title_en": "Cafe Latte",
+   "steps_en": [
+    "Pull a double espresso, 18 g in / 36 g out, 25-30 sec. Check the shot before it meets milk.",
+    "Steam 150 ml full-fat milk to 60-65C. Above 70C the milk scalds and goes thin and sweetless.",
+    "Stretch for 3 sec only, then submerge the wand to roll. A latte needs microfoam, not bubbles.",
+    "Pour from height, then close in for a heart or rosetta.",
+    "Serve at 60C in a pre-warmed cup. Ticket 2 min."
+   ],
+   "steps_hi": [
+    "Double espresso निकालें, 18 g in / 36 g out, 25-30 second। दूध मिलाने से पहले shot देख लें।",
+    "150 ml full-fat दूध 60-65C तक steam करें। 70C से ऊपर दूध जल जाता है और पतला और बेस्वाद हो जाता है।",
+    "सिर्फ 3 second stretch करें, फिर wand डुबोकर roll करें। लाटे में microfoam चाहिए, बुलबुले नहीं।",
+    "ऊंचाई से डालें, फिर पास आकर heart या rosetta बनाएं।",
+    "पहले से गरम cup में 60C पर दें। Ticket 2 min।"
+   ]
+  },
+  "SOP_CF_Cappuccino": {
+   "title_en": "Cappuccino",
+   "steps_en": [
+    "Double espresso, 18 g in / 36 g out.",
+    "Steam 120 ml milk with a longer stretch than a latte - a cappuccino wants 1-1.5 cm of dense foam.",
+    "Target 60-65C. The foam should be glossy, never stiff or dry.",
+    "Pour in a 150-180 ml cup. The ratio is roughly one third espresso, one third milk, one third foam.",
+    "Cocoa dust only on request. Ticket 2 min."
+   ],
+   "steps_hi": [
+    "Double espresso, 18 g in / 36 g out।",
+    "120 ml दूध लाटे से ज़्यादा लंबा stretch करके steam करें - cappuccino में 1-1.5 cm घना foam चाहिए।",
+    "60-65C का target। Foam चमकदार होना चाहिए, सख्त या सूखा नहीं।",
+    "150-180 ml के cup में डालें। अनुपात लगभग एक तिहाई espresso, एक तिहाई दूध, एक तिहाई foam।",
+    "Cocoa सिर्फ मांगने पर छिड़कें। Ticket 2 min।"
+   ]
+  },
+  "SOP_CF_CaramelLatte": {
+   "title_en": "Caramel Latte",
+   "steps_en": [
+    "20 ml in-house caramel sauce in the cup first.",
+    "Pull a double espresso over it and stir to dissolve.",
+    "Steam milk to 60-65C and pour.",
+    "Finish with a caramel drizzle in a cross-hatch on the foam.",
+    "Ticket 2 min."
+   ],
+   "steps_hi": [
+    "20 ml घर का बना caramel sauce पहले cup में डालें।",
+    "उसके ऊपर double espresso निकालें और घोलने के लिए चलाएं।",
+    "दूध 60-65C तक steam करके डालें।",
+    "Foam पर caramel की जाली जैसी drizzle बनाएं।",
+    "Ticket 2 min।"
+   ]
+  },
+  "SOP_CF_CheeseGarlicBread": {
+   "title_en": "Cheese Garlic Bread",
+   "steps_en": [
+    "Spread garlic butter on the split bread.",
+    "Blanket with 60 g mozzarella and a little processed cheese for the pull.",
+    "Bake 220C, 7-8 min till the cheese blisters brown in spots.",
+    "Cut into 6 while hot and separate the fingers so the cheese strings.",
+    "Serve with a chilli dip. Best attach item with pasta and pizza - train staff to offer it. Ticket 8 min."
+   ],
+   "steps_hi": [
+    "चीरी हुई ब्रेड पर garlic butter लगाएं।",
+    "60 g mozzarella और थोड़ा processed cheese बिछाएं - तार उसी से बनती है।",
+    "220C पर 7-8 min bake करें जब तक cheese पर जगह-जगह भूरे छाले पड़ें।",
+    "गरम रहते ही 6 टुकड़े करें और उंगलियां अलग करें ताकि cheese की तार दिखे।",
+    "मिर्च की dip के साथ दें। Pasta और pizza के साथ सबसे अच्छा attach item - staff को यह बताना सिखाएं। Ticket 8 min।"
+   ]
+  },
+  "SOP_CF_CheeseGarlicToast": {
+   "title_en": "Cheese & Garlic Butter Toast",
+   "steps_en": [
+    "Garlic butter: soft butter whipped with chopped garlic, parsley, oregano and chilli flakes. Batch it - it is used across five dishes.",
+    "Slice sourdough or a baguette on the bias, 2 cm thick.",
+    "Spread garlic butter edge to edge. Bare edges burn.",
+    "Top with mozzarella and bake at 220C for 6-7 min till blistered.",
+    "Finish chilli flakes and oregano. Ticket 7 min."
+   ],
+   "steps_hi": [
+    "Garlic butter: नरम butter में कटा लहसुन, parsley, oregano और chilli flakes फेंटें। Batch बनाकर रखें - यह पांच dishes में लगता है।",
+    "Sourdough या baguette तिरछा काटें, 2 cm मोटा।",
+    "Garlic butter किनारे तक लगाएं। खाली किनारे जल जाते हैं।",
+    "ऊपर mozzarella डालें और 220C पर 6-7 min bake करें जब तक छाले पड़ें।",
+    "Chilli flakes और oregano छिड़कें। Ticket 7 min।"
+   ]
+  },
+  "SOP_CF_ChocChipCookie": {
+   "title_en": "Chocolate Chip Cookie",
+   "steps_en": [
+    "Cream butter and sugars, brown and white, for 4 min till pale. This aeration is what gives the chew.",
+    "Egg-free binder: curd or a milk-cornflour slurry. Add flour, salt and soda, and DO NOT overmix.",
+    "Fold in chocolate chunks and chips.",
+    "CHILL the dough 12-24 hrs. This single step is the whole difference between a good cookie and a flat one.",
+    "Bake 180C, 11-13 min. Pull while the centre still looks underdone. Serve warm. Ticket 2 min from batch."
+   ],
+   "steps_hi": [
+    "Butter और दोनों चीनी - भूरी और सफेद - 4 min तक फेंटें जब तक हल्की हो जाएं। इसी हवा से cookie चबाने वाली बनती है।",
+    "अंडे की जगह: दही या दूध-cornflour का घोल। आटा, नमक और सोडा डालें, और ज़्यादा न मिलाएं।",
+    "Chocolate के टुकड़े और chips मिलाएं।",
+    "आटे को 12-24 घंटे ठंडा करें। बस यही एक step अच्छी cookie और चपटी cookie का पूरा फर्क है।",
+    "180C पर 11-13 min bake करें। बीच का हिस्सा कच्चा दिखते ही निकाल लें। गरम दें। Batch से ticket 2 min।"
+   ]
+  },
+  "SOP_CF_ClassicIced": {
+   "title_en": "Classic Iced Latte / Cloud Coffee",
+   "steps_en": [
+    "Pull a double espresso, 18 g in / 36 g out.",
+    "Pour over a full glass of ice, then 150 ml chilled milk.",
+    "Cloud version: blend the milk with ice to a thick foam and layer it over the espresso for the two-tone look.",
+    "Sweeten only on request. The default is unsweetened.",
+    "The benchmark drink - if this is right, the machine is dialled in. Ticket 2 min."
+   ],
+   "steps_hi": [
+    "Double espresso निकालें, 18 g in / 36 g out।",
+    "बर्फ से भरे glass में डालें, फिर 150 ml ठंडा दूध।",
+    "Cloud version: दूध को बर्फ के साथ blend करके गाढ़ा foam बनाएं और espresso के ऊपर layer करें - दो रंग का look आता है।",
+    "मीठा सिर्फ मांगने पर। Default बिना चीनी है।",
+    "यही benchmark drink है - अगर यह सही बनी, तो machine dial in है। Ticket 2 min।"
+   ]
+  },
+  "SOP_CF_CoconutColdBrew": {
+   "title_en": "Coconut Cold Brew (Dairy-Free)",
+   "steps_en": [
+    "Shake 120 ml cold brew concentrate with 60 ml coconut milk or cream and 15 ml coconut syrup over ice.",
+    "Double-strain into a glass over fresh ice.",
+    "Float a little coconut cream on top.",
+    "Garnish toasted coconut flakes.",
+    "Doubles as the dairy-free option on the board - flag it as vegan. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "120 ml cold brew concentrate, 60 ml नारियल का दूध या cream और 15 ml coconut syrup बर्फ के साथ shake करें।",
+    "दो बार छानकर ताज़ी बर्फ वाले glass में डालें।",
+    "ऊपर थोड़ी नारियल cream तैराएं।",
+    "भुने नारियल के flakes लगाएं।",
+    "Board पर यही dairy-free option भी है - इसे vegan बताएं। Ticket 3 min।"
+   ]
+  },
+  "SOP_CF_CoconutIced": {
+   "title_en": "Coconut Iced Latte / Cloud",
+   "steps_en": [
+    "Pull a double espresso.",
+    "Build over ice: 20 ml coconut syrup, espresso, 150 ml coconut milk, or dairy milk if the guest prefers.",
+    "Cloud version: blend the coconut milk with ice till foamy and layer it.",
+    "Garnish toasted coconut flakes.",
+    "This is the default dairy-free coffee - train staff to offer it when asked. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "Double espresso निकालें।",
+    "बर्फ पर बनाएं: 20 ml coconut syrup, espresso, 150 ml नारियल का दूध - या guest चाहे तो आम दूध।",
+    "Cloud version: नारियल का दूध बर्फ के साथ blend करके foam बनाएं और layer करें।",
+    "भुने नारियल के flakes लगाएं।",
+    "यही हमारी default dairy-free coffee है - staff को सिखाएं कि पूछने पर यही बताएं। Ticket 3 min।"
+   ]
+  },
+  "SOP_CF_CoconutMangoMatcha": {
+   "title_en": "Coconut Mango Matcha (Vegan)",
+   "steps_en": [
+    "Sift and whisk 3 g matcha with 50 ml water at 80C.",
+    "Build over ice: 35 ml mango puree, 10 ml coconut syrup, 130 ml coconut milk.",
+    "Float the matcha last for a three-tone layer - yellow, white, green.",
+    "Garnish toasted coconut and a mango cube.",
+    "The most photogenic drink on the cafe board - place it where guests can see it being made. Ticket 4 min."
+   ],
+   "steps_hi": [
+    "3 g माचा छानकर 50 ml पानी 80C पर फेंटें।",
+    "बर्फ पर बनाएं: 35 ml आम का puree, 10 ml coconut syrup, 130 ml नारियल का दूध।",
+    "माचा सबसे बाद में तैराएं ताकि तीन रंग की layer बने - पीला, सफेद, हरा।",
+    "भुना नारियल और आम का टुकड़ा लगाएं।",
+    "Cafe board की सबसे photogenic drink - इसे वहीं बनाएं जहां guest बनता देख सकें। Ticket 4 min।"
+   ]
+  },
+  "SOP_CF_CoconutMatcha": {
+   "title_en": "Coconut Matcha Latte (Vegan)",
+   "steps_en": [
+    "Sift and whisk 3 g matcha with 50 ml water at 80C.",
+    "Build over ice: 15 ml coconut syrup, 150 ml coconut milk, matcha floated over.",
+    "Garnish toasted coconut flakes.",
+    "Fully dairy-free - flag it as vegan on the board.",
+    "Ticket 4 min."
+   ],
+   "steps_hi": [
+    "3 g माचा छानकर 50 ml पानी 80C पर फेंटें।",
+    "बर्फ पर बनाएं: 15 ml coconut syrup, 150 ml नारियल का दूध, ऊपर माचा तैराया हुआ।",
+    "भुने नारियल के flakes लगाएं।",
+    "पूरी तरह dairy-free - board पर इसे vegan बताएं।",
+    "Ticket 4 min।"
+   ]
+  },
+  "SOP_CF_ColdBrewClassic": {
+   "title_en": "Classic Cold Brew (Black, Over Ice)",
+   "steps_en": [
+    "Coarse grind, 1:8 coffee to cold filtered water. Steep 16-18 hrs at 4C in the chiller, NOT at room temperature - Sikar summers make that a food-safety risk.",
+    "Filter twice: coarse mesh, then paper.",
+    "Store the concentrate in a labelled bottle. 7-day shelf life, and date every batch.",
+    "Serve 1 part concentrate to 2 parts water over ice.",
+    "Garnish an orange peel twist. Batch 5 L at a time - this is your highest-margin cold drink. Ticket 1 min."
+   ],
+   "steps_hi": [
+    "मोटा grind, 1:8 coffee और ठंडा filter पानी। Chiller में 4C पर 16-18 घंटे भिगोएं, room temperature पर नहीं - सीकर की गर्मी में वह food-safety का खतरा है।",
+    "दो बार छानें: पहले मोटी जाली, फिर paper।",
+    "Concentrate label लगी बोतल में रखें। 7 दिन चलता है, और हर batch पर तारीख लिखें।",
+    "1 हिस्सा concentrate और 2 हिस्सा पानी बर्फ पर डालकर दें।",
+    "संतरे के छिलके का twist डालें। एक बार में 5 L बनाएं - यही सबसे ज़्यादा margin वाली ठंडी drink है। Ticket 1 min।"
+   ]
+  },
+  "SOP_CF_CreamyPesto": {
+   "title_en": "Creamy Pesto Pasta",
+   "steps_en": [
+    "Pesto: basil, garlic, cashew, parmesan-style cheese, olive oil, blitzed COLD in short pulses.",
+    "Warm the cream gently, then whisk the pesto in OFF the heat. Cooking pesto turns it army green and bitter.",
+    "Toss the al dente pasta through with pasta water.",
+    "Add sauteed mushroom, cherry tomato or grilled paneer as ordered.",
+    "Finish toasted cashew and cheese. Ticket 9 min."
+   ],
+   "steps_hi": [
+    "Pesto: basil, लहसुन, काजू, parmesan जैसा cheese, olive oil - ठंडा और छोटे pulse में पीसें।",
+    "Cream हल्की गरम करें, फिर आंच से उतारकर pesto फेंटते हुए मिलाएं। Pesto पकाने से वह फौजी हरा और कड़वा हो जाता है।",
+    "Al dente pasta को pasta के पानी के साथ toss करें।",
+    "Order के हिसाब से भुना मशरूम, cherry tomato या grill किया पनीर डालें।",
+    "भुने काजू और cheese से finish करें। Ticket 9 min।"
+   ]
+  },
+  "SOP_CF_Croissant": {
+   "title_en": "Butter Croissant",
+   "steps_en": [
+    "Laminated dough: 3 letter folds with a butter block, resting 30 min chilled between each. The butter must stay COLD throughout or the layers merge.",
+    "Shape, then prove 2-3 hrs at 26C. Under-proved croissants come out dense.",
+    "Bake 200C for 8 min, then 180C for 10-12 min.",
+    "Cool fully on a rack - the inside is still setting.",
+    "Serve same day only. Day-old croissants become almond croissants or French toast, never sold as fresh. Ticket 2 min from batch."
+   ],
+   "steps_hi": [
+    "Laminated आटा: butter की परत के साथ 3 बार तह करें, हर तह के बीच 30 min ठंडा रखें। Butter पूरे समय ठंडा रहना चाहिए वरना परतें आपस में मिल जाती हैं।",
+    "आकार दें, फिर 26C पर 2-3 घंटे फूलने दें। कम फूला croissant भारी बनता है।",
+    "200C पर 8 min bake करें, फिर 180C पर 10-12 min।",
+    "Rack पर पूरी तरह ठंडा करें - अंदर से अभी सेट हो रहा होता है।",
+    "सिर्फ उसी दिन बेचें। एक दिन पुराने croissant से almond croissant या French toast बनाएं, ताज़ा कहकर कभी न बेचें। Batch से ticket 2 min।"
+   ]
+  },
+  "SOP_CF_DryFruitShake": {
+   "title_en": "Dry Fruit Energy Shake",
+   "steps_en": [
+    "Soak almond, cashew, pistachio, walnut, date and fig overnight - soaking is what makes it blend smooth instead of gritty.",
+    "Blend the soaked fruit and nuts with 200 ml milk to a fine paste FIRST, then add the ice cream.",
+    "Sweeten with date paste rather than sugar, and say so on the menu.",
+    "Strain once for a clean texture, then top with slivered nuts and saffron.",
+    "Strongest seller with families and older guests - position it opposite the coffee shakes. Ticket 4 min."
+   ],
+   "steps_hi": [
+    "बादाम, काजू, पिस्ता, अखरोट, खजूर और अंजीर रात भर भिगोएं - भिगोने से ही यह चिकना पिसता है, वरना किरकिरा रहता है।",
+    "भीगे मेवे और फल पहले 200 ml दूध के साथ बारीक paste बनाएं, उसके बाद ice cream डालें।",
+    "चीनी के बजाय खजूर के paste से मीठा करें, और menu पर यह लिखें।",
+    "साफ texture के लिए एक बार छानें, फिर ऊपर कटे मेवे और केसर डालें।",
+    "परिवारों और बड़ी उम्र के guests में सबसे ज़्यादा बिकता है - इसे coffee shakes के सामने रखें। Ticket 4 min।"
+   ]
+  },
+  "SOP_CF_Espresso": {
+   "title_en": "Espresso · Single / Double",
+   "steps_en": [
+    "Single 9 g in / 18 g out. Double 18 g in / 36 g out.",
+    "Target 25-30 sec extraction at 93C and 9 bar.",
+    "Purge the group head and wipe the basket before every shot.",
+    "Check the crema: hazelnut colour, 2-3 mm. Pale and fast means grind finer; dark and slow means coarser.",
+    "Serve in a warmed demitasse with sparkling water alongside. Dial in at open and after every bean change. Ticket 1 min."
+   ],
+   "steps_hi": [
+    "Single 9 g in / 18 g out। Double 18 g in / 36 g out।",
+    "93C और 9 bar पर 25-30 second extraction का target।",
+    "हर shot से पहले group head purge करें और basket पोंछें।",
+    "Crema देखें: hazelnut रंग, 2-3 mm। हल्का और तेज़ निकले तो grind बारीक करें; गहरा और धीमा निकले तो मोटा।",
+    "गरम demitasse में sparkling water के साथ दें। Open पर और हर bean बदलने के बाद dial in करें। Ticket 1 min।"
+   ]
+  },
+  "SOP_CF_FarmFreshClassic": {
+   "title_en": "Farm Fresh Veg Pizza · Classic Crust",
+   "steps_en": [
+    "Prep the veg in advance: capsicum, onion, tomato, mushroom, sweet corn, olive, jalapeno - all cut even and held dry.",
+    "Stretch a 220 g classic crust base.",
+    "Sauce, then cheese, then veg. Do not overload - wet veg makes the centre soggy.",
+    "Bake 280-300C, 5-7 min.",
+    "Finish oregano, chilli flakes and olive oil. The safest choice for a mixed family table. Ticket 10 min."
+   ],
+   "steps_hi": [
+    "सब्ज़ी पहले से काट लें: शिमला मिर्च, प्याज, टमाटर, मशरूम, मीठा corn, olive, jalapeno - सब बराबर कटे और सूखे रखें।",
+    "220 g की classic crust की लोई खींचें।",
+    "पहले sauce, फिर cheese, फिर सब्ज़ी। ज़्यादा न भरें - गीली सब्ज़ी से बीच का हिस्सा गीला हो जाता है।",
+    "280-300C पर 5-7 min bake करें।",
+    "Oregano, chilli flakes और olive oil से finish करें। मिले-जुले परिवार की table के लिए सबसे safe choice। Ticket 10 min।"
+   ]
+  },
+  "SOP_CF_FarmFreshThin": {
+   "title_en": "Farm Fresh Veg Pizza · Crispy Thin Crust",
+   "steps_en": [
+    "Use the low-hydration thin-crust dough, 180 g ball.",
+    "Stretch thin and dock the base.",
+    "Top LIGHTER than the classic crust version - fewer, thinner veg, or the base will not crisp.",
+    "Bake 300C, 4-6 min.",
+    "Cut into 8 with a wheel and serve immediately - a thin crust softens fast. Ticket 9 min."
+   ],
+   "steps_hi": [
+    "कम hydration वाला thin-crust आटा लें, 180 g की लोई।",
+    "पतला खींचें और base को गोदें।",
+    "Classic से भी कम डालें - कम और पतली सब्ज़ी, वरना base crisp नहीं होगा।",
+    "300C पर 4-6 min bake करें।",
+    "Cutter से 8 टुकड़े करें और तुरंत दें - thin crust जल्दी नरम हो जाता है। Ticket 9 min।"
+   ]
+  },
+  "SOP_CF_FrappeBiscoff": {
+   "title_en": "Biscoff Frappe",
+   "steps_en": [
+    "Warm 20 g speculoos spread so it emulsifies rather than clumping.",
+    "Blend: double espresso, the spread, 2 crushed biscuits, 150 ml milk, 1 scoop ice cream, ice.",
+    "Blend 40 sec.",
+    "Top whipped cream, a whole biscuit and a spread drizzle.",
+    "The premium price is justified by the imported input - but track the cost per glass weekly. Ticket 4 min."
+   ],
+   "steps_hi": [
+    "20 g speculoos spread थोड़ा गरम करें ताकि वह घुल जाए, गुठली न बने।",
+    "Blend करें: double espresso, spread, 2 कुटे biscuit, 150 ml दूध, 1 scoop ice cream, बर्फ।",
+    "40 second blend करें।",
+    "ऊपर whipped cream, एक पूरा biscuit और spread की drizzle।",
+    "ऊंचा दाम imported सामान की वजह से सही है - पर हर glass की लागत हफ्ते में एक बार ज़रूर देखें। Ticket 4 min।"
+   ]
+  },
+  "SOP_CF_FrappeCaramel": {
+   "title_en": "Caramel Frappe",
+   "steps_en": [
+    "Use the in-house caramel sauce batch.",
+    "Blend: double espresso, 25 ml caramel, 150 ml milk, 1 scoop ice cream, ice.",
+    "Blend 35 sec.",
+    "Line the glass with caramel, pour, then top whipped cream and a caramel drizzle.",
+    "Making caramel in-house instead of buying it saves roughly half the cost per glass. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "घर पर बने caramel sauce का batch इस्तेमाल करें।",
+    "Blend करें: double espresso, 25 ml caramel, 150 ml दूध, 1 scoop ice cream, बर्फ।",
+    "35 second blend करें।",
+    "Glass की दीवार पर caramel लगाएं, drink डालें, फिर ऊपर whipped cream और caramel की drizzle।",
+    "Caramel खरीदने के बजाय घर पर बनाने से हर glass की लागत लगभग आधी हो जाती है। Ticket 3 min।"
+   ]
+  },
+  "SOP_CF_FrappeClassic": {
+   "title_en": "Classic Cold Coffee Frappe",
+   "steps_en": [
+    "Blend: double espresso (or a 20 g instant-coffee base), 150 ml chilled milk, 1 scoop vanilla ice cream, 15 ml sugar syrup, 6-8 ice cubes.",
+    "Blend 35-40 sec on high till there are no ice shards left.",
+    "Check the pour - it should ribbon, not splash. Thin frappe is the commonest complaint.",
+    "Top whipped cream and a chocolate drizzle.",
+    "Volume driver of the whole cafe - dial the recipe and never let staff free-pour it. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "Blend करें: double espresso (या 20 g instant coffee base), 150 ml ठंडा दूध, 1 scoop vanilla ice cream, 15 ml sugar syrup, 6-8 बर्फ के टुकड़े।",
+    "तेज़ speed पर 35-40 second blend करें जब तक बर्फ का एक भी टुकड़ा न बचे।",
+    "डालते समय देखें - यह रिबन की तरह गिरना चाहिए, छपाक नहीं। पतला frappe सबसे आम शिकायत है।",
+    "ऊपर whipped cream और chocolate की drizzle।",
+    "पूरे cafe का volume इसी से चलता है - recipe तय रखें और staff को अंदाज़े से डालने न दें। Ticket 3 min।"
+   ]
+  },
+  "SOP_CF_FrappeDoubleChoc": {
+   "title_en": "Double Chocolate Chip Frappe",
+   "steps_en": [
+    "Blend: double espresso, 25 ml chocolate sauce, 20 g chocolate chips, 150 ml milk, 1 scoop ice cream, ice.",
+    "Blend 30 sec - leave some chips WHOLE for texture. Over-blending gives a flat brown drink.",
+    "Line the glass with chocolate sauce.",
+    "Top whipped cream and more chips.",
+    "The kids and teen default - keep it prominent on the board. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "Blend करें: double espresso, 25 ml chocolate sauce, 20 g chocolate chips, 150 ml दूध, 1 scoop ice cream, बर्फ।",
+    "30 second blend करें - कुछ chips साबुत रहने दें, texture उसी से आता है। ज़्यादा blend करने से drink सपाट भूरी हो जाती है।",
+    "Glass की दीवार पर chocolate sauce लगाएं।",
+    "ऊपर whipped cream और और chips डालें।",
+    "बच्चों और teenagers की पहली पसंद - इसे board पर सामने रखें। Ticket 3 min।"
+   ]
+  },
+  "SOP_CF_FrappeHazelnut": {
+   "title_en": "Hazelnut Chocolate Frappe",
+   "steps_en": [
+    "Line the glass with 20 g chocolate-hazelnut spread.",
+    "Blend: double espresso, 25 g spread, 150 ml milk, 1 scoop ice cream, ice.",
+    "Blend 40 sec - the spread needs longer to emulsify fully.",
+    "Top whipped cream, crushed hazelnut and a chocolate drizzle.",
+    "Portion the spread with a scoop. Free-pouring it will wreck the margin. Ticket 4 min."
+   ],
+   "steps_hi": [
+    "Glass की दीवार पर 20 g chocolate-hazelnut spread लगाएं।",
+    "Blend करें: double espresso, 25 g spread, 150 ml दूध, 1 scoop ice cream, बर्फ।",
+    "40 second blend करें - spread को पूरी तरह घुलने में ज़्यादा समय लगता है।",
+    "ऊपर whipped cream, कुटी hazelnut और chocolate की drizzle।",
+    "Spread scoop से नापकर डालें। अंदाज़े से डालने पर margin खत्म हो जाएगा। Ticket 4 min।"
+   ]
+  },
+  "SOP_CF_FrappeIrish": {
+   "title_en": "Irish Cream Frappe (Non-Alcoholic)",
+   "steps_en": [
+    "NON-ALCOHOLIC - use Irish-cream flavour syrup only. Make this explicit on the menu and in staff training.",
+    "Blend: double espresso, 25 ml Irish-cream syrup, 150 ml milk, 1 scoop ice cream, ice.",
+    "Blend 35 sec.",
+    "Top whipped cream, a dust of cocoa and a coffee bean.",
+    "Ticket 3 min."
+   ],
+   "steps_hi": [
+    "इसमें शराब नहीं है - सिर्फ Irish-cream flavour syrup इस्तेमाल करें। Menu पर और staff training में यह साफ बताएं।",
+    "Blend करें: double espresso, 25 ml Irish-cream syrup, 150 ml दूध, 1 scoop ice cream, बर्फ।",
+    "35 second blend करें।",
+    "ऊपर whipped cream, थोड़ा cocoa और एक coffee bean।",
+    "Ticket 3 min।"
+   ]
+  },
+  "SOP_CF_FrappePeanut": {
+   "title_en": "Peanut Butter Frappe",
+   "steps_en": [
+    "Blend: double espresso, 25 g natural peanut butter, 150 ml milk, 1 scoop ice cream, a pinch of salt, ice.",
+    "Blend 40 sec till completely smooth.",
+    "Optional banana for body, at almost no cost.",
+    "Top whipped cream, crushed peanut and a caramel drizzle.",
+    "Best margin in the frappe family - peanut butter costs a fraction of imported spreads. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "Blend करें: double espresso, 25 g natural peanut butter, 150 ml दूध, 1 scoop ice cream, चुटकी नमक, बर्फ।",
+    "40 second blend करें जब तक पूरी तरह चिकना हो जाए।",
+    "चाहें तो केला डालें - gaadhapan आता है और लागत लगभग शून्य।",
+    "ऊपर whipped cream, कुटी मूंगफली और caramel की drizzle।",
+    "Frappe family में सबसे अच्छा margin - peanut butter imported spread से कई गुना सस्ता है। Ticket 3 min।"
+   ]
+  },
+  "SOP_CF_FrenchPress": {
+   "title_en": "Classic French Press (2 Cups)",
+   "steps_en": [
+    "Coarse grind, 30 g coffee to 500 ml water at 94C.",
+    "Pour, stir the crust at 4 min, then skim the foam and floating grounds off the top.",
+    "Steep to 8 min total, then plunge SLOWLY and steadily.",
+    "Decant immediately into a serving carafe - coffee left on the grounds keeps extracting and turns harsh.",
+    "Serve as a 2-cup carafe. Good sharing format for highway tables. Ticket 9 min."
+   ],
+   "steps_hi": [
+    "मोटा grind, 30 g coffee और 500 ml पानी 94C पर।",
+    "डालें, 4 min पर ऊपर जमी परत चलाएं, फिर ऊपर का झाग और तैरते कण निकाल दें।",
+    "कुल 8 min तक भीगने दें, फिर plunger धीरे और बराबर दबाव से दबाएं।",
+    "तुरंत serving carafe में निकाल लें - coffee अगर कणों पर पड़ी रहे तो extract होती रहती है और कड़वी हो जाती है।",
+    "2 cup के carafe के रूप में दें। Highway tables पर sharing के लिए अच्छा format। Ticket 9 min।"
+   ]
+  },
+  "SOP_CF_GarlicBread": {
+   "title_en": "Garlic Bread",
+   "steps_en": [
+    "Use the batched garlic butter - butter, garlic, parsley, oregano, chilli flakes.",
+    "Split a baguette, or use a pizza-dough base, and spread garlic butter right to the edges.",
+    "Bake 220C for 6-8 min till the edges crisp and the centre stays soft.",
+    "Cut into 6 fingers.",
+    "Serve hot with a dip. Cheapest input on the Bites board - always suggest it as a starter while other food cooks. Ticket 7 min."
+   ],
+   "steps_hi": [
+    "Batch में बना garlic butter लें - butter, लहसुन, parsley, oregano, chilli flakes।",
+    "Baguette चीरें या pizza के आटे का base लें, और garlic butter किनारे तक लगाएं।",
+    "220C पर 6-8 min bake करें जब तक किनारे crisp हों और बीच नरम रहे।",
+    "6 उंगलियों में काटें।",
+    "गरम, dip के साथ दें। Bites board की सबसे सस्ती चीज़ - बाकी खाना बनते समय starter के तौर पर हमेशा यही बताएं। Ticket 7 min।"
+   ]
+  },
+  "SOP_CF_GarlicChutneyCheese": {
+   "title_en": "Garlic Chutney Cheese Sandwich",
+   "steps_en": [
+    "Garlic chutney: dry red chilli, garlic and roasted peanut, ground coarse with a little oil. Make it fresh daily.",
+    "Butter the bread and spread 15 g garlic chutney on both faces.",
+    "Layer grated cheese - a mozzarella and processed blend - and thin onion.",
+    "Grill till the cheese pulls.",
+    "Cut and serve with extra chutney on the side. Deceptively cheap to make - one of the best margin sandwiches on the board. Ticket 6 min."
+   ],
+   "steps_hi": [
+    "लहसुन की चटनी: सूखी लाल मिर्च, लहसुन और भुनी मूंगफली, थोड़े तेल के साथ दरदरा पीसें। रोज़ ताज़ी बनाएं।",
+    "ब्रेड पर butter लगाएं और दोनों तरफ 15 g लहसुन की चटनी फैलाएं।",
+    "कद्दूकस cheese - mozzarella और processed का mix - और पतली प्याज की परत लगाएं।",
+    "Cheese की तार बनने तक grill करें।",
+    "काटकर साथ में थोड़ी और चटनी दें। बनाने में बहुत सस्ता - board के सबसे अच्छे margin वाले sandwich में से एक। Ticket 6 min।"
+   ]
+  },
+  "SOP_CF_GochujangBurger": {
+   "title_en": "Korean Gochujang Paneer Burger",
+   "steps_en": [
+    "Cut paneer into a burger-sized slab, dredge in a cornflour-rice flour batter and fry till crisp.",
+    "Glaze in warm gochujang sauce - gochujang, soy, honey, garlic, sesame oil, rice vinegar. Glaze at the LAST second or the crust goes soft.",
+    "Slaw: shredded cabbage, carrot and spring onion tossed with mayo and vinegar. Keep it chilled and crisp.",
+    "Build: toasted brioche base, garlic mayo, lettuce, glazed paneer, slaw, chimichurri, crown.",
+    "Skewer and serve with fries. SOURCING: gochujang is not available in Sikar - source it from Jaipur or online and hold buffer stock. Ticket 9 min."
+   ],
+   "steps_hi": [
+    "पनीर को burger के नाप का slab काटें, cornflour-चावल के आटे के घोल में लपेटकर crisp होने तक तलें।",
+    "गरम gochujang sauce में glaze करें - gochujang, soy, शहद, लहसुन, तिल का तेल, चावल का सिरका। Glaze बिल्कुल आखिरी second पर करें वरना ऊपर की परत नरम पड़ जाती है।",
+    "Slaw: कटी पत्तागोभी, गाजर और हरी प्याज mayo और सिरके के साथ। ठंडी और कुरकुरी रखें।",
+    "बनाएं: सेका brioche नीचे, garlic mayo, lettuce, glaze किया पनीर, slaw, चिमिचुरी, ऊपर का bun।",
+    "सीख लगाकर fries के साथ दें। खरीद: gochujang सीकर में नहीं मिलता - जयपुर से या online मंगाएं और buffer stock रखें। Ticket 9 min।"
+   ]
+  },
+  "SOP_CF_HazelnutCortado": {
+   "title_en": "Hazelnut Cortado",
+   "steps_en": [
+    "Double espresso into a 120 ml glass.",
+    "Add 10 ml hazelnut syrup - a cortado is small, so the syrup dose is half a latte's.",
+    "Steam just 60 ml milk with minimal foam. A cortado is equal parts espresso and milk.",
+    "Pour to fill. No art required - texture matters more.",
+    "Serve in a glass so the layers show. Ticket 2 min."
+   ],
+   "steps_hi": [
+    "120 ml के glass में double espresso।",
+    "10 ml hazelnut syrup डालें - cortado छोटा होता है, इसलिए syrup लाटे से आधा।",
+    "सिर्फ 60 ml दूध कम foam के साथ steam करें। Cortado में espresso और दूध बराबर होते हैं।",
+    "भरकर डालें। Art की ज़रूरत नहीं - texture ज़्यादा मायने रखता है।",
+    "Glass में दें ताकि layers दिखें। Ticket 2 min।"
+   ]
+  },
+  "SOP_CF_HazelnutIced": {
+   "title_en": "Hazelnut Iced Latte / Cloud",
+   "steps_en": [
+    "Pull a double espresso.",
+    "Build over ice: 20 ml hazelnut syrup, espresso, 150 ml chilled milk.",
+    "Cloud version: blend milk and ice to a foam and float it over the espresso.",
+    "Garnish crushed roasted hazelnut.",
+    "Ticket 3 min."
+   ],
+   "steps_hi": [
+    "Double espresso निकालें।",
+    "बर्फ पर बनाएं: 20 ml hazelnut syrup, espresso, 150 ml ठंडा दूध।",
+    "Cloud version: दूध और बर्फ blend करके foam बनाएं और espresso के ऊपर तैराएं।",
+    "कुटी भुनी hazelnut लगाएं।",
+    "Ticket 3 min।"
+   ]
+  },
+  "SOP_CF_HazelnutShake": {
+   "title_en": "Hazelnut Chocolate Thick Shake",
+   "steps_en": [
+    "Smear 25 g chocolate-hazelnut spread around the INSIDE of the glass first - visual and flavour in one step.",
+    "Blend 2 scoops vanilla ice cream, 150 ml milk, 25 g more spread and 10 g roasted hazelnut.",
+    "Blend 30 sec.",
+    "Pour, then top with whipped cream, crushed hazelnut and a chocolate drizzle.",
+    "Highest-selling shake with the student crowd. Ticket 4 min."
+   ],
+   "steps_hi": [
+    "पहले glass के अंदर 25 g chocolate-hazelnut spread लगाएं - दिखने में भी और स्वाद में भी, एक ही step में।",
+    "2 scoop vanilla ice cream, 150 ml दूध, 25 g और spread और 10 g भुनी hazelnut blend करें।",
+    "30 second blend करें।",
+    "डालें, फिर ऊपर whipped cream, कुटी hazelnut और chocolate की drizzle।",
+    "Students में सबसे ज़्यादा बिकने वाला shake। Ticket 4 min।"
+   ]
+  },
+  "SOP_CF_HoneyV60": {
+   "title_en": "Honey-Process Pour Over (Single Origin)",
+   "steps_en": [
+    "Beans: honey-process Indian single origin, rested 7-21 days post-roast. Grind medium-coarse to order.",
+    "Dose 18 g to 300 g water at 92C. Rinse the filter and discard the rinse water.",
+    "Bloom with 50 g water for 40 sec, then 3 pours to 300 g.",
+    "Total brew time 2:45-3:15. Over 3:30 it turns bitter and the fruit note is lost.",
+    "Serve black in a glass carafe with a tasting card naming the farm. NEVER offer sugar unprompted - the no-sugar story is the product. Ticket 5 min."
+   ],
+   "steps_hi": [
+    "Beans: honey-process Indian single origin, roast के 7-21 दिन बाद। Order पर medium-coarse grind करें।",
+    "18 g coffee और 300 g पानी 92C पर। Filter को धोएं और वह पानी फेंक दें।",
+    "50 g पानी से 40 second bloom करें, फिर 3 pour में 300 g तक पहुंचें।",
+    "कुल brew time 2:45-3:15। 3:30 से ऊपर यह कड़वी हो जाती है और फल जैसा स्वाद खत्म हो जाता है।",
+    "Glass carafe में black दें, साथ में tasting card जिस पर farm का नाम हो। बिना पूछे चीनी कभी न दें - बिना चीनी होना ही इसकी खासियत है। Ticket 5 min।"
+   ]
+  },
+  "SOP_CF_HotChocClassic": {
+   "title_en": "Classic Hot Chocolate",
+   "steps_en": [
+    "Real chocolate, not cocoa powder alone: melt 30 g milk chocolate with a little hot milk to a smooth ganache.",
+    "Whisk in 180 ml steamed milk gradually so it emulsifies rather than splitting.",
+    "Add a pinch of salt and a drop of vanilla.",
+    "Serve at 65C.",
+    "Top whipped cream, marshmallow and cocoa dust. Biggest winter seller - promote it November to February. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "असली chocolate, सिर्फ cocoa powder नहीं: 30 g milk chocolate थोड़े गरम दूध में पिघलाकर चिकनी ganache बनाएं।",
+    "180 ml steam किया दूध धीरे-धीरे फेंटते हुए मिलाएं ताकि emulsify हो, फटे नहीं।",
+    "चुटकी नमक और एक बूंद vanilla डालें।",
+    "65C पर दें।",
+    "ऊपर whipped cream, marshmallow और cocoa डालें। सर्दियों की सबसे बड़ी seller - नवंबर से फरवरी तक इसे promote करें। Ticket 3 min।"
+   ]
+  },
+  "SOP_CF_HotChocDark": {
+   "title_en": "Dark Hot Chocolate (65%)",
+   "steps_en": [
+    "Use 65% couverture - the percentage is on the menu, so it has to be on the shelf.",
+    "Melt 35 g chocolate with hot milk into a ganache.",
+    "Whisk in 180 ml steamed milk. Sweeten lightly - the point is the bitterness.",
+    "Serve at 65C with a small square of chocolate on the saucer.",
+    "Position it for adults. The classic version is for kids. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "65% couverture इस्तेमाल करें - percentage menu पर लिखा है, तो shelf पर भी वही होना चाहिए।",
+    "35 g chocolate गरम दूध में पिघलाकर ganache बनाएं।",
+    "180 ml steam किया दूध फेंटते हुए मिलाएं। मीठा हल्का रखें - इसकी जान कड़वाहट है।",
+    "65C पर दें, saucer पर chocolate का छोटा टुकड़ा रखकर।",
+    "इसे बड़ों के लिए बताएं। Classic version बच्चों के लिए है। Ticket 3 min।"
+   ]
+  },
+  "SOP_CF_HotChocHazelnut": {
+   "title_en": "Hazelnut Hot Chocolate",
+   "steps_en": [
+    "Melt 25 g milk chocolate and 20 g chocolate-hazelnut spread together in hot milk.",
+    "Whisk in 180 ml steamed milk to a smooth emulsion.",
+    "Add a drop of hazelnut syrup if a stronger nut note is wanted.",
+    "Top whipped cream and crushed roasted hazelnut.",
+    "Ticket 3 min."
+   ],
+   "steps_hi": [
+    "25 g milk chocolate और 20 g chocolate-hazelnut spread गरम दूध में एक साथ पिघलाएं।",
+    "180 ml steam किया दूध फेंटते हुए मिलाएं जब तक चिकना emulsion बने।",
+    "अगर nut का स्वाद तेज़ चाहिए तो एक बूंद hazelnut syrup डालें।",
+    "ऊपर whipped cream और कुटी भुनी hazelnut डालें।",
+    "Ticket 3 min।"
+   ]
+  },
+  "SOP_CF_HotMatcha": {
+   "title_en": "Hot Matcha Latte",
+   "steps_en": [
+    "Sift 3 g ceremonial matcha into a bowl.",
+    "Whisk with 50 ml water at 80C in a W motion till frothy and lump-free. Never use boiling water.",
+    "Steam 150 ml milk to 60C only - matcha scalds more easily than coffee.",
+    "Pour the milk into the matcha, not the other way round.",
+    "Dust matcha powder on the foam. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "3 g ceremonial माचा छानकर bowl में डालें।",
+    "50 ml पानी 80C पर लेकर W के आकार में फेंटें जब तक झाग आए और गुठली न रहे। उबलता पानी कभी नहीं।",
+    "150 ml दूध सिर्फ 60C तक steam करें - माचा coffee से जल्दी जलता है।",
+    "दूध माचे में डालें, माचा दूध में नहीं।",
+    "Foam पर माचा powder छिड़कें। Ticket 3 min।"
+   ]
+  },
+  "SOP_CF_IcedLemonTea": {
+   "title_en": "Iced Lemon Tea",
+   "steps_en": [
+    "Brew strong black tea at twice the normal strength, then cool it fast over an ice bath - hot tea poured on ice goes cloudy and flat.",
+    "Sweeten while it is still warm so the sugar dissolves properly.",
+    "Build: ice, 150 ml tea, 20 ml lime, 15 ml sugar syrup.",
+    "Garnish a lemon wheel and mint.",
+    "Batch the tea base twice a day and discard after 8 hrs. Ticket 2 min."
+   ],
+   "steps_hi": [
+    "काली चाय आम से दोगुनी तेज़ बनाएं, फिर बर्फ के पानी पर रखकर जल्दी ठंडा करें - गरम चाय बर्फ पर डालने से धुंधली और बेजान हो जाती है।",
+    "गुनगुनी रहते ही मीठा कर लें ताकि चीनी ठीक से घुल जाए।",
+    "बनाएं: बर्फ, 150 ml चाय, 20 ml नींबू, 15 ml sugar syrup।",
+    "नींबू का पहिया और पुदीना लगाएं।",
+    "चाय का base दिन में दो बार बनाएं और 8 घंटे बाद फेंक दें। Ticket 2 min।"
+   ]
+  },
+  "SOP_CF_IcedPeachTea": {
+   "title_en": "Iced Peach Tea",
+   "steps_en": [
+    "Same cooled strong black tea base as the iced lemon tea.",
+    "Build: ice, 150 ml tea, 25 ml peach syrup, 15 ml lime.",
+    "Shake briefly for aeration, then pour over fresh ice.",
+    "Garnish a peach slice and mint.",
+    "Ticket 2 min."
+   ],
+   "steps_hi": [
+    "Iced lemon tea वाला ही ठंडा किया तेज़ काली चाय का base।",
+    "बनाएं: बर्फ, 150 ml चाय, 25 ml peach syrup, 15 ml नींबू।",
+    "थोड़ा shake करें ताकि हवा लगे, फिर ताज़ी बर्फ पर डालें।",
+    "Peach का slice और पुदीना लगाएं।",
+    "Ticket 2 min।"
+   ]
+  },
+  "SOP_CF_JapaneseIcedV60": {
+   "title_en": "Japanese Iced V60 (Flash-Chilled)",
+   "steps_en": [
+    "Weigh 120 g ice directly into the server BEFORE brewing. The ice is part of the recipe, not a top-up.",
+    "Dose 20 g coffee, ground slightly finer than a hot V60.",
+    "Brew with 180 g water at 93C, not the usual 300 g - the ice supplies the rest.",
+    "Brew straight onto the ice. It chills instantly and locks in the aroma.",
+    "Swirl, pour over fresh ice and serve with an aroma card. This is the manual brew that actually sells at 45C. Ticket 5 min."
+   ],
+   "steps_hi": [
+    "Brew करने से पहले server में सीधे 120 g बर्फ तोलकर डालें। बर्फ recipe का हिस्सा है, ऊपर से डालने की चीज़ नहीं।",
+    "20 g coffee लें, गरम V60 से थोड़ा बारीक grind।",
+    "180 g पानी 93C पर - आम 300 g नहीं, बाकी पानी बर्फ से आता है।",
+    "सीधे बर्फ पर brew करें। यह तुरंत ठंडी होती है और खुशबू अंदर बंद हो जाती है।",
+    "घुमाएं, ताज़ी बर्फ पर डालें और aroma card के साथ दें। 45C की गर्मी में यही manual brew असल में बिकती है। Ticket 5 min।"
+   ]
+  },
+  "SOP_CF_KadakChai": {
+   "title_en": "Kadak Chai · Adrak / Elaichi / Masala",
+   "steps_en": [
+    "Boil water with crushed ginger, cardamom or chai masala FIRST and let it infuse 2 min. Spice goes in before milk, always.",
+    "Add CTC tea leaves and boil 2 min.",
+    "Add full-fat milk and sugar, bring to a rolling boil, then pull the pot up and down 3 times to aerate.",
+    "Strain into a kulhad or glass. Never re-boil a batch that has stood.",
+    "Make in 4-cup batches maximum so it is always fresh. Highest-volume hot drink on a highway property. Ticket 4 min."
+   ],
+   "steps_hi": [
+    "पहले पानी में कुटा अदरक, इलायची या चाय मसाला डालकर उबालें और 2 min रचने दें। मसाला हमेशा दूध से पहले जाता है।",
+    "CTC चायपत्ती डालें और 2 min उबालें।",
+    "Full-fat दूध और चीनी डालें, तेज़ उबाल आने दें, फिर पतीले को 3 बार ऊपर-नीचे करके चाय खींचें।",
+    "कुल्हड़ या glass में छानें। रखी हुई चाय दोबारा कभी न उबालें।",
+    "एक बार में 4 कप से ज़्यादा न बनाएं ताकि हमेशा ताज़ी रहे। Highway पर सबसे ज़्यादा बिकने वाली गरम drink। Ticket 4 min।"
+   ]
+  },
+  "SOP_CF_KashmiriKahwa": {
+   "title_en": "Kashmiri Kahwa",
+   "steps_en": [
+    "Boil water with green cardamom, cinnamon and clove for 5 min to build the base.",
+    "Add Kashmiri green tea leaves and saffron strands. Steep 3 min OFF the heat - boiling green tea makes it bitter.",
+    "Sweeten with honey or a little sugar.",
+    "Strain into a cup over slivered almond.",
+    "Serve in a clear glass so the saffron colour shows. Strong fit with the Himalayan theme and the winter menu. Ticket 4 min."
+   ],
+   "steps_hi": [
+    "पानी में हरी इलायची, दालचीनी और लौंग डालकर 5 min उबालें - यही base है।",
+    "कश्मीरी हरी चायपत्ती और केसर के धागे डालें। आंच से उतारकर 3 min रचने दें - हरी चाय उबालने से कड़वी हो जाती है।",
+    "शहद या थोड़ी चीनी से मीठा करें।",
+    "कटे बादाम डले cup में छानें।",
+    "साफ glass में दें ताकि केसर का रंग दिखे। हिमालयन theme और सर्दियों के menu में बिल्कुल फिट। Ticket 4 min।"
+   ]
+  },
+  "SOP_CF_LemonHoneyGinger": {
+   "title_en": "Lemon Honey Ginger Tea",
+   "steps_en": [
+    "Steep green or black tea in water at 85C for 3 min, then strain.",
+    "Add crushed ginger while the tea is still hot so it infuses.",
+    "Add honey only once the liquid drops below 60C - boiling honey destroys the aroma, and the health claim with it.",
+    "Finish with fresh lime juice, added last.",
+    "Serve with a lemon wheel. Position it as the wellness and post-meal drink. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "हरी या काली चाय 85C पानी में 3 min भिगोएं, फिर छानें।",
+    "चाय गरम रहते ही कुटा अदरक डालें ताकि स्वाद उतर जाए।",
+    "शहद तभी डालें जब तापमान 60C से नीचे आ जाए - उबलता शहद खुशबू भी मार देता है और health वाली बात भी।",
+    "आखिर में ताज़ा नींबू का रस डालें।",
+    "नींबू का पहिया लगाकर दें। इसे wellness और खाने के बाद की drink बताएं। Ticket 3 min।"
+   ]
+  },
+  "SOP_CF_LoadedNachos": {
+   "title_en": "Loaded Nachos",
+   "steps_en": [
+    "Corn tortilla chips: fry or bake them in-house from corn tortillas, for a far better margin than buying packs.",
+    "Cheese sauce: butter, a little flour, milk, cheddar and processed cheese, whisked smooth. Hold at 65C - it splits if it boils.",
+    "Build in layers on an oven-safe platter: chips, cheese sauce, rajma or refried beans, chips again, sauce.",
+    "Blast under the salamander 90 sec.",
+    "Top with salsa, jalapeno, sour cream, olives and coriander. Serve IMMEDIATELY - nachos go soft in 4 min. Ticket 7 min."
+   ],
+   "steps_hi": [
+    "Corn tortilla chips: corn tortilla से घर पर ही तलें या bake करें - packet खरीदने से margin कहीं बेहतर रहता है।",
+    "Cheese sauce: butter, थोड़ा आटा, दूध, cheddar और processed cheese, चिकना फेंटें। 65C पर रखें - उबलने पर फट जाता है।",
+    "Oven में जाने वाली platter पर परतों में लगाएं: chips, cheese sauce, राजमा या refried beans, फिर chips, फिर sauce।",
+    "Salamander के नीचे 90 second रखें।",
+    "ऊपर salsa, jalapeno, sour cream, olives और धनिया डालें। तुरंत भेजें - nachos 4 min में नरम हो जाते हैं। Ticket 7 min।"
+   ]
+  },
+  "SOP_CF_MangoMatcha": {
+   "title_en": "Mango Matcha Latte (Seasonal)",
+   "steps_en": [
+    "Use fresh Alphonso or Kesar puree in season, and a good-quality frozen puree off-season. Say which on the board.",
+    "Sift and whisk 3 g matcha with 50 ml water at 80C.",
+    "Build over ice: 40 ml mango puree, 130 ml milk, matcha floated over.",
+    "Garnish a mango cube.",
+    "SEASONAL PEAK April to July - price it higher in season and promote it then. Ticket 4 min."
+   ],
+   "steps_hi": [
+    "Season में ताज़ा अल्फांसो या केसर puree लें, बाकी महीनों में अच्छी quality का frozen puree। Board पर लिखें कौन सा है।",
+    "3 g माचा छानकर 50 ml पानी 80C पर फेंटें।",
+    "बर्फ पर बनाएं: 40 ml आम का puree, 130 ml दूध, ऊपर माचा तैराया हुआ।",
+    "आम का एक टुकड़ा लगाएं।",
+    "SEASONAL peak अप्रैल से जुलाई - season में दाम ऊंचा रखें और तभी promote करें। Ticket 4 min।"
+   ]
+  },
+  "SOP_CF_MargheritaClassic": {
+   "title_en": "Margherita Pizza · Classic Crust",
+   "steps_en": [
+    "Dough: 60-65% hydration, cold-fermented 24-48 hrs in the chiller. Same-day dough will never taste right.",
+    "Portion 220 g balls for a 10 inch normal crust and prove 2 hrs at room temp before use.",
+    "Hand-stretch - never use a rolling pin, it kills the cornicione.",
+    "Top: 80 g San Marzano-style sauce, 100 g mozzarella, fresh basil.",
+    "Bake 280-300C for 4-6 min in a deck oven, 6-8 min in a gas dome. Finish olive oil and basil. OPEN DECISION: the oven type is still to be locked and it changes this dough formula. Ticket 9 min."
+   ],
+   "steps_hi": [
+    "आटा: 60-65% hydration, chiller में 24-48 घंटे ठंडा ferment। उसी दिन का आटा कभी सही स्वाद नहीं देगा।",
+    "10 inch normal crust के लिए 220 g की लोइयां बनाएं और इस्तेमाल से पहले room temp पर 2 घंटे रखें।",
+    "हाथ से खींचें - बेलन कभी नहीं, उससे किनारे का फूलापन मर जाता है।",
+    "ऊपर: 80 g San Marzano जैसी sauce, 100 g mozzarella, ताज़ा basil।",
+    "280-300C पर deck oven में 4-6 min, gas dome में 6-8 min। Olive oil और basil से finish करें। अभी तय होना है: oven कौन सा होगा - उससे यह आटे का formula बदलेगा। Ticket 9 min।"
+   ]
+  },
+  "SOP_CF_MargheritaThin": {
+   "title_en": "Margherita Pizza · Crispy Thin Crust",
+   "steps_en": [
+    "Thin crust uses a SEPARATE, lower-hydration dough at 55-58% with a little more oil. It is not the same dough rolled thinner.",
+    "Portion 180 g for 10 inch and rest 1 hr.",
+    "Stretch or lightly roll very thin, then dock the base with a fork so it does not bubble.",
+    "Top lighter than a classic crust - 60 g sauce, 80 g cheese. Overloading makes a thin base go soggy.",
+    "Bake 300C, 4-5 min till the edges snap. Ticket 8 min."
+   ],
+   "steps_hi": [
+    "Thin crust का आटा अलग होता है - 55-58% hydration और थोड़ा ज़्यादा तेल। यह वही आटा पतला बेला हुआ नहीं है।",
+    "10 inch के लिए 180 g की लोई बनाएं और 1 घंटा रखें।",
+    "बहुत पतला खींचें या हल्का बेलें, फिर कांटे से गोदें ताकि फूले नहीं।",
+    "Classic से कम डालें - 60 g sauce, 80 g cheese। ज़्यादा भरने से पतला base गीला हो जाता है।",
+    "300C पर 4-5 min bake करें जब तक किनारे कड़क हो जाएं। Ticket 8 min।"
+   ]
+  },
+  "SOP_CF_OrangeColdBrewFizz": {
+   "title_en": "Orange Cold Brew Fizz (Signature)",
+   "steps_en": [
+    "Squeeze orange to order - 60 ml fresh juice, never packaged.",
+    "Build in a tall glass: ice, orange juice, 15 ml orange syrup, 90 ml cold brew concentrate.",
+    "Top with 60 ml chilled soda and stir ONCE from the bottom.",
+    "Garnish a dehydrated orange wheel and a sprig of rosemary.",
+    "Signature of the cold bar and the best summer seller - push it hard April to July. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "संतरा order पर ही निचोड़ें - 60 ml ताज़ा juice, packet वाला कभी नहीं।",
+    "ऊंचे glass में बनाएं: बर्फ, संतरे का juice, 15 ml orange syrup, 90 ml cold brew concentrate।",
+    "60 ml ठंडा soda डालें और नीचे से सिर्फ एक बार चलाएं।",
+    "सूखे संतरे का पहिया और rosemary की टहनी लगाएं।",
+    "Cold bar की signature और गर्मियों की सबसे बड़ी seller - अप्रैल से जुलाई तक इसे ज़ोर से बेचें। Ticket 3 min।"
+   ]
+  },
+  "SOP_CF_PaneerPita": {
+   "title_en": "Grilled Paneer Pita Pocket",
+   "steps_en": [
+    "Pita baked in-house or bought in. Warm it 60 sec so it opens without tearing.",
+    "Marinate paneer in curd with peri peri or tandoori masala, then grill on the tawa till charred.",
+    "Build inside the pocket: lettuce, cucumber, tomato, onion, pickled veg, then the hot paneer.",
+    "Sauce with garlic mayo or hung-curd tzatziki.",
+    "Wrap the base in paper so it holds together while eating. Strongest takeaway format on the cafe menu. Ticket 8 min."
+   ],
+   "steps_hi": [
+    "Pita घर पर bake करें या बाहर से लें। 60 second गरम करें ताकि बिना फटे खुल जाए।",
+    "पनीर को दही में peri peri या तंदूरी मसाले के साथ marinate करें, फिर तवे पर char आने तक grill करें।",
+    "Pocket के अंदर भरें: lettuce, खीरा, टमाटर, प्याज, अचारी सब्ज़ी, फिर गरम पनीर।",
+    "ऊपर garlic mayo या हंग कर्ड की tzatziki डालें।",
+    "नीचे से कागज़ में लपेटें ताकि खाते समय बिखरे नहीं। Cafe menu का सबसे अच्छा takeaway format। Ticket 8 min।"
+   ]
+  },
+  "SOP_CF_PeachSabja": {
+   "title_en": "Peach & Sabja Chiller",
+   "steps_en": [
+    "Soak sabja (basil) seeds 20 min in water till fully bloomed. Never serve them under-soaked.",
+    "Build: ice, 30 ml peach syrup, 20 ml lime, 10 g soaked sabja.",
+    "Top with soda and stir once so the seeds suspend rather than sink.",
+    "Garnish a peach slice and mint.",
+    "Lowest food cost and highest visual value on the cold bar - keep it on the counter display. Ticket 2 min."
+   ],
+   "steps_hi": [
+    "सब्जा (तुलसी के बीज) 20 min पानी में भिगोएं जब तक पूरी तरह फूल जाएं। कम भीगे बीज कभी न दें।",
+    "बनाएं: बर्फ, 30 ml peach syrup, 20 ml नींबू, 10 g भीगा सब्जा।",
+    "Soda डालें और एक बार चलाएं ताकि बीज तैरते रहें, नीचे न बैठें।",
+    "Peach का slice और पुदीना लगाएं।",
+    "Cold bar की सबसे कम लागत और सबसे सुंदर दिखने वाली drink - इसे counter पर display में रखें। Ticket 2 min।"
+   ]
+  },
+  "SOP_CF_PeanutShake": {
+   "title_en": "Peanut Butter Thick Shake",
+   "steps_en": [
+    "Use unsweetened natural peanut butter - sweetened versions make the shake cloying.",
+    "Blend 30 g peanut butter, 2 scoops vanilla ice cream, 150 ml milk and a pinch of salt. Salt is what makes peanut taste like peanut.",
+    "Optional banana for body and a lower cost per glass.",
+    "Top whipped cream, crushed roasted peanut and a caramel drizzle.",
+    "Can be sold as the protein shake with a scoop of protein powder. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "बिना मीठा natural peanut butter लें - मीठे वाले से shake चिपचिपा मीठा हो जाता है।",
+    "30 g peanut butter, 2 scoop vanilla ice cream, 150 ml दूध और चुटकी नमक blend करें। नमक से ही मूंगफली का असली स्वाद आता है।",
+    "चाहें तो केला डालें - gaadhapan आता है और हर glass सस्ता पड़ता है।",
+    "ऊपर whipped cream, कुटी भुनी मूंगफली और caramel की drizzle।",
+    "Protein powder का एक scoop डालकर इसे protein shake के रूप में भी बेच सकते हैं। Ticket 3 min।"
+   ]
+  },
+  "SOP_CF_PeriPeriCorn": {
+   "title_en": "Peri Peri Corn & Paneer Sandwich",
+   "steps_en": [
+    "Filling: boiled sweet corn, diced paneer, capsicum and onion, bound with mayo and 8 g peri peri seasoning.",
+    "Make the filling in small batches - mayo-bound fillings hold 4 hrs chilled, no longer.",
+    "Butter the bread, load 90 g filling, add grated cheese.",
+    "Grill 5 min till golden and the cheese runs.",
+    "Dust extra peri peri on top at the pass. Ticket 7 min."
+   ],
+   "steps_hi": [
+    "भरावन: उबला मीठा corn, कटा पनीर, शिमला मिर्च और प्याज, mayo और 8 g peri peri seasoning के साथ मिलाएं।",
+    "भरावन छोटे batch में बनाएं - mayo वाला भरावन ठंडा रखने पर 4 घंटे ही चलता है, उससे ज़्यादा नहीं।",
+    "ब्रेड पर butter लगाएं, 90 g भरावन भरें, कद्दूकस cheese डालें।",
+    "5 min grill करें जब तक सुनहरा हो और cheese बहने लगे।",
+    "Pass पर ऊपर से थोड़ा और peri peri छिड़कें। Ticket 7 min।"
+   ]
+  },
+  "SOP_CF_PeriPeriSalad": {
+   "title_en": "Peri Peri Sprout & Paneer Salad",
+   "steps_en": [
+    "Steam the mixed sprouts 3 min, then cool fast so they stay crunchy.",
+    "Toss paneer cubes in peri peri seasoning and sear on the tawa.",
+    "Dressing: olive oil, lime, peri peri, a little honey and black pepper.",
+    "Combine sprouts, paneer, onion, tomato, cucumber, capsicum and corn.",
+    "Dress at the pass, then finish coriander and seeds. Ticket 6 min."
+   ],
+   "steps_hi": [
+    "मिली-जुली स्प्राउट 3 min steam करें, फिर जल्दी ठंडा करें ताकि कुरकुरी रहें।",
+    "पनीर के टुकड़े peri peri seasoning में लपेटकर तवे पर sear करें।",
+    "Dressing: olive oil, नींबू, peri peri, थोड़ा शहद और काली मिर्च।",
+    "स्प्राउट, पनीर, प्याज, टमाटर, खीरा, शिमला मिर्च और corn मिलाएं।",
+    "Pass पर dressing डालें, फिर धनिया और seeds डालें। Ticket 6 min।"
+   ]
+  },
+  "SOP_CF_PestoPaneerClassic": {
+   "title_en": "Pesto Paneer Pizza · Classic Crust",
+   "steps_en": [
+    "Marinate paneer cubes in herbs, olive oil and chilli flakes, then sear on the tawa before they go on the pizza.",
+    "Stretch a 220 g classic base.",
+    "Spread pesto INSTEAD of tomato sauce, then add mozzarella, seared paneer and cherry tomato.",
+    "Bake 280-300C, 5-7 min.",
+    "Add a second spoon of FRESH pesto after baking - baked pesto loses its colour and aroma. Ticket 10 min."
+   ],
+   "steps_hi": [
+    "पनीर के टुकड़े herbs, olive oil और chilli flakes में marinate करें, फिर pizza पर डालने से पहले तवे पर sear करें।",
+    "220 g की classic लोई खींचें।",
+    "टमाटर की sauce की जगह pesto लगाएं, फिर mozzarella, sear किया पनीर और cherry tomato डालें।",
+    "280-300C पर 5-7 min bake करें।",
+    "Bake के बाद एक चम्मच ताज़ा pesto और डालें - पका हुआ pesto रंग और खुशबू खो देता है। Ticket 10 min।"
+   ]
+  },
+  "SOP_CF_PestoPaneerSandwich": {
+   "title_en": "Pesto Paneer Grilled Sandwich",
+   "steps_en": [
+    "Pesto made in-house: basil, garlic, cashew in place of pine nut, parmesan-style cheese, olive oil. Blitz COLD and in short pulses - heat from the blender turns basil black.",
+    "Grill paneer slabs on the tawa with salt and pepper.",
+    "Spread pesto on both bread faces, then layer paneer, tomato and cheese.",
+    "Grill 5 min.",
+    "Serve with a pesto dip. Pesto holds only 3 days chilled - batch to demand. Ticket 7 min."
+   ],
+   "steps_hi": [
+    "Pesto घर पर बनाएं: basil, लहसुन, pine nut की जगह काजू, parmesan जैसा cheese, olive oil। ठंडा और छोटे-छोटे pulse में पीसें - blender की गर्मी से basil काला पड़ जाता है।",
+    "पनीर के slab तवे पर नमक-मिर्च के साथ grill करें।",
+    "दोनों ब्रेड पर pesto लगाएं, फिर पनीर, टमाटर और cheese की परत।",
+    "5 min grill करें।",
+    "Pesto की dip के साथ दें। Pesto ठंडा रखने पर सिर्फ 3 दिन चलता है - जितना चाहिए उतना ही बनाएं। Ticket 7 min।"
+   ]
+  },
+  "SOP_CF_PestoPaneerThin": {
+   "title_en": "Pesto Paneer Pizza · Crispy Thin Crust",
+   "steps_en": [
+    "Use the thin-crust dough, 180 g, docked.",
+    "Spread pesto thin - too much and a thin base goes greasy.",
+    "Add mozzarella, seared paneer and cherry tomato, lightly.",
+    "Bake 300C, 4-6 min.",
+    "Finish fresh pesto, rocket or basil, and olive oil after the bake. Ticket 9 min."
+   ],
+   "steps_hi": [
+    "Thin-crust आटा लें, 180 g, गोदा हुआ।",
+    "Pesto पतला लगाएं - ज़्यादा लगाने से पतला base चिकना हो जाता है।",
+    "Mozzarella, sear किया पनीर और cherry tomato हल्के हाथ से डालें।",
+    "300C पर 4-6 min bake करें।",
+    "Bake के बाद ताज़ा pesto, rocket या basil, और olive oil डालें। Ticket 9 min।"
+   ]
+  },
+  "SOP_CF_PineappleLemonade": {
+   "title_en": "Pineapple Lemonade",
+   "steps_en": [
+    "Fresh pineapple juice, strained, made twice a day. Bottled juice will not carry this drink.",
+    "Build: ice, 60 ml pineapple juice, 20 ml lime, 20 ml sugar syrup.",
+    "Top with soda or chilled water depending on the version.",
+    "Garnish a pineapple wedge and mint.",
+    "Use the pineapple core for syrup so nothing is wasted. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "ताज़ा अनानास का juice, छाना हुआ, दिन में दो बार बनाएं। बोतल वाले juice से यह drink नहीं बनेगी।",
+    "बनाएं: बर्फ, 60 ml अनानास juice, 20 ml नींबू, 20 ml sugar syrup।",
+    "Version के हिसाब से soda या ठंडा पानी डालें।",
+    "अनानास का टुकड़ा और पुदीना लगाएं।",
+    "अनानास का बीच वाला सख्त हिस्सा syrup बनाने में काम लें ताकि कुछ बर्बाद न हो। Ticket 3 min।"
+   ]
+  },
+  "SOP_CF_ProteinBowl": {
+   "title_en": "Nomad High-Protein Bowl",
+   "steps_en": [
+    "Components, each prepped separately: steamed moong and moth sprouts, boiled chana, grilled paneer, boiled rajma, quinoa or millet, seasonal veg.",
+    "Steam the sprouts 3 min for food safety.",
+    "Build in sections in a wide bowl rather than tossing - it reads better and lets guests mix their own.",
+    "Dress with lime, olive oil, black salt and roasted cumin. Serve extra dressing on the side.",
+    "PRINT THE REAL PROTEIN NUMBER on the menu. Do not round up - an honest 22 g beats a fictional 30 g. Ticket 6 min."
+   ],
+   "steps_hi": [
+    "हर चीज़ अलग-अलग तैयार करें: steam की मूंग और मोठ की स्प्राउट, उबला चना, grill किया पनीर, उबला राजमा, quinoa या millet, मौसमी सब्ज़ी।",
+    "Food safety के लिए स्प्राउट 3 min steam करें।",
+    "चौड़े bowl में हिस्सों में सजाएं, मिलाएं नहीं - दिखने में अच्छा लगता है और guest खुद मिला सकते हैं।",
+    "नींबू, olive oil, काला नमक और भुना जीरा डालें। थोड़ी dressing अलग से साथ दें।",
+    "Menu पर protein का असली number छापें। बढ़ाकर न लिखें - सच्चा 22 g झूठे 30 g से बेहतर है। Ticket 6 min।"
+   ]
+  },
+  "SOP_CF_RajmaChaatSalad": {
+   "title_en": "Rajma Chaat Salad",
+   "steps_en": [
+    "Soak rajma 10 hrs, then pressure cook till tender but WHOLE - mushy rajma ruins the texture.",
+    "Cool it fully before mixing. Warm rajma wilts everything else.",
+    "Toss with onion, tomato, cucumber, coriander and green chilli.",
+    "Dress with lime, black salt, roasted cumin, chaat masala and a thread of mustard oil.",
+    "Finish pomegranate and sev on top. Cheapest salad to produce and it sells at salad prices - one of the best margins on the board. Ticket 4 min."
+   ],
+   "steps_hi": [
+    "राजमा 10 घंटे भिगोएं, फिर pressure cook करें - नरम हो पर साबुत रहे, गला हुआ राजमा texture खराब कर देता है।",
+    "मिलाने से पहले पूरी तरह ठंडा करें। गरम राजमा बाकी सब कुछ मुरझा देता है।",
+    "प्याज, टमाटर, खीरा, धनिया और हरी मिर्च के साथ toss करें।",
+    "नींबू, काला नमक, भुना जीरा, चाट मसाला और थोड़ा सरसों का तेल डालें।",
+    "ऊपर अनार और सेव डालें। बनाने में सबसे सस्ता salad और बिकता salad के दाम पर - board के सबसे अच्छे margin में से एक। Ticket 4 min।"
+   ]
+  },
+  "SOP_CF_SaltedCaramelIced": {
+   "title_en": "Salted Caramel Iced Latte / Cloud",
+   "steps_en": [
+    "Caramel sauce made in-house: sugar cooked to amber, cream and butter whisked in, finished with flake salt.",
+    "Pull a double espresso, 18 g in / 36 g out, 25-30 sec.",
+    "Build over ice: 25 ml caramel, espresso, 150 ml chilled milk. Stir.",
+    "Cloud version: blend the milk with ice to a foam and float it over the espresso instead of stirring.",
+    "Finish a caramel drizzle and a pinch of sea salt. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "Caramel sauce घर पर बनाएं: चीनी को amber रंग तक पकाएं, cream और butter फेंटकर मिलाएं, ऊपर flake salt।",
+    "Double espresso निकालें, 18 g in / 36 g out, 25-30 second।",
+    "बर्फ पर बनाएं: 25 ml caramel, espresso, 150 ml ठंडा दूध। चलाएं।",
+    "Cloud version: दूध को बर्फ के साथ blend करके foam बनाएं और चलाने के बजाय espresso के ऊपर तैराएं।",
+    "Caramel की drizzle और चुटकी sea salt से finish करें। Ticket 3 min।"
+   ]
+  },
+  "SOP_CF_Shikanji": {
+   "title_en": "Masala Soda Shikanji",
+   "steps_en": [
+    "Shikanji base: fresh lime juice, sugar syrup, black salt, roasted cumin, black pepper, a little ginger juice. Batch 2 L - it holds 24 hrs chilled.",
+    "Fill a tall glass with ice and add 60 ml base.",
+    "Top with chilled soda and stir once from the bottom only.",
+    "Garnish a mint sprig, a lime wheel and a black-salt rim.",
+    "Cheapest input on the bar and the highest margin - make it the default suggestion for highway guests in summer. Ticket 2 min."
+   ],
+   "steps_hi": [
+    "शिकंजी base: ताज़ा नींबू का रस, sugar syrup, काला नमक, भुना जीरा, काली मिर्च, थोड़ा अदरक का रस। 2 L का batch बनाएं - ठंडा रखने पर 24 घंटे चलता है।",
+    "ऊंचा glass बर्फ से भरें और 60 ml base डालें।",
+    "ठंडा soda डालें और सिर्फ एक बार नीचे से चलाएं।",
+    "पुदीने की टहनी, नींबू का पहिया और glass के किनारे पर काला नमक लगाएं।",
+    "Bar की सबसे सस्ती और सबसे ज़्यादा margin वाली चीज़ - गर्मियों में highway guests को सबसे पहले यही बताएं। Ticket 2 min।"
+   ]
+  },
+  "SOP_CF_SpanishIced": {
+   "title_en": "Spanish Iced Latte",
+   "steps_en": [
+    "A Spanish latte is built on CONDENSED milk - that is the defining ingredient, not sugar syrup.",
+    "Line the glass with 30 ml condensed milk.",
+    "Add ice, pour a double espresso, then 120 ml chilled milk.",
+    "Serve UNSTIRRED so the layers show. The guest stirs it.",
+    "Highest-selling iced coffee in North India right now - keep it in the top 3 on the board. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "Spanish latte condensed milk पर बनता है - यही इसकी पहचान है, sugar syrup नहीं।",
+    "Glass की दीवार पर 30 ml condensed milk लगाएं।",
+    "बर्फ डालें, double espresso डालें, फिर 120 ml ठंडा दूध।",
+    "बिना मिलाए दें ताकि layers दिखें। Guest खुद मिलाएगा।",
+    "अभी उत्तर भारत की सबसे ज़्यादा बिकने वाली iced coffee - इसे board पर top 3 में रखें। Ticket 3 min।"
+   ]
+  },
+  "SOP_CF_SpanishLatteHot": {
+   "title_en": "Spanish Latte (Hot)",
+   "steps_en": [
+    "30 ml condensed milk in the cup - this is what makes it Spanish, not sugar syrup.",
+    "Pull a double espresso over it.",
+    "Steam milk to 60-65C and pour. The drink will read sweeter and denser than a standard latte.",
+    "Dust cinnamon on top.",
+    "Ticket 2 min."
+   ],
+   "steps_hi": [
+    "30 ml condensed milk cup में - इसी से यह Spanish बनता है, sugar syrup से नहीं।",
+    "उसके ऊपर double espresso निकालें।",
+    "दूध 60-65C तक steam करके डालें। यह आम लाटे से ज़्यादा मीठा और गाढ़ा लगेगा।",
+    "ऊपर दालचीनी छिड़कें।",
+    "Ticket 2 min।"
+   ]
+  },
+  "SOP_CF_StrawberryMatcha": {
+   "title_en": "Strawberry Matcha Latte",
+   "steps_en": [
+    "Sift and whisk 3 g matcha with 50 ml water at 80C.",
+    "Strawberry compote made in-house from fresh or frozen berries, low sugar.",
+    "Build over ice: 25 ml compote, 150 ml milk, matcha floated on top.",
+    "Garnish a fresh strawberry slice.",
+    "Best-performing matcha on most Indian menus - lead the matcha section with it. Ticket 4 min."
+   ],
+   "steps_hi": [
+    "3 g माचा छानकर 50 ml पानी 80C पर फेंटें।",
+    "Strawberry compote घर पर बनाएं, ताज़ी या frozen berry से, चीनी कम।",
+    "बर्फ पर बनाएं: 25 ml compote, 150 ml दूध, ऊपर माचा तैराया हुआ।",
+    "ताज़ी strawberry का slice लगाएं।",
+    "ज़्यादातर Indian menu पर सबसे अच्छा चलने वाला माचा - माचा section की शुरुआत इसी से करें। Ticket 4 min।"
+   ]
+  },
+  "SOP_CF_SuratVegCheese": {
+   "title_en": "Surat Veg Cheese Sandwich",
+   "steps_en": [
+    "Surat style means loaded and messy - butter, green chutney AND a layer of grated cheese cold, not melted.",
+    "Layer cucumber, tomato, potato, onion, capsicum and sweet corn.",
+    "Add a second chutney layer and a dust of masala between the layers.",
+    "Finish with a thick blanket of grated cheese and sev on top.",
+    "Serve open-faced or cut in 4, with a fork. Ticket 5 min."
+   ],
+   "steps_hi": [
+    "सूरत style का मतलब है भरपूर और बिखरा हुआ - butter, हरी चटनी और ऊपर कद्दूकस cheese की परत, ठंडी, पिघली हुई नहीं।",
+    "खीरा, टमाटर, आलू, प्याज, शिमला मिर्च और मीठा corn की परतें लगाएं।",
+    "बीच में एक और चटनी की परत और मसाला छिड़कें।",
+    "ऊपर कद्दूकस cheese की मोटी परत और सेव डालें।",
+    "खुला या 4 टुकड़ों में काटकर, कांटे के साथ दें। Ticket 5 min।"
+   ]
+  },
+  "SOP_CF_SweetCreamColdBrew": {
+   "title_en": "Sweet Cream Cold Brew",
+   "steps_en": [
+    "Sweet cream: whisk fresh cream, milk, vanilla and sugar syrup to a pourable, just-thickened texture. Make it fresh every 12 hrs.",
+    "Fill the glass with ice and pour cold brew to two-thirds.",
+    "Float the sweet cream SLOWLY over the back of a bar spoon so it cascades - the layered look is what sells it.",
+    "Serve unstirred with a straw and let the guest mix it.",
+    "Ticket 2 min."
+   ],
+   "steps_hi": [
+    "Sweet cream: ताज़ी cream, दूध, vanilla और sugar syrup फेंटकर ऐसा बनाएं जो बहे पर थोड़ा गाढ़ा हो। हर 12 घंटे में ताज़ा बनाएं।",
+    "Glass बर्फ से भरें और दो-तिहाई तक cold brew डालें।",
+    "Bar spoon की पीठ पर से sweet cream धीरे-धीरे डालें ताकि वह झरने की तरह गिरे - यही layer वाला look इसे बिकवाता है।",
+    "बिना मिलाए straw के साथ दें और guest को खुद मिलाने दें।",
+    "Ticket 2 min।"
+   ]
+  },
+  "SOP_CF_TandooriChai": {
+   "title_en": "Tandoori Chai (Live Kulhad)",
+   "steps_en": [
+    "Fire clean kulhads in the tandoor till they are genuinely smoking hot - 10-15 min. Keep a rotating stock so one is always ready.",
+    "Brew masala chai as per the standard SOP.",
+    "Pull a kulhad out with tongs, place it in a steel bowl, and pour the hot chai in. It will froth and smoke violently.",
+    "Pour that smoky chai into a fresh serving kulhad.",
+    "ALWAYS do this in front of the guest - the theatre is the product. Brief staff on tong safety. Ticket 5 min."
+   ],
+   "steps_hi": [
+    "साफ कुल्हड़ तंदूर में तब तक तपाएं जब तक वे सच में धुआं छोड़ने लगें - 10-15 min। कुछ कुल्हड़ हमेशा तैयार रखें।",
+    "आम मसाला चाय के SOP से चाय बनाएं।",
+    "चिमटे से कुल्हड़ निकालें, steel bowl में रखें, और उसमें गरम चाय डालें। वह ज़ोर से उबलेगी और धुआं उठेगा।",
+    "उस धुएं वाली चाय को नए कुल्हड़ में डालकर दें।",
+    "यह हमेशा guest के सामने करें - यह नज़ारा ही product है। Staff को चिमटे की safety समझाएं। Ticket 5 min।"
+   ]
+  },
+  "SOP_CF_TandooriPaneerSalad": {
+   "title_en": "Tandoori Paneer Salad",
+   "steps_en": [
+    "Marinate paneer in curd and tandoori masala, then tandoor or griddle it till charred.",
+    "Keep the leaves in an ice bath 10 min, then spin them dry - crisp leaves are the difference between a salad and a sad plate.",
+    "Dressing: hung curd, mint, lime, black pepper and a little honey.",
+    "Toss leaves, cucumber, tomato, onion and capsicum with the dressing at the pass ONLY.",
+    "Lay the hot paneer on top so there is a hot-cold contrast. Ticket 8 min."
+   ],
+   "steps_hi": [
+    "पनीर को दही और तंदूरी मसाले में marinate करें, फिर तंदूर या tawe पर char आने तक सेकें।",
+    "पत्तों को 10 min बर्फ के पानी में रखें, फिर घुमाकर सुखाएं - कुरकुरे पत्ते ही salad और बेजान plate का फर्क हैं।",
+    "Dressing: हंग कर्ड, पुदीना, नींबू, काली मिर्च और थोड़ा शहद।",
+    "पत्ते, खीरा, टमाटर, प्याज और शिमला मिर्च को dressing के साथ सिर्फ pass पर toss करें।",
+    "गरम पनीर ऊपर रखें ताकि गरम-ठंडे का फर्क मिले। Ticket 8 min।"
+   ]
+  },
+  "SOP_CF_V60SingleOrigin": {
+   "title_en": "V60 Single Origin · Chikmagalur / Attikan",
+   "steps_en": [
+    "Offer 2 estates on rotation and print the current one on a chalkboard.",
+    "18 g coffee, medium-coarse, 300 g water at 92C.",
+    "Bloom 45 sec, then pour in stages to keep the bed level.",
+    "Target 2:45-3:15 total. Record the recipe card per estate so every barista brews it the same.",
+    "Serve black with a small glass of sparkling water to cleanse. Ticket 5 min."
+   ],
+   "steps_hi": [
+    "2 estate बारी-बारी से रखें और आज कौन सा चल रहा है वह chalkboard पर लिखें।",
+    "18 g coffee, medium-coarse, 300 g पानी 92C पर।",
+    "45 second bloom करें, फिर हिस्सों में डालें ताकि bed समतल रहे।",
+    "कुल 2:45-3:15 का target। हर estate का recipe card लिख रखें ताकि हर barista एक ही तरह बनाए।",
+    "Black दें, साथ में मुंह साफ करने के लिए एक छोटा glass sparkling water। Ticket 5 min।"
+   ]
+  },
+  "SOP_CF_VanillaLatte": {
+   "title_en": "Vanilla Latte",
+   "steps_en": [
+    "15 ml vanilla syrup goes into the cup FIRST, under the espresso.",
+    "Pull a double espresso over the syrup.",
+    "Steam milk to 60-65C with fine microfoam.",
+    "Pour with latte art.",
+    "Use a real vanilla syrup, not essence - the difference is obvious in a milk drink. Ticket 2 min."
+   ],
+   "steps_hi": [
+    "15 ml vanilla syrup सबसे पहले cup में जाता है, espresso के नीचे।",
+    "Syrup के ऊपर double espresso निकालें।",
+    "दूध 60-65C तक बारीक microfoam के साथ steam करें।",
+    "Latte art बनाकर डालें।",
+    "असली vanilla syrup लें, essence नहीं - दूध वाली drink में फर्क साफ पता चलता है। Ticket 2 min।"
+   ]
+  },
+  "SOP_CF_VanillaShake": {
+   "title_en": "Classic Vanilla Thick Shake",
+   "steps_en": [
+    "Blend 2 scoops vanilla ice cream, 150 ml chilled full-fat milk and 10 ml vanilla syrup.",
+    "Blend 25-30 sec only. Over-blending melts it and you lose the thickness guests are paying for.",
+    "Line the glass with a vanilla or chocolate drizzle before pouring.",
+    "Top with whipped cream and a wafer.",
+    "Serve with a wide straw. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "2 scoop vanilla ice cream, 150 ml ठंडा full-fat दूध और 10 ml vanilla syrup blend करें।",
+    "सिर्फ 25-30 second blend करें। ज़्यादा blend करने से यह पिघल जाता है और वही gaadhapan चला जाता है जिसके guest पैसे दे रहे हैं।",
+    "डालने से पहले glass की दीवार पर vanilla या chocolate की drizzle लगाएं।",
+    "ऊपर whipped cream और एक wafer।",
+    "चौड़े straw के साथ दें। Ticket 3 min।"
+   ]
+  },
+  "SOP_CF_VegBurger": {
+   "title_en": "Grilled Mixed Veg Burger",
+   "steps_en": [
+    "Patty: boiled potato, peas, carrot, beans and corn, bound with breadcrumb and cornflour. Squeeze the veg DRY or the patty falls apart on the griddle.",
+    "Shape 90 g patties and chill 30 min to firm up.",
+    "Griddle in butter 3 min per side till a real crust forms. Do not deep fry.",
+    "Build: toasted bun, mayo, lettuce, tomato, onion ring, patty, cheese slice, burger sauce.",
+    "Serve with fries and ketchup. Ticket 8 min."
+   ],
+   "steps_hi": [
+    "Patty: उबला आलू, मटर, गाजर, बीन्स और corn, breadcrumb और cornflour से बांधें। सब्ज़ी को निचोड़कर सुखाएं वरना patty tawe पर बिखर जाएगी।",
+    "90 g की patty बनाएं और 30 min ठंडा करें ताकि सख्त हो जाए।",
+    "Butter में दोनों तरफ 3-3 min सेकें जब तक असली परत बने। तलें नहीं।",
+    "बनाएं: सेका bun, mayo, lettuce, टमाटर, प्याज का छल्ला, patty, cheese slice, burger sauce।",
+    "Fries और ketchup के साथ दें। Ticket 8 min।"
+   ]
+  },
+  "SOP_CF_WarmBrownie": {
+   "title_en": "Warm Brownie with Vanilla Ice Cream",
+   "steps_en": [
+    "Use the Kasol brownie batch - one prep serving the cafe and the Nomad's Menu.",
+    "Warm a 90 g square for 20-25 sec so the centre is molten but the edges hold.",
+    "Plate on a warmed dish, with the ice cream BESIDE it, not on top.",
+    "Pour warm chocolate sauce over the brownie only.",
+    "Finish walnut and cocoa. Send immediately. Highest dessert attach rate - suggest it with every evening coffee. Ticket 4 min."
+   ],
+   "steps_hi": [
+    "Kasol brownie का batch इस्तेमाल करें - एक prep, cafe और Nomad's Menu दोनों के लिए।",
+    "90 g का टुकड़ा 20-25 second गरम करें ताकि बीच पिघला हो पर किनारे टिके रहें।",
+    "गरम plate पर रखें, ice cream बगल में, ऊपर नहीं।",
+    "गरम chocolate sauce सिर्फ brownie पर डालें।",
+    "अखरोट और cocoa डालें। तुरंत भेजें। सबसे ज़्यादा बिकने वाला dessert - शाम की हर coffee के साथ यही बताएं। Ticket 4 min।"
+   ]
+  },
+  "SOP_CF_WatermelonLime": {
+   "title_en": "Watermelon Lime Cooler (Summer)",
+   "steps_en": [
+    "Juice fresh watermelon and strain. It separates fast, so batch small and stir before every pour.",
+    "Build: ice, 120 ml watermelon juice, 20 ml lime, 15 ml sugar syrup, a pinch of black salt.",
+    "Top with soda if the fizzy version is ordered.",
+    "Garnish a watermelon wedge, mint, and a chilli-salt rim on request.",
+    "SEASONAL: March to July only. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "ताज़े तरबूज़ का juice निकालकर छानें। यह जल्दी अलग हो जाता है, इसलिए छोटा batch बनाएं और हर बार डालने से पहले चलाएं।",
+    "बनाएं: बर्फ, 120 ml तरबूज़ juice, 20 ml नींबू, 15 ml sugar syrup, चुटकी काला नमक।",
+    "Fizzy version मांगें तो soda डालें।",
+    "तरबूज़ का टुकड़ा, पुदीना, और मांगने पर glass के किनारे मिर्च-नमक लगाएं।",
+    "SEASONAL: सिर्फ मार्च से जुलाई। Ticket 3 min।"
+   ]
+  },
+  "SOP_CF_WhiteCreamyPaneer": {
+   "title_en": "White Creamy Paneer Sandwich",
+   "steps_en": [
+    "Creamy filling: grated paneer, hung curd, mayo and cream cheese, seasoned with white pepper, oregano and a little mustard.",
+    "Fold in fine-diced capsicum and onion for crunch.",
+    "Chill the filling before spreading - warm filling soaks the bread.",
+    "Spread thick on buttered bread, close, trim the crusts and cut in triangles.",
+    "Serve cold with crisps. Ticket 4 min."
+   ],
+   "steps_hi": [
+    "Creamy भरावन: कद्दूकस पनीर, हंग कर्ड, mayo और cream cheese, सफेद मिर्च, oregano और थोड़ी राई के साथ।",
+    "कुरकुरेपन के लिए बारीक कटी शिमला मिर्च और प्याज मिलाएं।",
+    "लगाने से पहले भरावन ठंडा करें - गरम भरावन ब्रेड को गीला कर देता है।",
+    "Butter लगी ब्रेड पर मोटी परत लगाएं, बंद करें, किनारे काटें और तिकोने टुकड़े करें।",
+    "ठंडा, crisps के साथ दें। Ticket 4 min।"
+   ]
+  },
+  "SOP_IK_AlooPyazParatha": {
+   "title_en": "Baked Aloo-Pyaz Paratha (No-Fry)",
+   "steps_en": [
+    "Filling: coarse-mashed boiled potato, fine onion, green chilli, amchur, coriander. Squeeze the onion dry first or the dough tears.",
+    "Stuff 80 g filling into a 60 g whole-wheat dough ball, seal it, and roll to 7 inch.",
+    "BAKE on a hot stone or deck at 240C for 5-6 min. No tawa, no deep fat - this is the health angle.",
+    "Brush with 5 g ghee only after baking.",
+    "Serve with curd, pickle and white butter. Ticket 8 min."
+   ],
+   "steps_hi": [
+    "भरावन: दरदरा मसला उबला आलू, बारीक प्याज, हरी मिर्च, अमचूर, धनिया। प्याज पहले निचोड़कर सुखाएं वरना आटा फट जाएगा।",
+    "60 g गेहूं के आटे की लोई में 80 g भरावन भरें, सील करें, और 7 inch बेलें।",
+    "गरम पत्थर या deck पर 240C पर 5-6 min BAKE करें। तवा नहीं, तलना नहीं - यही इसका health angle है।",
+    "Bake होने के बाद ही 5 g घी लगाएं।",
+    "दही, अचार और सफेद मक्खन के साथ दें। Ticket 8 min।"
+   ]
+  },
+  "SOP_IK_AvocadoPapad": {
+   "title_en": "Avocado & Salsa Roasted Papad",
+   "steps_en": [
+    "Roast 2 khichiya papad on an open flame - never fry, the whole point is that it stays light.",
+    "Salsa: diced tomato, onion, coriander, jalapeno, lime, olive oil. Make it fresh every 3 hrs.",
+    "Smash ripe avocado with lime, salt and chilli flakes at the pass ONLY - it browns in 10 min.",
+    "Build: papad base, smashed avocado, salsa, crumbled feta or paneer.",
+    "Send immediately - the papad goes soft in 4 min. Ticket 4 min."
+   ],
+   "steps_hi": [
+    "2 खिचिया पापड़ सीधी आंच पर भूनें - कभी तलें नहीं, पूरी बात यही है कि यह हल्का रहे।",
+    "Salsa: कटा टमाटर, प्याज, धनिया, jalapeno, नींबू, olive oil। हर 3 घंटे में ताज़ा बनाएं।",
+    "पका avocado नींबू, नमक और chilli flakes के साथ सिर्फ pass पर मसलें - 10 min में काला पड़ जाता है।",
+    "बनाएं: पापड़ का base, मसला avocado, salsa, तोड़ा feta या पनीर।",
+    "तुरंत भेजें - पापड़ 4 min में नरम हो जाता है। Ticket 4 min।"
+   ]
+  },
+  "SOP_IK_BajraRaab": {
+   "title_en": "Bajra Raab (Winter Only · Dec to Mar)",
+   "steps_en": [
+    "Dry-roast the bajra flour in ghee on low till nutty - 8 min, and do not let it brown.",
+    "Whisk it into hot water slowly so there are no lumps, then cook 15 min till it coats a spoon.",
+    "Add jaggery, ajwain and dry ginger. The salt version uses buttermilk instead of jaggery.",
+    "Serve in a kulhad with a ghee float.",
+    "SEASONAL: December to March only. Pull it from the menu on 1 March. Ticket 3 min from batch."
+   ],
+   "steps_hi": [
+    "बाजरे का आटा घी में धीमी आंच पर खुशबू आने तक भूनें - 8 min, भूरा न होने दें।",
+    "गरम पानी में धीरे-धीरे घोलें ताकि गुठली न पड़े, फिर 15 min पकाएं जब तक चम्मच पर चढ़ने लगे।",
+    "गुड़, अजवाइन और सोंठ डालें। नमकीन version में गुड़ की जगह छाछ डालें।",
+    "कुल्हड़ में ऊपर घी डालकर दें।",
+    "SEASONAL: सिर्फ दिसंबर से मार्च। 1 मार्च को menu से हटा दें। Batch से ticket 3 min।"
+   ]
+  },
+  "SOP_IK_Chaas": {
+   "title_en": "Chaas · Plain / Jeera / Masala",
+   "steps_en": [
+    "Blend curd and chilled water 1:2 with ice. Blend 30 sec only - over-blending splits it.",
+    "Plain: salt and a pinch of sugar. Jeera: roasted cumin powder. Masala: cumin, black salt, green chilli, ginger, mint, coriander.",
+    "Strain through a coarse sieve for a clean mouthfeel.",
+    "Batch 2 litres at a time maximum. It holds 3 hrs chilled.",
+    "Serve in a chilled glass with a mint sprig. Ticket 2 min."
+   ],
+   "steps_hi": [
+    "दही और ठंडा पानी 1:2 बर्फ के साथ blend करें। सिर्फ 30 second - ज़्यादा blend करने से फट जाता है।",
+    "Plain: नमक और चुटकी चीनी। जीरा: भुना जीरा पाउडर। मसाला: जीरा, काला नमक, हरी मिर्च, अदरक, पुदीना, धनिया।",
+    "मोटी छलनी से छानें ताकि पीने में साफ लगे।",
+    "एक बार में 2 litre से ज़्यादा न बनाएं। ठंडा रखने पर 3 घंटे चलता है।",
+    "ठंडे glass में पुदीने की टहनी के साथ दें। Ticket 2 min।"
+   ]
+  },
+  "SOP_IK_Chainsoo": {
+   "title_en": "Garhwali Chainsoo (Roasted Black Urad)",
+   "steps_en": [
+    "Dry-roast the whole black urad till deep brown and aromatic. Chainsoo is roasted BEFORE grinding - that is the whole dish.",
+    "Cool it and coarse-grind to a rough flour. Store airtight, 7 days maximum.",
+    "Bhuna ginger-garlic-onion in mustard oil, then whisk in the flour slurry.",
+    "Cook LOW for 35-40 min stirring often - it catches easily. The texture should be thick and porridge-like.",
+    "Finish with a jakhya or cumin tadka in ghee. Serve with rice and ghee. Ticket 6 min from batch."
+   ],
+   "steps_hi": [
+    "साबुत काली उड़द गहरा भूरा और खुशबूदार होने तक सूखा भूनें। चैंसू में पीसने से पहले भूनना होता है - यही पूरी dish है।",
+    "ठंडा करके दरदरा पीसें। Airtight container में रखें, ज़्यादा से ज़्यादा 7 दिन।",
+    "अदरक-लहसुन-प्याज सरसों के तेल में भूनें, फिर आटे का घोल डालकर फेंटें।",
+    "धीमी आंच पर 35-40 min पकाएं और बीच-बीच में चलाते रहें - यह जल्दी तली में लगता है। Texture गाढ़ा, दलिये जैसा होना चाहिए।",
+    "घी में जख्या या जीरे का तड़का लगाएं। चावल और घी के साथ दें। Batch से ticket 6 min।"
+   ]
+  },
+  "SOP_IK_ChimichurriPot": {
+   "title_en": "Chimichurri Cheese Pot · Paneer / Mushroom",
+   "steps_en": [
+    "Sear the paneer or mushroom on the tawa in butter till golden on both sides.",
+    "Transfer to a small cast-iron pot and blanket with 30 g of a grated mozzarella + processed cheese mix.",
+    "Salamander or tandoor top heat for 90 sec till the cheese blisters.",
+    "Spoon 20 g cold chimichurri over the molten cheese at the pass.",
+    "Serve in the pot with garlic toast soldiers. Ticket 7 min."
+   ],
+   "steps_hi": [
+    "पनीर या मशरूम को तवे पर butter में दोनों तरफ सुनहरा sear करें।",
+    "छोटे cast-iron pot में डालें और 30 g कद्दूकस mozzarella + processed cheese के mix से पूरा ढक दें।",
+    "Salamander या तंदूर की ऊपरी आंच पर 90 second, जब तक cheese पर छाले पड़ें।",
+    "Pass पर पिघले cheese के ऊपर 20 g ठंडी चिमिचुरी डालें।",
+    "उसी pot में garlic toast की पट्टियों के साथ दें। Ticket 7 min।"
+   ]
+  },
+  "SOP_IK_ChimichurriTikka": {
+   "title_en": "Chimichurri Tikka · Paneer / Mushroom / Potato",
+   "steps_en": [
+    "Batch chimichurri daily: parsley, coriander, garlic, oregano, chilli flakes, red wine vinegar, olive oil. No blender - chop it fine by hand.",
+    "Marinate 120 g cubes in hung curd + chimichurri base, minimum 2 hrs.",
+    "Skewer, tandoor 4-5 min, baste with ghee, second pass 90 sec.",
+    "Pull off the skewer and toss in 15 g fresh chimichurri, added OFF the heat - that is what keeps it green.",
+    "Plate on a sizzler-style platter with onion rings and lime. Ticket 9 min."
+   ],
+   "steps_hi": [
+    "चिमिचुरी रोज़ ताज़ा बनाएं: parsley, धनिया, लहसुन, oregano, chilli flakes, red wine vinegar, olive oil। Blender नहीं - हाथ से बारीक काटें।",
+    "120 g टुकड़ों को हंग कर्ड + चिमिचुरी base में कम से कम 2 घंटे marinate करें।",
+    "सीख पर लगाकर तंदूर में 4-5 min, घी से baste करें, फिर 90 second दूसरा pass।",
+    "सीख से उतारकर 15 g ताज़ी चिमिचुरी में toss करें - आंच से उतारकर ही डालें, तभी हरा रंग रहता है।",
+    "Sizzler platter पर प्याज के छल्ले और नींबू के साथ दें। Ticket 9 min।"
+   ]
+  },
+  "SOP_IK_ClassicTikka": {
+   "title_en": "Classic Tandoori Tikka",
+   "steps_en": [
+    "Standard red marinade: hung curd, ginger-garlic, Kashmiri chilli, garam masala, besan, mustard oil, salt.",
+    "Coat 120 g cubes plus diced onion and capsicum. Rest 2 hrs for paneer, 1 hr for mushroom.",
+    "Skewer alternating with the veg. Tandoor 5 min.",
+    "Ghee baste, then a 90 sec second pass.",
+    "Plate with mint chutney, onion lachha and lime. Ticket 8 min."
+   ],
+   "steps_hi": [
+    "आम लाल marinade: हंग कर्ड, अदरक-लहसुन, कश्मीरी मिर्च, गरम मसाला, बेसन, सरसों का तेल, नमक।",
+    "120 g टुकड़े और कटी प्याज-शिमला मिर्च लपेटें। पनीर 2 घंटे, मशरूम 1 घंटा रखें।",
+    "सब्ज़ी के साथ बारी-बारी सीख पर लगाएं। तंदूर में 5 min।",
+    "घी से baste करें, फिर 90 second दूसरा pass।",
+    "पुदीना चटनी, लच्छा प्याज और नींबू के साथ plate करें। Ticket 8 min।"
+   ]
+  },
+  "SOP_IK_CurryLeafTikka": {
+   "title_en": "Curry Leaf Paneer Tikka",
+   "steps_en": [
+    "Blitz fresh curry leaf, green chilli, ginger and coriander stem into a green paste.",
+    "Mix it into hung curd + besan + cream cheese and marinate 120 g paneer for 2 hrs.",
+    "Tandoor 4 min ONLY - a green marinade browns fast.",
+    "Baste with ghee and give it a 60 sec finish.",
+    "Garnish with flash-fried crisp curry leaves and lime. Ticket 8 min."
+   ],
+   "steps_hi": [
+    "ताज़ा करी पत्ता, हरी मिर्च, अदरक और धनिये की डंडी पीसकर हरा paste बनाएं।",
+    "इसे हंग कर्ड + बेसन + cream cheese में मिलाएं और 120 g पनीर 2 घंटे marinate करें।",
+    "तंदूर में सिर्फ 4 min - हरा marinade जल्दी भूरा हो जाता है।",
+    "घी से baste करें और 60 second में finish करें।",
+    "तेज़ आंच पर तली crisp करी पत्तियां और नींबू से garnish करें। Ticket 8 min।"
+   ]
+  },
+  "SOP_IK_DalFry": {
+   "title_en": "Dal Fry with Ghee",
+   "steps_en": [
+    "Boil a toor + masoor mix (70:30) with turmeric and salt till fully soft, then whisk to break it down.",
+    "Fry the masala: ghee, cumin, ginger-garlic, onion, tomato. Cook till the fat separates.",
+    "Add the boiled dal and simmer 10 min. Adjust the consistency - pourable, not gluey.",
+    "At the pass: ladle into a handi and add a spoon of hot ghee on top.",
+    "Garnish coriander and ginger julienne. Ticket 4 min."
+   ],
+   "steps_hi": [
+    "तूर + मसूर (70:30) हल्दी और नमक के साथ पूरी तरह गलने तक उबालें, फिर फेंटकर घोल लें।",
+    "मसाला भूनें: घी, जीरा, अदरक-लहसुन, प्याज, टमाटर। तेल अलग होने तक पकाएं।",
+    "उबली दाल डालकर 10 min simmer करें। Consistency ठीक करें - बहने वाली, लसलसी नहीं।",
+    "Pass पर: हांडी में डालें और ऊपर एक चम्मच गरम घी डालें।",
+    "धनिया और अदरक की कतरन से garnish करें। Ticket 4 min।"
+   ]
+  },
+  "SOP_IK_DalMakhani": {
+   "title_en": "Dal Makhani (Slow-Cooked Overnight)",
+   "steps_en": [
+    "Soak whole black urad and rajma 10 hrs. Non-negotiable.",
+    "Pressure cook till the urad mashes between your fingers.",
+    "Slow simmer for a MINIMUM of 4 hrs on the lowest flame with tomato puree, ginger-garlic and deggi mirch. Stir every 20 min.",
+    "Mount 60 g butter and 40 ml cream per kg in the last 30 min. Never boil it after the cream goes in.",
+    "Serve in a handi with a butter cube and cream swirl. Ticket 5 min from batch."
+   ],
+   "steps_hi": [
+    "साबुत काली उड़द और राजमा 10 घंटे भिगोएं। इसमें छूट नहीं।",
+    "Pressure cook करें जब तक उड़द उंगलियों के बीच मसल जाए।",
+    "टमाटर की puree, अदरक-लहसुन और देगी मिर्च के साथ सबसे धीमी आंच पर कम से कम 4 घंटे पकाएं। हर 20 min चलाएं।",
+    "आखिरी 30 min में प्रति किलो 60 g butter और 40 ml cream डालें। Cream डालने के बाद कभी न उबालें।",
+    "हांडी में butter के टुकड़े और cream की swirl के साथ दें। Batch से ticket 5 min।"
+   ]
+  },
+  "SOP_IK_DalTadka": {
+   "title_en": "Dal Tadka with Ghee (Table-Finished)",
+   "steps_en": [
+    "Same boiled dal base as Dal Fry - one pot serves both dishes.",
+    "The difference is the finish: here the tadka is poured ON, not cooked in.",
+    "Heat 20 g ghee and crackle cumin, whole dry red chilli, slit green chilli, chopped garlic and asafoetida.",
+    "Pour it over the dal at the TABLE so the guest hears it.",
+    "Garnish coriander. Ticket 4 min."
+   ],
+   "steps_hi": [
+    "दाल फ्राई वाली ही उबली दाल का base - एक पतीला दोनों dishes के काम आता है।",
+    "फर्क सिर्फ finish का है: यहाँ तड़का ऊपर डाला जाता है, दाल में पकाया नहीं जाता।",
+    "20 g घी गरम करें और जीरा, साबुत सूखी लाल मिर्च, चीरी हरी मिर्च, कटा लहसुन और हींग चटकाएं।",
+    "इसे guest की table पर ही दाल पर डालें ताकि छन्न की आवाज़ उन्हें सुनाई दे।",
+    "धनिये से garnish करें। Ticket 4 min।"
+   ]
+  },
+  "SOP_IK_DumAloo": {
+   "title_en": "Dum Aloo · Kashmiri or Banarasi",
+   "steps_en": [
+    "Par-boil the baby potatoes, cool them, and prick all over with a toothpick. This is how the gravy gets inside.",
+    "Deep fry till golden and drain well.",
+    "Kashmiri version: curd, fennel, dry ginger, Kashmiri chilli - NO onion or garlic. Banarasi version: onion-tomato-cashew base.",
+    "Add the fried potatoes, seal the pot with dough or foil, and dum on low for 12 min.",
+    "Open it at the pass for the aroma. Ticket 6 min from batch."
+   ],
+   "steps_hi": [
+    "छोटे आलू आधे उबालें, ठंडे करें, और toothpick से चारों तरफ गोद दें। gravy इसी रास्ते अंदर जाती है।",
+    "सुनहरा होने तक तलें और तेल अच्छी तरह निकालें।",
+    "कश्मीरी version: दही, सौंफ, सोंठ, कश्मीरी मिर्च - प्याज-लहसुन नहीं। बनारसी version: प्याज-टमाटर-काजू base।",
+    "तले आलू डालें, पतीले को आटे या foil से सील करें, और धीमी आंच पर 12 min दम दें।",
+    "Pass पर ही खोलें ताकि खुशबू guest तक जाए। Batch से ticket 6 min।"
+   ]
+  },
+  "SOP_IK_GajarHalwa": {
+   "title_en": "Gajar Halwa Sizzler with Vanilla Ice Cream",
+   "steps_en": [
+    "Gajar halwa is batched: red Delhi carrot, full-fat milk, ghee, khoya, sugar, cardamom. Cook it down 2 hrs and hold it warm.",
+    "Heat the cast-iron sizzler plate to 200C on the range.",
+    "Line the plate with a cabbage leaf and spoon 150 g hot halwa on top.",
+    "Add 1 scoop vanilla ice cream and toasted nuts, then pour the warm rabri or chocolate at the TABLE for the sizzle and steam.",
+    "It must reach the guest smoking. Ticket 6 min."
+   ],
+   "steps_hi": [
+    "गाजर का हलवा batch में बनता है: लाल दिल्ली गाजर, full-fat दूध, घी, खोया, चीनी, इलायची। 2 घंटे पकाएं और गरम रखें।",
+    "Cast-iron sizzler plate चूल्हे पर 200C तक गरम करें।",
+    "Plate पर पत्तागोभी का पत्ता रखें और ऊपर 150 g गरम हलवा डालें।",
+    "1 scoop vanilla ice cream और भुने मेवे डालें, फिर गरम रबड़ी या chocolate guest की table पर डालें - तभी छन्न की आवाज़ और भाप आती है।",
+    "Guest तक धुआं उठता हुआ पहुंचना चाहिए। Ticket 6 min।"
+   ]
+  },
+  "SOP_IK_GheeRoast": {
+   "title_en": "Mangalore Ghee Roast · Paneer / Mushroom / Aloo",
+   "steps_en": [
+    "Use the same ghee roast masala batch as the tikka - one prep serves two dishes.",
+    "To order: bloom 50 g masala in 25 g ghee on the tawa for 60 sec.",
+    "Add the onion-tomato base and 80 ml stock, and cook it down to a clinging SEMI gravy, not runny.",
+    "Fold in 140 g paneer, mushroom or aloo and simmer 3 min.",
+    "Finish with a curry-leaf tadka and ghee. Serve with neer dosa or roti. Ticket 9 min."
+   ],
+   "steps_hi": [
+    "टिक्के का वही घी रोस्ट मसाला batch इस्तेमाल करें - एक prep, दो dishes।",
+    "Order पर: 50 g मसाला 25 g घी में तवे पर 60 second भूनें।",
+    "प्याज-टमाटर base और 80 ml stock डालें, और इसे चिपकने वाली SEMI gravy तक पकाएं - पतली नहीं।",
+    "140 g पनीर, मशरूम या आलू डालकर 3 min simmer करें।",
+    "करी पत्ते के तड़के और घी से finish करें। नीर डोसा या रोटी के साथ दें। Ticket 9 min।"
+   ]
+  },
+  "SOP_IK_GheeRoastTikka": {
+   "title_en": "Mangalore Ghee Roast Tikka",
+   "steps_en": [
+    "Ghee roast masala: dry-roast Byadgi chilli, coriander, cumin, methi and peppercorn, then grind with tamarind, garlic and jaggery.",
+    "Marinate the cubes in curd + 40 g masala for 2 hrs.",
+    "Tandoor 5 min for the char.",
+    "Finish on the tawa in 20 g ghee with more masala till it coats and glazes - this is the signature step.",
+    "Plate hot with a curry-leaf tempering. Ticket 10 min."
+   ],
+   "steps_hi": [
+    "घी रोस्ट मसाला: ब्याडगी मिर्च, धनिया, जीरा, मेथी और काली मिर्च सूखा भूनें, फिर इमली, लहसुन और गुड़ के साथ पीसें।",
+    "टुकड़ों को दही + 40 g मसाले में 2 घंटे marinate करें।",
+    "Char लाने के लिए तंदूर में 5 min।",
+    "तवे पर 20 g घी और थोड़ा और मसाला डालकर तब तक भूनें जब तक मसाला चिपककर glaze कर दे - यही इस dish का असली step है।",
+    "करी पत्ते के तड़के के साथ गरम plate करें। Ticket 10 min।"
+   ]
+  },
+  "SOP_IK_GoanCashew": {
+   "title_en": "Goan Cashew Curry (Coconut)",
+   "steps_en": [
+    "Soak whole cashews 30 min and keep them WHOLE - they are the hero of the dish.",
+    "Grind the Goan masala: roasted coconut, Byadgi chilli, coriander, cumin, clove, tamarind.",
+    "Saute onion and garlic, add the masala, cook 5 min, then add thin coconut milk.",
+    "Add the cashews and simmer 12 min till just tender. Finish with thick coconut milk OFF the heat - that stops it splitting.",
+    "Serve with steamed rice or neer dosa. Ticket 6 min."
+   ],
+   "steps_hi": [
+    "साबुत काजू 30 min भिगोएं और साबुत ही रखें - यही dish का hero है।",
+    "गोअन मसाला पीसें: भुना नारियल, ब्याडगी मिर्च, धनिया, जीरा, लौंग, इमली।",
+    "प्याज-लहसुन भूनें, मसाला डालें, 5 min पकाएं, फिर पतला coconut milk डालें।",
+    "काजू डालकर 12 min simmer करें जब तक बस नरम हों। गाढ़ा coconut milk आंच से उतारकर डालें - तभी फटेगा नहीं।",
+    "उबले चावल या नीर डोसा के साथ दें। Ticket 6 min।"
+   ]
+  },
+  "SOP_IK_GreenSalad": {
+   "title_en": "Garden Green Salad",
+   "steps_en": [
+    "Cut to order only. Pre-cut salad oxidises and is the number one wastage item in the kitchen.",
+    "Cucumber and tomato in rounds, onion in rings, carrot batons, beetroot slices.",
+    "Keep the components in chilled GN pans on ice and assemble at the pass.",
+    "Dress with lime, black salt and cracked pepper - never pre-dress it.",
+    "Serve with a lime wedge and a green chilli. Ticket 2 min."
+   ],
+   "steps_hi": [
+    "सिर्फ order पर काटें। पहले से कटा salad काला पड़ता है और kitchen में सबसे ज़्यादा बर्बाद होने वाली चीज़ है।",
+    "खीरा और टमाटर गोल, प्याज छल्लों में, गाजर लंबी कतरन, चुकंदर के slice।",
+    "सारी चीज़ें ठंडे GN pan में बर्फ पर रखें और pass पर assemble करें।",
+    "नींबू, काला नमक और कुटी काली मिर्च डालें - पहले से dressing न करें।",
+    "नींबू का टुकड़ा और हरी मिर्च के साथ दें। Ticket 2 min।"
+   ]
+  },
+  "SOP_IK_HerbedPaneerParatha": {
+   "title_en": "Baked Herbed Paneer Paratha (No-Fry)",
+   "steps_en": [
+    "Filling: crumbled paneer, chopped parsley, oregano and thyme, garlic, chilli flakes, and a little cheese to bind it.",
+    "Stuff, seal, and roll to 7 inch.",
+    "Bake at 240C for 5-6 min till spotted.",
+    "Brush garlic-herb butter at the pass.",
+    "Cut in 4 and serve with a curd dip. Ticket 8 min."
+   ],
+   "steps_hi": [
+    "भरावन: तोड़ा पनीर, कटी parsley, oregano और thyme, लहसुन, chilli flakes, और बांधने के लिए थोड़ा cheese।",
+    "भरें, सील करें, और 7 inch बेलें।",
+    "240C पर 5-6 min bake करें जब तक चित्ती पड़ जाए।",
+    "Pass पर garlic-herb butter लगाएं।",
+    "4 टुकड़ों में काटकर दही की dip के साथ दें। Ticket 8 min।"
+   ]
+  },
+  "SOP_IK_JaipuriMixVeg": {
+   "title_en": "Jaipuri Mix Veg",
+   "steps_en": [
+    "Blanch the hard veg - carrot, beans, cauliflower - separately and shock in ice. The colour must stay.",
+    "Base: onion-tomato-cashew makhani-style gravy with a Jaipuri tang from amchur and kasuri methi.",
+    "Fold the blanched veg, green peas and paneer batons into the base.",
+    "Simmer 4 min, then mount with butter and cream.",
+    "Garnish fried cashew and coriander. Ticket 8 min."
+   ],
+   "steps_hi": [
+    "सख्त सब्ज़ियां - गाजर, बीन्स, फूलगोभी - अलग-अलग blanch करें और बर्फ में डालें। रंग बना रहना चाहिए।",
+    "Base: प्याज-टमाटर-काजू की मखनी gravy, अमचूर और कसूरी मेथी से जयपुरी खटास।",
+    "Blanch सब्ज़ी, हरे मटर और पनीर की लंबी कतरन base में मिलाएं।",
+    "4 min simmer करें, फिर butter और cream डालें।",
+    "तले काजू और धनिये से garnish करें। Ticket 8 min।"
+   ]
+  },
+  "SOP_IK_JeeraRice": {
+   "title_en": "Jeera Rice",
+   "steps_en": [
+    "Use cooked, COOLED steamed rice - hot rice turns sticky.",
+    "Heat ghee and crackle 5 g cumin till it darkens by one shade.",
+    "Add sliced green chilli, then the rice. Toss on high for 90 sec.",
+    "Season, then finish with more raw ghee for the aroma.",
+    "Garnish fried cumin and coriander. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "पके हुए ठंडे चावल इस्तेमाल करें - गरम चावल चिपक जाते हैं।",
+    "घी गरम करें और 5 g जीरा एक shade गहरा होने तक चटकाएं।",
+    "कटी हरी मिर्च डालें, फिर चावल। तेज़ आंच पर 90 second toss करें।",
+    "नमक ठीक करें, फिर खुशबू के लिए ऊपर से कच्चा घी डालें।",
+    "भुने जीरे और धनिये से garnish करें। Ticket 3 min।"
+   ]
+  },
+  "SOP_IK_MalaiMethiKofta": {
+   "title_en": "Malai · Methi Matar / Kofta",
+   "steps_en": [
+    "Methi Matar Malai: blanch and squeeze the fresh methi (that kills the bitterness), white cashew-onion gravy, green peas, cream.",
+    "Malai Kofta: grate khoya, paneer and boiled potato, stuff with nuts and raisin, shape balls and fry at 165C till golden. Keep the koftas DRY, never store them in gravy.",
+    "Hold the gravy and koftas separate - assemble only at the pass or they go soggy.",
+    "Pour the hot gravy over the koftas in the bowl.",
+    "Finish cream, nuts and coriander. Ticket 6 min."
+   ],
+   "steps_hi": [
+    "मेथी मटर मलाई: ताज़ी मेथी blanch करके निचोड़ें (इससे कड़वाहट जाती है), सफेद काजू-प्याज gravy, हरे मटर, cream।",
+    "मलाई कोफ्ता: खोया, पनीर और उबला आलू कद्दूकस करें, अंदर मेवा-किशमिश भरें, गोले बनाकर 165C पर सुनहरा तलें। कोफ्ते सूखे रखें, कभी gravy में न रखें।",
+    "Gravy और कोफ्ते अलग रखें - pass पर ही मिलाएं, वरना कोफ्ते गल जाते हैं।",
+    "Bowl में कोफ्तों पर गरम gravy डालें।",
+    "Cream, मेवा और धनिये से finish करें। Ticket 6 min।"
+   ]
+  },
+  "SOP_IK_MalaiTikka": {
+   "title_en": "Malai Tikka",
+   "steps_en": [
+    "White marinade: hung curd, cashew paste, cream cheese, white pepper, green cardamom, mace. No red chilli at all.",
+    "Coat 120 g cubes and rest 2 hrs.",
+    "Tandoor on the LOW side of the pit for 5 min - a white marinade must not char.",
+    "Ghee baste, 60 sec finish.",
+    "Plate with a saffron drizzle and lime. Ticket 8 min."
+   ],
+   "steps_hi": [
+    "सफेद marinade: हंग कर्ड, काजू paste, cream cheese, सफेद मिर्च, हरी इलायची, जावित्री। लाल मिर्च बिल्कुल नहीं।",
+    "120 g टुकड़े लपेटकर 2 घंटे रखें।",
+    "तंदूर की कम गर्म साइड पर 5 min - सफेद marinade पर काला char नहीं आना चाहिए।",
+    "घी से baste करें, 60 second में finish।",
+    "केसर की drizzle और नींबू के साथ plate करें। Ticket 8 min।"
+   ]
+  },
+  "SOP_IK_MilletRoti": {
+   "title_en": "Millet Roti · Tandoori / Phulka",
+   "steps_en": [
+    "Blend 60% jowar or bajra millet flour with 40% wheat atta. 100% millet will not hold in the tandoor.",
+    "Knead with HOT water and ghee, then rest 20 min covered.",
+    "Pat it out by hand on a wet cloth. Do not roll it thin - millet cracks.",
+    "Tandoori: slap on the pit wall for 90 sec. Phulka: tawa both sides, then puff it on a direct flame.",
+    "Brush ghee and serve immediately - millet roti goes hard in 6 min. Ticket 4 min."
+   ],
+   "steps_hi": [
+    "60% ज्वार या बाजरे का आटा 40% गेहूं के आटे के साथ मिलाएं। 100% millet तंदूर में टिकता नहीं।",
+    "गरम पानी और घी से गूंथें, फिर ढककर 20 min रखें।",
+    "गीले कपड़े पर हाथ से थपथपाकर बढ़ाएं। पतला न बेलें - millet फट जाता है।",
+    "तंदूरी: भट्टी की दीवार पर 90 second। फुल्का: तवे पर दोनों तरफ, फिर सीधी आंच पर फुलाएं।",
+    "घी लगाकर तुरंत दें - millet रोटी 6 min में सख्त हो जाती है। Ticket 4 min।"
+   ]
+  },
+  "SOP_IK_MultigrainRoti": {
+   "title_en": "Multigrain Roti · Tandoori / Phulka",
+   "steps_en": [
+    "Multigrain mix: wheat, jowar, bajra, ragi, oats, soy, flaxseed. Mill it in 5 kg batches and store airtight.",
+    "Knead with warm water and 1 tsp oil, then rest 20 min.",
+    "Roll to 5 inch, slightly thicker than a wheat roti.",
+    "Tandoor 90 sec, or do it as a tawa phulka.",
+    "Serve plain or ghee-brushed. Flag it as the high-fibre option on the menu. Ticket 4 min."
+   ],
+   "steps_hi": [
+    "Multigrain mix: गेहूं, ज्वार, बाजरा, रागी, oats, सोया, अलसी। 5 किलो का batch पिसाएं और airtight रखें।",
+    "गुनगुने पानी और 1 चम्मच तेल से गूंथें, फिर 20 min रखें।",
+    "5 inch बेलें, गेहूं की रोटी से थोड़ा मोटा।",
+    "तंदूर में 90 second, या तवे पर फुल्के की तरह।",
+    "सादा या घी लगाकर दें। Menu पर इसे high-fibre option बताएं। Ticket 4 min।"
+   ]
+  },
+  "SOP_IK_Naan": {
+   "title_en": "Naan · Plain / Garlic / Cheese / Chur Chur",
+   "steps_en": [
+    "Ferment the dough: maida, curd, milk, sugar, baking powder, salt. Rest it a MINIMUM of 3 hrs at room temp.",
+    "Portion 90 g balls and keep them oiled and covered.",
+    "Roll a teardrop, wet one face, and slap it on the tandoor wall for 70-90 sec.",
+    "Garlic: press chopped garlic and coriander into the dough BEFORE it goes in. Cheese naan gets stuffed. Chur chur: crush the hot naan by hand and drown it in butter.",
+    "Brush butter or ghee at the pass. Ticket 4 min."
+   ],
+   "steps_hi": [
+    "आटा ferment करें: मैदा, दही, दूध, चीनी, baking powder, नमक। Room temp पर कम से कम 3 घंटे रखें।",
+    "90 g की लोइयां बनाएं और तेल लगाकर ढककर रखें।",
+    "आंसू के आकार में बेलें, एक तरफ पानी लगाएं, और तंदूर की दीवार पर 70-90 second चिपकाएं।",
+    "Garlic: कटा लहसुन और धनिया तंदूर में डालने से पहले आटे में दबाएं। Cheese नान में भरावन जाता है। चूर चूर: गरम नान हाथ से मसलें और butter में डुबो दें।",
+    "Pass पर butter या घी लगाएं। Ticket 4 min।"
+   ]
+  },
+  "SOP_IK_PahadiRajma": {
+   "title_en": "Manali Pahadi Rajma",
+   "steps_en": [
+    "Use small dark Himachali or Chitra rajma. Soak 8-10 hrs overnight - non-negotiable.",
+    "Pressure cook with salt and a tea bag for colour, till the skins slip. 6-7 whistles.",
+    "Bhuna onion-tomato-ginger-garlic in mustard oil till the oil separates, then add pahadi masala and jakhya if stocked.",
+    "Add the rajma WITH its cooking liquor. Mash 10% of it against the pot to thicken naturally, then simmer 20 min.",
+    "Finish ghee and coriander. Serve with steamed rice. Ticket 6 min from batch."
+   ],
+   "steps_hi": [
+    "छोटा गहरा हिमाचली या चित्रा राजमा लें। रात भर 8-10 घंटे भिगोना ज़रूरी है - इसमें छूट नहीं।",
+    "नमक और रंग के लिए एक tea bag डालकर pressure cook करें, जब तक छिलका उतरने लगे। 6-7 सीटी।",
+    "प्याज-टमाटर-अदरक-लहसुन सरसों के तेल में तेल छूटने तक भूनें, फिर पहाड़ी मसाला और जख्या (अगर हो) डालें।",
+    "राजमा अपने पानी के साथ डालें। 10% राजमा पतीले से मसल दें - gravy खुद गाढ़ी होगी। फिर 20 min simmer करें।",
+    "घी और धनिये से finish करें। उबले चावल के साथ दें। Batch से ticket 6 min।"
+   ]
+  },
+  "SOP_IK_Paneer4": {
+   "title_en": "Paneer · Butter Masala / Shahi / Lababdar / Mutter",
+   "steps_en": [
+    "One mother gravy - onion-tomato-cashew makhani - batched daily, and four finishes come off it.",
+    "Butter Masala: + butter, cream, honey, kasuri methi. Shahi: + cashew-melon seed white gravy, cardamom. Lababdar: + bhuna onion-tomato dice, deggi mirch. Mutter: + green peas.",
+    "To order: 180 ml gravy in the pan, adjust the finish, then add 120 g paneer.",
+    "Simmer 3 min. Paneer goes in LAST and never boils.",
+    "Mount butter, a cream swirl and kasuri methi. Ticket 6 min."
+   ],
+   "steps_hi": [
+    "एक mother gravy - प्याज-टमाटर-काजू मखनी - रोज़ बनती है, और उसी से चार finish निकलते हैं।",
+    "Butter Masala: + butter, cream, शहद, कसूरी मेथी। शाही: + काजू-मगज की सफेद gravy, इलायची। लबाबदार: + भुनी प्याज-टमाटर की कतरन, देगी मिर्च। मटर: + हरे मटर।",
+    "Order पर: pan में 180 ml gravy, finish ठीक करें, फिर 120 g पनीर डालें।",
+    "3 min simmer करें। पनीर सबसे बाद में जाता है और कभी उबलता नहीं।",
+    "Butter, cream की swirl और कसूरी मेथी डालें। Ticket 6 min।"
+   ]
+  },
+  "SOP_IK_PaneerBhurji": {
+   "title_en": "Amritsari Paneer Bhurji (Tawa)",
+   "steps_en": [
+    "Hand-crumble the fresh paneer - do NOT grate it, the texture is the dish.",
+    "On the tawa: cumin, ginger-garlic, onion, green chilli, capsicum, tomato. Cook till the fat splits.",
+    "Add the Amritsari masala - deggi mirch, dhania, amchur, kasuri methi.",
+    "Fold in the crumbled paneer and butter and toss for 90 sec ONLY. Overcooking makes it rubbery.",
+    "Finish coriander and lime, serve on a hot tawa with butter kulcha. Ticket 8 min."
+   ],
+   "steps_hi": [
+    "ताज़ा पनीर हाथ से तोड़ें - कद्दूकस न करें, texture ही इस dish की जान है।",
+    "तवे पर: जीरा, अदरक-लहसुन, प्याज, हरी मिर्च, शिमला मिर्च, टमाटर। तेल अलग होने तक पकाएं।",
+    "अमृतसरी मसाला डालें - देगी मिर्च, धनिया, अमचूर, कसूरी मेथी।",
+    "तोड़ा पनीर और butter डालकर सिर्फ 90 second toss करें। ज़्यादा पकाने से पनीर रबड़ हो जाता है।",
+    "धनिया और नींबू से finish करें, गरम तवे पर बटर कुल्चा के साथ दें। Ticket 8 min।"
+   ]
+  },
+  "SOP_IK_PaneerSlab": {
+   "title_en": "Tandoori Grilled Paneer Slab",
+   "steps_en": [
+    "Cut the paneer into 2 thick slabs, not cubes - 90 g each.",
+    "Marinate in curd, Kashmiri chilli, ajwain and mustard oil for 2 hrs.",
+    "Grill flat on the tandoor tray or griddle, both faces, 3 min each, till grill lines form.",
+    "Rest 1 min, then slice on the bias.",
+    "Serve on a hot iron plate over sauteed onion-capsicum with mint chutney. Ticket 8 min."
+   ],
+   "steps_hi": [
+    "पनीर के 2 मोटे slab काटें, क्यूब नहीं - हर एक 90 g।",
+    "दही, कश्मीरी मिर्च, अजवाइन और सरसों के तेल में 2 घंटे marinate करें।",
+    "तंदूर की tray या griddle पर सीधा grill करें, दोनों तरफ 3-3 min, जब तक grill की लकीरें बनें।",
+    "1 min रेस्ट दें, फिर तिरछा काटें।",
+    "गरम लोहे की plate पर भुनी प्याज-शिमला मिर्च के ऊपर पुदीना चटनी के साथ दें। Ticket 8 min।"
+   ]
+  },
+  "SOP_IK_PapadChuri": {
+   "title_en": "Marwari Papad Churi",
+   "steps_en": [
+    "Roast 3 khichiya or urad papad on an open flame till blistered - never fry them.",
+    "Crush coarse by hand into a bowl. Big shards, not powder.",
+    "Toss with finely chopped onion, tomato, green chilli and coriander.",
+    "Dress with mustard oil, lime, black salt and red chilli powder at the pass ONLY. Dressed early it turns limp in 3 min.",
+    "Serve immediately in a leaf-lined basket. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "3 खिचिया या उड़द पापड़ सीधी आंच पर छाले पड़ने तक भूनें - कभी तलें नहीं।",
+    "हाथ से दरदरा तोड़कर bowl में डालें। बड़े टुकड़े, पाउडर नहीं।",
+    "बारीक कटी प्याज, टमाटर, हरी मिर्च और धनिये के साथ toss करें।",
+    "सरसों का तेल, नींबू, काला नमक और लाल मिर्च सिर्फ pass पर डालें। पहले डालने से 3 min में मुरझा जाता है।",
+    "पत्ते वाली टोकरी में तुरंत दें। Ticket 3 min।"
+   ]
+  },
+  "SOP_IK_PepperPot": {
+   "title_en": "Black Pepper Cream Pot · Paneer / Mushroom",
+   "steps_en": [
+    "Crack the black pepper fresh - coarse, never powdered.",
+    "Saute garlic and onion in butter, then deglaze with veg stock.",
+    "Add cream and milk and reduce to nappe. Season with crushed pepper, 4 g per portion.",
+    "Fold in the seared paneer or mushroom and simmer 2 min in the pot.",
+    "Finish with a butter cube and fresh pepper at the pass. Ticket 7 min."
+   ],
+   "steps_hi": [
+    "काली मिर्च ताज़ी कूटें - दरदरी, पिसी हुई कभी नहीं।",
+    "लहसुन और प्याज butter में भूनें, फिर veg stock से deglaze करें।",
+    "Cream और दूध डालकर nappe तक गाढ़ा करें। कुटी मिर्च से season करें, एक portion में 4 g।",
+    "Sear किया पनीर या मशरूम डालकर pot में 2 min simmer करें।",
+    "Pass पर butter का टुकड़ा और ताज़ी मिर्च डालकर finish करें। Ticket 7 min।"
+   ]
+  },
+  "SOP_IK_Raita": {
+   "title_en": "Raita · Veg / Boondi",
+   "steps_en": [
+    "Whisk chilled curd smooth and thin it with milk to a spoonable consistency.",
+    "Veg: fine-dice cucumber, tomato and onion. Salt these separately and squeeze them, or the raita goes watery in 20 min.",
+    "Boondi: soak the boondi in warm water 2 min and squeeze before adding. Never add it dry.",
+    "Season roasted cumin, black salt, red chilli and a pinch of sugar.",
+    "Garnish and serve cold. Hold below 5C. Ticket 2 min."
+   ],
+   "steps_hi": [
+    "ठंडा दही चिकना फेंटें और दूध से पतला करें, चम्मच से उठने लायक।",
+    "Veg: खीरा, टमाटर और प्याज बारीक काटें। इन्हें अलग से नमक लगाकर निचोड़ें, वरना रायता 20 min में पानी छोड़ देगा।",
+    "बूंदी: बूंदी गुनगुने पानी में 2 min भिगोकर निचोड़ें, फिर डालें। सूखी कभी न डालें।",
+    "भुना जीरा, काला नमक, लाल मिर्च और चुटकी चीनी डालें।",
+    "Garnish करके ठंडा दें। 5C से नीचे रखें। Ticket 2 min।"
+   ]
+  },
+  "SOP_IK_SalsaPapad": {
+   "title_en": "Salsa Roasted Papad",
+   "steps_en": [
+    "Flame-roast 2 papad till blistered and crisp.",
+    "Top with a fresh tomato-onion-coriander salsa, drained of excess liquid.",
+    "Add a lime-chilli drizzle and a dust of chaat masala.",
+    "Assemble at the pass only.",
+    "Serve on a wooden board and send it within 2 min. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "2 पापड़ सीधी आंच पर छाले पड़ने और crisp होने तक भूनें।",
+    "ऊपर ताज़ा टमाटर-प्याज-धनिया salsa डालें, extra पानी निकालकर।",
+    "नींबू-मिर्च की drizzle और चाट मसाला छिड़कें।",
+    "Pass पर ही assemble करें।",
+    "लकड़ी के board पर दें और 2 min के अंदर भेजें। Ticket 3 min।"
+   ]
+  },
+  "SOP_IK_SannataRaita": {
+   "title_en": "Marwari Sannata Raita (Tempered)",
+   "steps_en": [
+    "Whisk chilled curd smooth with a little milk, then season with black salt, roasted cumin and a pinch of sugar.",
+    "Fold in boondi or grated cucumber. Marwari sannata is thin and drinkable, not thick.",
+    "Temper mustard seed, asafoetida, dry red chilli and curry leaf in ghee. Pour it over at the pass - do NOT pre-mix it.",
+    "Keep below 5C and discard anything left after 4 hrs.",
+    "Serve in a small kulhad. Ticket 2 min."
+   ],
+   "steps_hi": [
+    "ठंडा दही थोड़े दूध के साथ चिकना फेंटें, फिर काला नमक, भुना जीरा और चुटकी चीनी डालें।",
+    "बूंदी या कद्दूकस खीरा मिलाएं। मारवाड़ी सन्नाटा पतला और पीने लायक होता है, गाढ़ा नहीं।",
+    "घी में राई, हींग, सूखी लाल मिर्च और करी पत्ते का तड़का लगाएं। Pass पर ही ऊपर डालें - पहले से मिलाएं नहीं।",
+    "5C से नीचे रखें और 4 घंटे बाद बचा हुआ फेंक दें।",
+    "छोटे कुल्हड़ में दें। Ticket 2 min।"
+   ]
+  },
+  "SOP_IK_Shorba": {
+   "title_en": "Fire-Roasted Tomato & Burnt Garlic Shorba",
+   "steps_en": [
+    "Char tomatoes and red chilli on an open flame till the skin blisters, then peel.",
+    "Blend with sauteed onion, soaked cashew and veg stock. Strain once.",
+    "Hold hot at 75C in the bain-marie, 3 hrs maximum.",
+    "To order: heat 220 ml and finish with ghee-fried burnt garlic slivers and a cream swirl.",
+    "Serve with 2 herb croutons. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "टमाटर और लाल मिर्च सीधी आंच पर छिलका फूलने तक भूनें, फिर छीलें।",
+    "भुनी प्याज, भीगे काजू और veg stock के साथ blend करें। एक बार छानें।",
+    "Bain-marie में 75C पर गरम रखें, ज़्यादा से ज़्यादा 3 घंटे।",
+    "Order पर: 220 ml गरम करें और घी में तले जले लहसुन के टुकड़े और cream की swirl से finish करें।",
+    "2 herb crouton के साथ दें। Ticket 3 min।"
+   ]
+  },
+  "SOP_IK_SteamedRice": {
+   "title_en": "Steamed Basmati Rice",
+   "steps_en": [
+    "Wash the aged basmati 3 times till the water runs clear, then soak 30 min.",
+    "Cook 1:1.5 rice to water in a rice cooker, or by the drain-boil method.",
+    "Rest 5 min with the lid on, then fork it through. Never stir with a spoon - the grains break.",
+    "Hold 2 hrs maximum. Batch small and often.",
+    "Serve in a copper bowl. Ticket 2 min."
+   ],
+   "steps_hi": [
+    "पुराना बासमती 3 बार धोएं जब तक पानी साफ निकले, फिर 30 min भिगोएं।",
+    "Rice cooker में 1:1.5 चावल-पानी पकाएं, या उबालकर छानने के तरीके से।",
+    "ढक्कन लगाकर 5 min रेस्ट दें, फिर कांटे से खोलें। चम्मच से कभी न चलाएं - दाने टूट जाते हैं।",
+    "ज़्यादा से ज़्यादा 2 घंटे रखें। छोटा batch, बार-बार बनाएं।",
+    "तांबे के bowl में दें। Ticket 2 min।"
+   ]
+  },
+  "SOP_IK_ThechaCheeseParatha": {
+   "title_en": "Baked Thecha Cheese Paratha (No-Fry)",
+   "steps_en": [
+    "Use the same stone-pounded thecha batch as the tikka.",
+    "Filling per paratha: 20 g thecha + 50 g mozzarella + 20 g paneer. Chill the filling before stuffing - the cheese must be cold.",
+    "Stuff and seal well (cheese leaks), then roll to 7 inch.",
+    "Bake at 240C for 6 min, till the cheese just starts weeping.",
+    "Cut it in half at the pass so the cheese pull shows. This is the Instagram shot. Ticket 8 min."
+   ],
+   "steps_hi": [
+    "टिक्के का वही सिलबट्टे पर कूटा ठेचा batch इस्तेमाल करें।",
+    "एक पराठे का भरावन: 20 g ठेचा + 50 g mozzarella + 20 g पनीर। भरने से पहले भरावन ठंडा करें - cheese ठंडा ही होना चाहिए।",
+    "भरें और अच्छी तरह सील करें (cheese बाहर निकल जाता है), फिर 7 inch बेलें।",
+    "240C पर 6 min bake करें, जब तक cheese बस पिघलकर निकलने लगे।",
+    "Pass पर बीच से काटें ताकि cheese की तार दिखे। यही Instagram वाला shot है। Ticket 8 min।"
+   ]
+  },
+  "SOP_IK_ThechaTikka": {
+   "title_en": "Kolhapuri Thecha Tikka",
+   "steps_en": [
+    "Make the Kolhapuri thecha: dry-roast green chilli, garlic and peanut, then pound coarse on stone. Store 48 hrs maximum.",
+    "Fold 30 g thecha into a hung curd + besan marinade. Coat 120 g cubes and rest 2 hrs.",
+    "Tandoor 5 min, ghee baste, 90 sec finish.",
+    "Toss in butter and dab extra raw thecha on top.",
+    "Serve with a cooling mint curd dip - this is a MUST, the dish is hot. Ticket 9 min."
+   ],
+   "steps_hi": [
+    "कोल्हापुरी ठेचा बनाएं: हरी मिर्च, लहसुन और मूंगफली सूखा भूनें, फिर सिलबट्टे पर दरदरा कूटें। 48 घंटे से ज़्यादा न रखें।",
+    "30 g ठेचा हंग कर्ड + बेसन के marinade में मिलाएं। 120 g टुकड़े लपेटकर 2 घंटे रखें।",
+    "तंदूर में 5 min, घी से baste, 90 second में finish।",
+    "Butter में toss करें और ऊपर थोड़ा कच्चा ठेचा लगाएं।",
+    "ठंडी पुदीना दही की dip साथ देना ज़रूरी है - dish तेज़ तीखी है। Ticket 9 min।"
+   ]
+  },
+  "SOP_IK_Thukpa": {
+   "title_en": "Himalayan Veg Thukpa",
+   "steps_en": [
+    "Build the clear Himalayan broth: ginger, garlic, spring onion white, veg trim, timur or Sichuan pepper. Simmer 40 min, strain.",
+    "Blanch the hand-pulled noodles, refresh in cold water, oil-coat and portion at 80 g.",
+    "To order: stir-fry julienned veg 60 sec, add 300 ml broth, drop the noodles in.",
+    "Finish in the bowl with chilli oil, coriander, spring onion green and a lime wedge.",
+    "Serve in a deep bowl with a spoon and chopsticks. Ticket 6 min."
+   ],
+   "steps_hi": [
+    "साफ हिमालयन broth बनाएं: अदरक, लहसुन, हरी प्याज का सफेद भाग, सब्ज़ी के छिलके, टिमुर या Sichuan मिर्च। 40 min उबालें, छानें।",
+    "हाथ से खींचे noodles blanch करें, ठंडे पानी में डालें, तेल लगाकर 80 g के portion बनाएं।",
+    "Order पर: कटी सब्ज़ी 60 second stir-fry करें, 300 ml broth डालें, noodles डाल दें।",
+    "Bowl में ही chilli oil, धनिया, हरी प्याज का हरा भाग और नींबू का टुकड़ा डालें।",
+    "गहरे bowl में चम्मच और chopsticks के साथ दें। Ticket 6 min।"
+   ]
+  },
+  "SOP_IK_VegPulao": {
+   "title_en": "Nomad Veg Pulao",
+   "steps_en": [
+    "Bloom the whole garam masala - bay, clove, cardamom, cinnamon - in ghee.",
+    "Saute onion till golden, then add diced carrot, beans, peas and cauliflower.",
+    "Add the soaked drained basmati, toss 2 min, then add hot water at 1:1.5.",
+    "Cook covered on low 12 min, then rest 8 min OFF the heat without opening it.",
+    "Fork it through and garnish fried onion and mint. Serve with raita. Ticket 5 min from batch."
+   ],
+   "steps_hi": [
+    "साबुत गरम मसाला - तेज पत्ता, लौंग, इलायची, दालचीनी - घी में चटकाएं।",
+    "प्याज सुनहरा होने तक भूनें, फिर कटी गाजर, बीन्स, मटर और फूलगोभी डालें।",
+    "भीगा छना बासमती डालें, 2 min toss करें, फिर 1:1.5 गरम पानी डालें।",
+    "ढककर धीमी आंच पर 12 min पकाएं, फिर आंच से उतारकर 8 min बिना खोले रखें।",
+    "कांटे से खोलें और तली प्याज और पुदीने से garnish करें। रायते के साथ दें। Batch से ticket 5 min।"
+   ]
+  },
+  "SOP_IK_WheatRoti": {
+   "title_en": "Wheat Roti · Tandoori / Missi / Phulka / Rumali",
+   "steps_en": [
+    "Dough: whole wheat, water, salt, 1 tsp oil. Rest 30 min. Missi adds besan, ajwain and onion. Rumali needs a maida blend and a very soft dough.",
+    "Portion 60 g balls and keep them covered under a damp cloth.",
+    "Tandoori: slap on the pit wall, 60-70 sec. Phulka: tawa then open-flame puff. Rumali: stretch by hand and cook on an inverted kadhai, 40 sec.",
+    "Brush ghee or butter to order.",
+    "Serve in a cloth-lined basket, 2 at a time maximum so they stay hot. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "आटा: गेहूं का आटा, पानी, नमक, 1 चम्मच तेल। 30 min रखें। मिस्सी में बेसन, अजवाइन और प्याज मिलता है। रुमाली के लिए मैदा मिलाकर बहुत नरम आटा चाहिए।",
+    "60 g की लोइयां बनाएं और गीले कपड़े के नीचे ढककर रखें।",
+    "तंदूरी: भट्टी की दीवार पर 60-70 second। फुल्का: तवा फिर सीधी आंच पर फुलाना। रुमाली: हाथ से खींचकर उलटी कढ़ाई पर 40 second।",
+    "Order पर घी या butter लगाएं।",
+    "कपड़े वाली टोकरी में दें, एक बार में 2 से ज़्यादा नहीं, तभी गरम रहेंगी। Ticket 3 min।"
+   ]
+  },
+  "SOP_OG_AlooKachalu": {
+   "title_en": "Aloo Kachalu Chaat",
+   "steps_en": [
+    "Boil potato and kachalu (arbi/taro) separately - kachalu takes longer and goes slimy if overcooked.",
+    "Cool, peel, cut into thick cubes.",
+    "Shallow-fry or tawa-crisp the cubes in ghee till the edges are properly golden. This crust is the dish.",
+    "Toss hot with chaat masala, amchur, deggi mirch, black salt, lime.",
+    "Finish onion, coriander, green chilli, a dab of meethi chutney. Serve hot in a kulhad. Ticket 5 min."
+   ],
+   "steps_hi": [
+    "आलू और कचालू (अरबी) अलग-अलग उबालें - कचालू को ज़्यादा समय लगता है और ज़्यादा पकने पर लसलसा हो जाता है।",
+    "ठंडा करें, छीलें, मोटे टुकड़ों में काटें।",
+    "घी में तवे पर या हल्का तलकर तब तक crisp करें जब तक किनारे अच्छे सुनहरे हो जाएं। यही परत पूरी dish है।",
+    "गरम रहते ही चाट मसाला, अमचूर, देगी मिर्च, काला नमक और नींबू के साथ toss करें।",
+    "ऊपर प्याज, धनिया, हरी मिर्च और थोड़ी मीठी चटनी डालें। कुल्हड़ में गरम दें। Ticket 5 min।"
+   ]
+  },
+  "SOP_OG_AlooTikki": {
+   "title_en": "Aloo Tikki Chhole (Tawa)",
+   "steps_en": [
+    "Tikki mix: boiled-cooled-grated potato + cornflour + salt. NO water. Chill 30 min before shaping.",
+    "Optional stuffing of spiced chana dal or peas.",
+    "Shallow-fry on a heavy tawa in ghee, 4-5 min PER SIDE on medium. Rushing on high heat gives a raw centre.",
+    "Chhole: dark Amritsari style, held hot.",
+    "Plate: 2 tikki, chhole over, sweet curd, both chutneys, onion, sev. Ticket 6 min."
+   ],
+   "steps_hi": [
+    "टिक्की का mix: उबला, ठंडा, कद्दूकस आलू + cornflour + नमक। पानी बिल्कुल नहीं। आकार देने से पहले 30 min ठंडा करें।",
+    "चाहें तो अंदर मसालेदार चना दाल या मटर भरें।",
+    "भारी तवे पर घी में मध्यम आंच पर हर तरफ 4-5 min सेकें। तेज़ आंच पर जल्दबाज़ी करने से बीच कच्चा रह जाता है।",
+    "छोले: गहरे रंग के अमृतसरी style, गरम रखे हुए।",
+    "Plate: 2 टिक्की, ऊपर छोले, मीठा दही, दोनों चटनी, प्याज, सेव। Ticket 6 min।"
+   ]
+  },
+  "SOP_OG_AnarPani": {
+   "title_en": "Anar Pani Golgappa",
+   "steps_en": [
+    "Pani: blend fresh pomegranate juice with mint, coriander, green chilli, ginger, black salt, roasted cumin, a little tamarind. STRAIN twice.",
+    "Chill to 4C and hold in a matka or chilled dispenser. Colour fades after 4 hrs - batch small.",
+    "Filling: boiled aloo, boiled moong, onion, chaat masala.",
+    "Serve 6 puri, filled and dipped to order, one at a time.",
+    "Finish each with whole pomegranate arils. Give a shot glass of extra pani. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "पानी: ताज़ा अनार का juice पुदीना, धनिया, हरी मिर्च, अदरक, काला नमक, भुना जीरा और थोड़ी इमली के साथ blend करें। दो बार छानें।",
+    "4C पर ठंडा करके मटके या chilled dispenser में रखें। 4 घंटे बाद रंग उड़ जाता है - छोटा batch बनाएं।",
+    "भरावन: उबला आलू, उबली मूंग, प्याज, चाट मसाला।",
+    "6 पूरी दें - एक-एक करके order पर ही भरकर डुबोएं।",
+    "हर पूरी पर साबुत अनार के दाने डालें। Extra पानी एक shot glass में साथ दें। Ticket 3 min।"
+   ]
+  },
+  "SOP_OG_AvocadoPapadi": {
+   "title_en": "Avocado Papadi Chaat (Baked)",
+   "steps_en": [
+    "Bake papadi in-house (maida + ajwain, docked, 190C, 8 min) - baked not fried is the health hook.",
+    "Smash ripe avocado with lime, salt, chilli flakes at pass.",
+    "Layer: papadi, boiled potato, smashed avocado, sweet curd, both chutneys.",
+    "Top with pomegranate, sev, coriander.",
+    "Assemble to order only. Papadi goes soft in 3 min. Ticket 4 min."
+   ],
+   "steps_hi": [
+    "पापड़ी यहीं bake करें (मैदा + अजवाइन, dock करके 190C पर 8 min) - fry नहीं, baked होना ही health hook है।",
+    "पके avocado को नींबू, नमक और chilli flakes के साथ pass पर mash करें।",
+    "Layer लगाएं: पापड़ी, उबला आलू, mashed avocado, मीठा दही, दोनों chutney।",
+    "ऊपर अनार, सेव और धनिया डालें।",
+    "सिर्फ order पर ही assemble करें। पापड़ी 3 min में soft हो जाती है। Ticket 4 min।"
+   ]
+  },
+  "SOP_OG_AvocadoSprout": {
+   "title_en": "Avocado & Sprout Protein Chaat",
+   "steps_en": [
+    "Sprout moong and moth in-house: soak 8 hrs, drain, cloth-tie 12 hrs. Steam 3 min to make them food-safe.",
+    "Dice avocado at the pass ONLY - it browns in 10 minutes and this is the costliest input on the counter.",
+    "Toss sprouts with onion, tomato, cucumber, pomegranate, lime, black salt.",
+    "Fold avocado in LAST, with a light hand so it does not turn to paste.",
+    "Finish olive oil, chilli flakes, roasted seeds. Sell the protein story. Ticket 4 min."
+   ],
+   "steps_hi": [
+    "मूंग और मोठ यहीं अंकुरित करें: 8 घंटे भिगोएं, पानी निकालें, 12 घंटे कपड़े में बांधें। Food-safe करने के लिए 3 min steam करें।",
+    "Avocado सिर्फ pass पर ही काटें - 10 min में काला पड़ जाता है और counter का सबसे महंगा item है।",
+    "Sprouts को प्याज, टमाटर, खीरा, अनार, नींबू और काले नमक के साथ mix करें।",
+    "Avocado सबसे आखिर में हल्के हाथ से मिलाएं, वरना paste बन जाएगा।",
+    "ऊपर से olive oil, chilli flakes और roasted seeds डालें। Protein वाली बात guest को ज़रूर बताएं। Ticket 4 min।"
+   ]
+  },
+  "SOP_OG_DahiPuri": {
+   "title_en": "Special Dahi Puri",
+   "steps_en": [
+    "Use hollow golgappa puri; crack a neat hole in the top of each.",
+    "Fill with spiced mashed aloo, boiled moong, finely chopped onion.",
+    "Top with chilled sweetened curd (whisked with a little milk so it pours, not plops).",
+    "Add meethi chutney, hari chutney, chaat masala.",
+    "Finish sev, pomegranate, coriander. Serve 6 pcs. Assemble at pass. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "खोखली गोलगप्पे की पूरी लें; हर एक के ऊपर साफ छेद करें।",
+    "मसालेदार मसला आलू, उबली मूंग और बारीक कटी प्याज भरें।",
+    "ऊपर ठंडा मीठा दही डालें - थोड़े दूध के साथ फेंटें ताकि बहे, लोंदे की तरह न गिरे।",
+    "मीठी चटनी, हरी चटनी और चाट मसाला डालें।",
+    "ऊपर सेव, अनार और धनिया। 6 नग दें। Pass पर ही बनाएं। Ticket 3 min।"
+   ]
+  },
+  "SOP_OG_DalPakwan": {
+   "title_en": "Sindhi Dal Pakwan",
+   "steps_en": [
+    "Pakwan dough: maida + ajwain + ghee moyan, kneaded stiff. Roll thin, PRICK ALL OVER with a fork or it balloons.",
+    "Fry at 160C slow till pale gold and glass-crisp. Cool fully, store airtight - holds 2 days.",
+    "Chana dal: cooked with turmeric, hing, amchur; grains must stay SEPARATE, never mushy.",
+    "Assemble: 2 pakwan, hot dal ladled over, onion, tomato, green chilli, both chutneys.",
+    "Serve immediately. Ticket 4 min."
+   ],
+   "steps_hi": [
+    "पकवान का आटा: मैदा + अजवाइन + घी का मोयन, सख्त गूंथें। पतला बेलें और कांटे से पूरा गोदें वरना फूल जाएगा।",
+    "160C पर धीरे तलें जब तक हल्का सुनहरा और कांच जैसा crisp हो। पूरी तरह ठंडा करके airtight रखें - 2 दिन चलता है।",
+    "चना दाल: हल्दी, हींग और अमचूर के साथ पकाएं; दाने अलग-अलग रहने चाहिए, कभी गले नहीं।",
+    "बनाएं: 2 पकवान, ऊपर गरम दाल, प्याज, टमाटर, हरी मिर्च, दोनों चटनी।",
+    "तुरंत दें। Ticket 4 min।"
+   ]
+  },
+  "SOP_OG_JhalMuri": {
+   "title_en": "Kolkata Jhal Muri (No-Fry)",
+   "steps_en": [
+    "Dry-roast the murmura on a tawa or in the oven till it is audibly crisp. Store airtight.",
+    "Cut the veg in advance but hold it DRY and in separate pans.",
+    "Mix to order in a tin box: murmura, onion, tomato, cucumber, boiled potato, chana, coconut slivers, roasted peanut.",
+    "Dress with mustard oil, lime, kacha lanka, bhaja masala. Mustard oil is the Kolkata signature - do not substitute it.",
+    "Shake in the tin and serve in a paper cone. 90 second shelf life. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "मुरमुरा तवे पर या oven में सूखा भूनें - आवाज़ करता हुआ crisp होना चाहिए। Airtight container में रखें।",
+    "सब्ज़ी पहले से काट लें पर सूखी और अलग-अलग पैन में रखें।",
+    "Order पर ही टिन में मिलाएं: मुरमुरा, प्याज, टमाटर, खीरा, उबला आलू, चना, नारियल की कतरन, भुनी मूंगफली।",
+    "सरसों का तेल, नींबू, कच्ची लंका, भाजा मसाला डालें। सरसों का तेल ही Kolkata की पहचान है - बदलें नहीं।",
+    "टिन में हिलाकर paper cone में दें। 90 second में खत्म - इसे रखा नहीं जा सकता। Ticket 3 min।"
+   ]
+  },
+  "SOP_OG_KhichiyaPapad": {
+   "title_en": "Masala Khichiya Papad",
+   "steps_en": [
+    "Flame-roast or air-puff khichiya papad - do not deep fry, oil kills the impulse-margin.",
+    "Top with finely chopped onion, tomato, coriander, green chilli.",
+    "Dress with lime, chaat masala, black salt, a thread of mustard oil.",
+    "Add a scatter of sev and a chutney drizzle.",
+    "Serve on a wooden board. Position at the counter as the Rs.100 impulse buy while guests wait. Ticket 2 min."
+   ],
+   "steps_hi": [
+    "खिचिया पापड़ सीधी आंच पर भूनें या हवा में फुलाएं - तलें नहीं, तेल से इसका margin खत्म हो जाता है।",
+    "ऊपर बारीक कटी प्याज, टमाटर, धनिया और हरी मिर्च डालें।",
+    "नींबू, चाट मसाला, काला नमक और थोड़ा सरसों का तेल डालें।",
+    "थोड़ा सेव बिखेरें और चटनी की drizzle डालें।",
+    "लकड़ी के board पर दें। Counter पर इसे Rs.100 वाली impulse खरीद की तरह रखें, जब guest इंतज़ार कर रहे हों। Ticket 2 min।"
+   ]
+  },
+  "SOP_OG_MasalaPuri": {
+   "title_en": "Bangalore Masala Puri",
+   "steps_en": [
+    "Bangalore-style masala puri: cook dried green peas with turmeric till collapsing, then blend half to a thick gravy.",
+    "Grind fresh masala: coriander, mint, green chilli, ginger, garlic, cinnamon, clove. Add to the peas and simmer 15 min.",
+    "Consistency must be thick and pourable - like a gravy, not a soup.",
+    "Crush puri into a bowl, ladle the hot masala over.",
+    "Top onion, tomato, carrot, sev, coriander, lime. Ticket 4 min from batch."
+   ],
+   "steps_hi": [
+    "बैंगलोर style मसाला पूरी: सूखे हरे मटर हल्दी के साथ तब तक पकाएं जब तक गल जाएं, फिर आधे को पीसकर गाढ़ी gravy बनाएं।",
+    "ताज़ा मसाला पीसें: धनिया, पुदीना, हरी मिर्च, अदरक, लहसुन, दालचीनी, लौंग। मटर में डालकर 15 min simmer करें।",
+    "Consistency गाढ़ी पर बहने वाली हो - gravy जैसी, सूप जैसी नहीं।",
+    "Bowl में पूरी तोड़ें और ऊपर गरम मसाला डालें।",
+    "ऊपर प्याज, टमाटर, गाजर, सेव, धनिया, नींबू। Batch से ticket 4 min।"
+   ]
+  },
+  "SOP_OG_MatarPav": {
+   "title_en": "Matar Pav (Kulcha-Style)",
+   "steps_en": [
+    "Soak dried white or green matar 8 hrs. Pressure cook with salt and a pinch of soda till soft but still whole.",
+    "Temper cumin, hing, ginger, green chilli. Add the matar with its liquor plus a little mashed matar to thicken.",
+    "Season with amchur, chaat masala, deggi mirch. Consistency: thick and spoonable.",
+    "Ladle over griddled buttered pav - the pav replaces the classic kulcha here.",
+    "Top onion, tomato, coriander, sev, lime. Ticket 4 min from batch."
+   ],
+   "steps_hi": [
+    "सूखे सफेद या हरे मटर 8 घंटे भिगोएं। नमक और चुटकी सोडा के साथ pressure cook करें - नरम हों पर साबुत रहें।",
+    "जीरा, हींग, अदरक, हरी मिर्च का तड़का लगाएं। मटर अपने पानी के साथ डालें और थोड़े मसले मटर से gravy गाढ़ी करें।",
+    "अमचूर, चाट मसाला, देगी मिर्च डालें। Consistency गाढ़ी रखें - चम्मच से उठे।",
+    "तवे पर butter लगाकर सेके पाव पर डालें - यहाँ कुल्चे की जगह पाव है।",
+    "ऊपर प्याज, टमाटर, धनिया, सेव, नींबू। Batch से ticket 4 min।"
+   ]
+  },
+  "SOP_OG_MatarSprout": {
+   "title_en": "High-Protein Matar & Sprout Chaat",
+   "steps_en": [
+    "Base: boiled white matar + steamed moong and moth sprouts + boiled black chana. Roughly 18-20 g protein a portion - state the real number, never overclaim.",
+    "Steam the sprouts 3 min. Food-safe without losing the crunch.",
+    "Toss with onion, tomato, cucumber, pomegranate.",
+    "Dress with lime, black salt, roasted cumin, chaat masala. NO fried papdi, NO sev - that is what keeps the claim honest.",
+    "Finish roasted peanut and seeds. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "Base: उबले सफेद मटर + steam की हुई मूंग और मोठ की स्प्राउट + उबला काला चना। एक portion में लगभग 18-20 g protein - असली number ही बताएं, बढ़ाकर नहीं।",
+    "स्प्राउट 3 min steam करें - food-safe हो जाती हैं और crunch भी रहता है।",
+    "प्याज, टमाटर, खीरा, अनार के साथ toss करें।",
+    "नींबू, काला नमक, भुना जीरा, चाट मसाला डालें। तली पापड़ी नहीं, सेव नहीं - इसी से यह claim सच रहता है।",
+    "ऊपर भुनी मूंगफली और seeds डालें। Ticket 3 min।"
+   ]
+  },
+  "SOP_OG_MiniCombo1": {
+   "title_en": "Mini Combo 1 · Tikki, Dahi Puri & Anar Pani",
+   "steps_en": [
+    "Fixed build: 1 Aloo Tikki Chhole + 4 Dahi Puri + a 150 ml shot of anar pani.",
+    "Assemble every element to order. Nothing pre-plated.",
+    "Serve on a single divided steel thali so it reads as one dish.",
+    "Target ticket 7 min. A combo must never block the single-item queue.",
+    "Priced about 12-15% below the sum of the parts. The margin comes back in attach rate."
+   ],
+   "steps_hi": [
+    "तय build: 1 आलू टिक्की छोले + 4 दही पूरी + 150 ml अनार पानी का shot।",
+    "हर चीज़ order पर ही बनाएं। कुछ भी पहले से plate न करें।",
+    "एक ही divided steel थाली में दें ताकि यह एक dish लगे।",
+    "Ticket 7 min का target। Combo से single-item की queue कभी नहीं रुकनी चाहिए।",
+    "Price अलग-अलग दाम के जोड़ से लगभग 12-15% कम है। Margin attach rate से वापस आता है।"
+   ]
+  },
+  "SOP_OG_MiniCombo2": {
+   "title_en": "Mini Combo 2 · Bhel, Sev Puri & Papad",
+   "steps_en": [
+    "Fixed build: 1 Special Bhel + 4 Sev Puri + 1 masala khichiya papad.",
+    "All-dry combo - the fastest to fire. Use it to clear the queue at peak.",
+    "Assemble at the pass. Nothing sits.",
+    "Serve in three small bowls on a wooden board.",
+    "Target ticket 5 min."
+   ],
+   "steps_hi": [
+    "तय build: 1 Special भेल + 4 सेव पूरी + 1 मसाला खिचिया पापड़।",
+    "पूरा सूखा combo - सबसे तेज़ बनता है। Peak पर queue निकालने के लिए इसे चलाएं।",
+    "Pass पर ही assemble करें। कुछ भी रखा न रहे।",
+    "तीन छोटी कटोरियों में लकड़ी के board पर दें।",
+    "Ticket 5 min का target।"
+   ]
+  },
+  "SOP_OG_MiniCombo3": {
+   "title_en": "Mini Combo 3 · Pav Bhaji, Golgappa & Chaas",
+   "steps_en": [
+    "Fixed build: 1 Pav Bhaji (classic) + 4 Golgappa + 1 chaas.",
+    "Fire the bhaji first and the golgappa last, so the puri stays crisp.",
+    "Plate bhaji in a steel bowl, pav on the side, golgappa in a separate katori.",
+    "Target ticket 8 min.",
+    "Strongest family-of-two combo. Push it at the counter for highway guests."
+   ],
+   "steps_hi": [
+    "तय build: 1 पाव भाजी (classic) + 4 गोलगप्पे + 1 छाछ।",
+    "भाजी पहले चढ़ाएं, गोलगप्पे सबसे बाद में - तभी पूरी crisp रहेगी।",
+    "भाजी steel bowl में, पाव साथ में, गोलगप्पे अलग कटोरी में।",
+    "Ticket 8 min का target।",
+    "दो लोगों के लिए सबसे अच्छा combo। Highway वाले guests को counter पर यही suggest करें।"
+   ]
+  },
+  "SOP_OG_MiniCombo4": {
+   "title_en": "Mini Combo 4 · Palak Patta, Dahi Puri & Anar Pani",
+   "steps_en": [
+    "Fixed build: 1 Palak Patta Chaat + 4 Dahi Puri + 1 shot anar pani.",
+    "This is the premium mini. Lead with it for the coaching-student weekend crowd.",
+    "Fry the palak leaves to order. They cannot be held.",
+    "Plate on a slate or wooden board for photo value.",
+    "Target ticket 7 min."
+   ],
+   "steps_hi": [
+    "तय build: 1 पालक पत्ता चाट + 4 दही पूरी + 1 shot अनार पानी।",
+    "यह premium mini है। Weekend पर coaching students को सबसे पहले यही बताएं।",
+    "पालक के पत्ते order पर ही तलें। इन्हें रखा नहीं जा सकता।",
+    "Slate या लकड़ी के board पर दें - photo अच्छी आती है।",
+    "Ticket 7 min का target।"
+   ]
+  },
+  "SOP_OG_PalakPatta": {
+   "title_en": "Banarasi Palak Patta Chaat",
+   "steps_en": [
+    "Pick flat spinach leaves with stems on, wash, PAT BONE DRY - wet leaves will not crisp.",
+    "Thin besan batter (besan, rice flour, ajwain, chilli, water). Coat leaf by leaf.",
+    "Fry at 180C, 40-50 sec, till glass-crisp. Drain on a rack, never on paper in a stack.",
+    "Assemble at pass ONLY: crisp leaves, sweet curd, meethi + hari chutney, pomegranate, sev, chaat masala.",
+    "Send within 60 seconds. Ticket 5 min."
+   ],
+   "steps_hi": [
+    "डंठल सहित चपटे पालक के पत्ते चुनें, धोकर बिल्कुल सुखा लें - गीले पत्ते कभी crisp नहीं होंगे।",
+    "पतला बेसन batter बनाएं (बेसन, चावल का आटा, अजवाइन, मिर्च, पानी)। एक-एक पत्ता coat करें।",
+    "180C पर 40-50 sec fry करें जब तक glass-crisp न हो जाए। Rack पर निकालें, कागज पर ढेर लगाकर कभी नहीं।",
+    "सिर्फ pass पर assemble करें: crisp पत्ते, मीठा दही, मीठी + हरी chutney, अनार, सेव, चाट मसाला।",
+    "60 second के अंदर भेजें। Ticket 5 min।"
+   ]
+  },
+  "SOP_OG_PapdiChaat": {
+   "title_en": "Baked Papdi Chaat (No-Fry)",
+   "steps_en": [
+    "Bake papadi discs at 190C for 8 min till pale gold; cool and store airtight.",
+    "Whisk chilled curd with a little milk, sugar and black salt so it pours cleanly.",
+    "Layer: papadi, boiled aloo dice, boiled chana, curd.",
+    "Drizzle meethi and hari chutney; dust roasted cumin and deggi mirch.",
+    "Top sev, pomegranate, coriander. Send within 90 sec. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "पापड़ी 190C पर 8 min bake करें जब तक हल्की सुनहरी न हो जाए; ठंडा करके airtight रखें।",
+    "ठंडा दही थोड़े दूध, चीनी और काले नमक के साथ फेंटें ताकि अच्छे से pour हो।",
+    "Layer लगाएं: पापड़ी, उबले आलू के टुकड़े, उबला चना, दही।",
+    "मीठी और हरी chutney डालें; ऊपर भुना जीरा और देगी मिर्च छिड़कें।",
+    "सेव, अनार और धनिया डालें। 90 sec के अंदर भेजें। Ticket 3 min।"
+   ]
+  },
+  "SOP_OG_PavBhaji": {
+   "title_en": "Pav Bhaji — Classic / Butter / Cheese",
+   "steps_en": [
+    "Boil and mash potato, cauliflower, peas, carrot, capsicum together.",
+    "On a large tawa: butter, onion, tomato, ginger-garlic, pav bhaji masala, deggi mirch. Cook till it darkens.",
+    "Add the mash, keep MASHING ON THE TAWA for 10 min - the texture comes from the tawa, not the pot.",
+    "Classic = 20 g butter. Butter = 40 g + a butter block on top. Cheese = 40 g grated cheese melted in.",
+    "Pav: split, butter, toast on the tawa till edges crisp. Serve with onion, lime, coriander. Ticket 6 min."
+   ],
+   "steps_hi": [
+    "आलू, फूलगोभी, मटर, गाजर और शिमला मिर्च एक साथ उबालकर mash करें।",
+    "बड़े तवे पर: butter, प्याज, टमाटर, अदरक-लहसुन, पाव भाजी मसाला, देगी मिर्च। गहरा रंग आने तक पकाएं।",
+    "Mash डालें और 10 min तक तवे पर ही घोटते रहें - texture तवे से आता है, पतीले से नहीं।",
+    "Classic = 20 g butter। Butter = 40 g + ऊपर butter का टुकड़ा। Cheese = 40 g grated cheese पिघलाकर।",
+    "पाव: चीरकर butter लगाएं, तवे पर किनारे crisp होने तक सेकें। प्याज, नींबू, धनिया के साथ serve करें। Ticket 6 min।"
+   ]
+  },
+  "SOP_OG_PavBhajiFondue": {
+   "title_en": "Pav Bhaji Fondue (Sharing)",
+   "steps_en": [
+    "Make the bhaji thicker than standard - it must cling, not run.",
+    "Serve in a small cast-iron or ceramic fondue pot set over a tealight.",
+    "Blanket the top with a molten butter-cheese layer, blast under the salamander 60 sec.",
+    "Serve with buttered pav cut into dipping fingers, plus toasted garlic pav.",
+    "This is a sharing and photo item - plate it for two. Ticket 8 min."
+   ],
+   "steps_hi": [
+    "भाजी normal से गाढ़ी बनाएं - चिपकनी चाहिए, बहनी नहीं।",
+    "छोटे cast-iron या ceramic fondue pot में tealight के ऊपर serve करें।",
+    "ऊपर butter-cheese की पिघली परत बिछाएं और salamander के नीचे 60 sec रखें।",
+    "Butter लगे पाव को dipping fingers में काटकर दें, साथ में toasted garlic पाव।",
+    "यह sharing और photo वाला item है - दो लोगों के हिसाब से plate करें। Ticket 8 min।"
+   ]
+  },
+  "SOP_OG_Platter1": {
+   "title_en": "Platter 1 · The Classics Board",
+   "steps_en": [
+    "Sharing platter for 4: Raj Kachori + Dal Pakwan + Special Bhel + 6 Sev Puri + 1 Masala Papad.",
+    "The classics board - the safest choice for a mixed-age highway family.",
+    "Fire dal pakwan first (it holds) and bhel last (it does not).",
+    "Serve on a large board with steel katoris.",
+    "Target ticket 11 min."
+   ],
+   "steps_hi": [
+    "4 लोगों की sharing platter: राज कचौरी + दाल पकवान + Special भेल + 6 सेव पूरी + 1 मसाला पापड़।",
+    "Classics board - highway पर आए हर उम्र के परिवार के लिए सबसे safe choice।",
+    "दाल पकवान पहले बनाएं (वह रुक सकता है), भेल सबसे बाद में (वह नहीं रुकता)।",
+    "बड़े board पर steel कटोरियों के साथ दें।",
+    "Ticket 11 min का target।"
+   ]
+  },
+  "SOP_OG_Platter2": {
+   "title_en": "Platter 2 · The No-Fry Health Board",
+   "steps_en": [
+    "Sharing platter for 3: Avocado Sprout Chaat + High-Protein Matar Chaat + Baked Papadi Chaat + 2 buttermilk.",
+    "All-baked, all-fresh. This is the health board - no deep-fried component at all.",
+    "Cut the avocado at the pass only.",
+    "Print the honest protein number on the menu. Do not round it up.",
+    "Target ticket 9 min. Market it to the coaching-student and fitness crowd."
+   ],
+   "steps_hi": [
+    "3 लोगों की sharing platter: Avocado स्प्राउट चाट + High-Protein मटर चाट + Baked पापड़ी चाट + 2 छाछ।",
+    "सब baked, सब fresh। यह health board है - एक भी तली चीज़ नहीं।",
+    "Avocado सिर्फ pass पर काटें।",
+    "Menu पर protein का सही number छापें। बढ़ाकर न लिखें।",
+    "Ticket 9 min का target। Coaching students और fitness वाले guests को यही बताएं।"
+   ]
+  },
+  "SOP_OG_Platter3": {
+   "title_en": "Platter 3 · Fondue & Tikki Board",
+   "steps_en": [
+    "Sharing platter for 3: Pav Bhaji Fondue + Aloo Tikki Chhole + 6 Dahi Puri + 2 chaas.",
+    "The hot-and-heavy board - best seller in winter.",
+    "The fondue pot goes out on a tealight stand. Keep the flame lit at the table.",
+    "Plate the puri separately so they do not soften near the hot pot.",
+    "Target ticket 12 min."
+   ],
+   "steps_hi": [
+    "3 लोगों की sharing platter: पाव भाजी Fondue + आलू टिक्की छोले + 6 दही पूरी + 2 छाछ।",
+    "गरम और भारी board - सर्दियों में सबसे ज़्यादा बिकता है।",
+    "Fondue pot tealight stand पर जाता है। Table पर flame जलती रखें।",
+    "पूरी अलग plate करें, वरना गरम pot के पास नरम हो जाएंगी।",
+    "Ticket 12 min का target।"
+   ]
+  },
+  "SOP_OG_Platter4": {
+   "title_en": "Platter 4 · The Nomad Chaat Board",
+   "steps_en": [
+    "Sharing platter for 3-4: Palak Patta Chaat + Basket Chaat + Raj Kachori + 6 Golgappa + 1 Masala Papad.",
+    "Fire in sequence so everything lands together: kachori and basket first, palak last.",
+    "Serve on a large wooden sharing board with a numbered card naming each item.",
+    "Target ticket 12 min. Warn the guest of the wait when they order.",
+    "Highest average-ticket item on the chaat counter. Train staff to suggest it to every group of 3 or more."
+   ],
+   "steps_hi": [
+    "3-4 लोगों की sharing platter: पालक पत्ता चाट + Basket चाट + राज कचौरी + 6 गोलगप्पे + 1 मसाला पापड़।",
+    "क्रम से बनाएं ताकि सब एक साथ पहुंचे: कचौरी और basket पहले, पालक सबसे बाद में।",
+    "बड़े लकड़ी के sharing board पर दें, साथ में numbered card जिस पर हर item का नाम हो।",
+    "Ticket 12 min का target। Order लेते समय guest को wait के बारे में बता दें।",
+    "चाट counter का सबसे बड़ा average-ticket item। Staff को सिखाएं कि 3 या ज़्यादा लोगों के हर group को यही suggest करें।"
+   ]
+  },
+  "SOP_OG_RajKachori": {
+   "title_en": "Nomad's Raj Kachori",
+   "steps_en": [
+    "Kachori shell: maida + sooji + ghee moyan, rolled thick, fried LOW (140C) so it balloons hollow, then crisped at 170C. This double-temperature fry is the whole technique.",
+    "Cool fully and store airtight. Shells hold 3 days.",
+    "Crack the top, fill with boiled aloo, matar, chana, sprouts, moong dal namkeen.",
+    "Flood with sweet curd, then meethi and hari chutney.",
+    "Load pomegranate, sev, papdi crumbs, coriander. Fill only to order. Ticket 5 min."
+   ],
+   "steps_hi": [
+    "कचौरी shell: मैदा + सूजी + घी का मोयन, मोटा बेलें। पहले LOW 140C पर fry करें ताकि फूलकर अंदर से खोखली हो जाए, फिर 170C पर crisp करें। यही double-temperature fry पूरी technique है।",
+    "पूरी तरह ठंडा करके airtight container में रखें। Shell 3 दिन चलते हैं।",
+    "ऊपर से तोड़ें और उबले आलू, मटर, चना, sprouts, मूंग दाल नमकीन भरें।",
+    "ऊपर से मीठा दही अच्छी तरह डालें, फिर मीठी और हरी chutney।",
+    "अनार, सेव, पापड़ी का चूरा, धनिया डालें। Order आने पर ही भरें। Ticket 5 min।"
+   ]
+  },
+  "SOP_OG_SevPuri": {
+   "title_en": "Baked Sev Puri (No-Fry)",
+   "steps_en": [
+    "Bake the puri/papdi in-house: maida + ajwain + a little oil, docked, 190C for 8-9 min. No deep fat.",
+    "Cool fully and store airtight or they go leathery.",
+    "Top each with mashed spiced aloo, onion, tomato.",
+    "Drizzle meethi, hari and lehsun chutney.",
+    "Blanket with fine sev, raw mango, coriander. Assemble at pass. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "पूरी/पापड़ी घर पर bake करें: मैदा + अजवाइन + थोड़ा तेल, गोदी हुई, 190C पर 8-9 min। तलना बिल्कुल नहीं।",
+    "पूरी तरह ठंडा करके airtight रखें वरना चमड़े जैसी हो जाती हैं।",
+    "हर एक पर मसालेदार मसला आलू, प्याज और टमाटर रखें।",
+    "मीठी, हरी और लहसुन की चटनी डालें।",
+    "ऊपर बारीक सेव, कच्चा आम और धनिया बिछाएं। Pass पर बनाएं। Ticket 3 min।"
+   ]
+  },
+  "SOP_OG_SpecialBhel": {
+   "title_en": "Nomad's Special Bhel",
+   "steps_en": [
+    "Keep the murmura oven-crisped and airtight. Soggy bhel is the commonest chaat counter failure.",
+    "Pre-cut onion, tomato, raw mango, boiled potato. Hold DRY in separate pans.",
+    "Mix to order: murmura, sev, papdi crumbs, veg, both chutneys, a little tamarind water.",
+    "Toss 5 seconds, no more. Over-tossing crushes it.",
+    "Serve in a paper cone with a papdi on top. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "मुरमुरा oven में crisp करके airtight रखें। गीला भेल चाट counter की सबसे आम गलती है।",
+    "प्याज, टमाटर, कच्चा आम, उबला आलू पहले काट लें। सूखा और अलग-अलग पैन में रखें।",
+    "Order पर मिलाएं: मुरमुरा, सेव, पापड़ी के टुकड़े, सब्ज़ी, दोनों चटनी, थोड़ा इमली का पानी।",
+    "सिर्फ 5 second toss करें, उससे ज़्यादा नहीं - ज़्यादा हिलाने से मुरमुरा टूट जाता है।",
+    "Paper cone में ऊपर एक पापड़ी लगाकर दें। Ticket 3 min।"
+   ]
+  },
+  "SOP_OG_TokriChaat": {
+   "title_en": "Lucknowi Tokri Chaat",
+   "steps_en": [
+    "Tokri: grate potato, rinse the starch, squeeze DRY, line a wire basket mould, deep-fry at 170C till it holds and golds. Store airtight - this is the make-ahead component.",
+    "Filling: boiled aloo, matar, chana, papdi, sweet curd, both chutneys.",
+    "Fill the basket AT THE PASS only - filled early it collapses.",
+    "Top with pomegranate, sev, coriander, chaat masala, a saffron curd drizzle.",
+    "Serve whole and let the guest break it. Highest photo value on the counter. Ticket 5 min."
+   ],
+   "steps_hi": [
+    "टोकरी: आलू कद्दूकस करें, starch धो लें, अच्छे से निचोड़कर सुखाएं, wire basket mould में लगाकर 170C पर deep-fry करें जब तक set होकर golden न हो जाए। Airtight रखें - यही make-ahead component है।",
+    "भरावन: उबला आलू, मटर, चना, पापड़ी, मीठा दही, दोनों chutney।",
+    "टोकरी सिर्फ pass पर भरें - पहले भर दी तो बैठ जाएगी।",
+    "ऊपर अनार, सेव, धनिया, चाट मसाला और केसर दही की drizzle डालें।",
+    "पूरी टोकरी serve करें, guest खुद तोड़ेगा। Counter पर सबसे ज्यादा photo value। Ticket 5 min।"
+   ]
+  },
+  "SOP_SI_BenneMasala": {
+   "title_en": "Benne Masala Dosa",
+   "steps_en": [
+    "Batter: 1 part urad + 3 parts dosa rice + methi seed, soaked 5 hrs, wet-ground, fermented 8-10 hrs. Discard any batter older than one service day.",
+    "Palya: boiled potato mashed coarse with mustard-curry leaf-onion-turmeric tempering.",
+    "Tawa at 180C, wiped with onion and water between every dosa.",
+    "BENNE STEP: 25 g white butter goes on the dosa, not oil. This is the Bengaluru signature.",
+    "Spread palya, fold, serve with sambar + 3 chutneys (coconut, red, kara). Ticket 6 min."
+   ],
+   "steps_hi": [
+    "घोल: 1 हिस्सा उड़द + 3 हिस्से दोसा चावल + मेथी दाना, 5 घंटे भिगोकर गीला पीसें, 8-10 घंटे ferment करें। एक दिन से पुराना घोल फेंक दें।",
+    "पल्या: उबला आलू दरदरा मसलकर राई-करी पत्ता-प्याज-हल्दी के तड़के के साथ।",
+    "तवा 180C पर, हर दोसे के बीच प्याज और पानी से पोंछें।",
+    "BENNE वाला step: दोसे पर 25 g सफेद मक्खन डालें, तेल नहीं। यही बेंगलुरु की पहचान है।",
+    "पल्या फैलाएं, मोड़ें, सांभर और 3 चटनी (नारियल, लाल, करा) के साथ दें। Ticket 6 min।"
+   ]
+  },
+  "SOP_SI_BennePlain": {
+   "title_en": "Benne Plain Dosa",
+   "steps_en": [
+    "Use the same fermented batter; check it has risen and smells sour-sweet, not sharp.",
+    "Heat tawa to 180C; sprinkle water - it must dance and vanish.",
+    "Pour 90 ml, spread outward in one continuous spiral from the centre.",
+    "Benne along the edges, cook till the base lifts cleanly and browns.",
+    "Fold and serve with sambar and 3 chutneys. Ticket 4 min."
+   ],
+   "steps_hi": [
+    "वही ferment किया घोल लें; देखें कि वह उठा हुआ हो और खट्टी-मीठी महक दे, तीखी नहीं।",
+    "तवा 180C तक गरम करें; पानी छिड़कें - वह नाचकर गायब हो जाना चाहिए।",
+    "90 ml डालें और बीच से एक ही लगातार गोल घुमाव में बाहर की ओर फैलाएं।",
+    "किनारों पर बेन्ने (मक्खन) लगाएं, तब तक सेकें जब तक नीचे से साफ उठे और सुनहरा हो।",
+    "मोड़कर सांभर और 3 चटनी के साथ दें। Ticket 4 min।"
+   ]
+  },
+  "SOP_SI_BunMaska": {
+   "title_en": "Bun Maska with Badam Milk",
+   "steps_en": [
+    "Bun: soft milk bun, split, griddled cut-side down on the tawa till golden.",
+    "Load 20 g cold white butter (Amul/homemade) so it melts into the bun. Butter goes on AFTER toasting, never before.",
+    "Badam milk: blanch and peel almonds, blend with milk, sugar, saffron, cardamom; simmer 15 min and chill or serve hot by season.",
+    "Strain the milk for a clean mouthfeel; garnish slivered almond.",
+    "Serve bun on a plate with the milk in a glass. Ticket 4 min."
+   ],
+   "steps_hi": [
+    "बन: नरम milk bun, चीरकर कटे हिस्से को तवे पर सुनहरा सेकें।",
+    "20 g ठंडा सफेद मक्खन रखें ताकि वह बन में पिघल जाए। मक्खन सेकने के बाद लगता है, पहले कभी नहीं।",
+    "बादाम दूध: बादाम उबालकर छीलें, दूध, चीनी, केसर और इलायची के साथ पीसें; 15 min simmer करें और मौसम के हिसाब से ठंडा या गरम दें।",
+    "दूध छानें ताकि पीने में साफ लगे; ऊपर कटे बादाम डालें।",
+    "बन plate में और दूध glass में दें। Ticket 4 min।"
+   ]
+  },
+  "SOP_SI_FilterCoffee": {
+   "title_en": "South Indian Filter Coffee",
+   "steps_en": [
+    "Blend: 80% Arabica-Robusta coffee + 20% chicory, ground medium-fine. Grind in small lots, twice a day.",
+    "Pack the filter firmly, pour boiling water, let the decoction drip 20-25 min. Never press or hurry it.",
+    "Decoction holds 4 hrs maximum. Discard after that.",
+    "Boil full-fat milk, mix 1 part decoction to 3 parts milk with sugar.",
+    "Pull it between two davarras 5-6 times for froth. Serve in the steel tumbler-davara set. Ticket 2 min."
+   ],
+   "steps_hi": [
+    "Blend: 80% अरेबिका-रोबस्टा coffee + 20% चिकोरी, medium-fine पिसी। छोटे lot में, दिन में दो बार पीसें।",
+    "Filter में अच्छी तरह दबाकर भरें, उबलता पानी डालें, और decoction 20-25 min टपकने दें। कभी दबाएं या जल्दी न करें।",
+    "Decoction ज़्यादा से ज़्यादा 4 घंटे चलता है। उसके बाद फेंक दें।",
+    "Full-fat दूध उबालें, 1 हिस्सा decoction और 3 हिस्से दूध चीनी के साथ मिलाएं।",
+    "दो दवरा के बीच 5-6 बार खींचें ताकि झाग आए। Steel tumbler-davara set में दें। Ticket 2 min।"
+   ]
+  },
+  "SOP_SI_GarlicRoast": {
+   "title_en": "Garlic Roast Dosa",
+   "steps_en": [
+    "Garlic paste: pound raw garlic with dry red chilli, salt and a little oil. Make fresh daily - it turns bitter by day two.",
+    "Spread the dosa thin for a roast (no folding of filling).",
+    "Smear 20 g garlic paste across the surface, ghee along the edges.",
+    "Cook LONGER than a plain dosa - a roast must be crisp edge to edge, 3-4 min.",
+    "Roll into a cone and stand it on the plate. Ticket 6 min."
+   ],
+   "steps_hi": [
+    "लहसुन का paste: कच्चा लहसुन सूखी लाल मिर्च, नमक और थोड़े तेल के साथ कूटें। रोज़ ताज़ा बनाएं - दूसरे दिन कड़वा हो जाता है।",
+    "Roast के लिए दोसा पतला फैलाएं (इसमें भरावन नहीं मुड़ता)।",
+    "पूरी सतह पर 20 g लहसुन का paste लगाएं, किनारों पर घी।",
+    "सादे दोसे से ज़्यादा देर सेकें - roast किनारे से किनारे तक crisp होना चाहिए, 3-4 min।",
+    "Cone की तरह लपेटकर plate पर खड़ा करें। Ticket 6 min।"
+   ]
+  },
+  "SOP_SI_GheePodi": {
+   "title_en": "Ghee Podi Dosa",
+   "steps_en": [
+    "Podi batched in-house: dry-roast urad, chana, sesame, dry red chilli, hing, curry leaf; grind coarse. Store airtight 15 days.",
+    "Spread the dosa on a 180C tawa.",
+    "Dust 15 g podi across the wet surface, then drizzle 15 g melted ghee over the podi so it blooms.",
+    "Cook till crisp, fold in a triangle.",
+    "Serve with coconut chutney and sambar. Ticket 5 min."
+   ],
+   "steps_hi": [
+    "पोडी घर पर बनाएं: उड़द, चना, तिल, सूखी लाल मिर्च, हींग और करी पत्ता सूखा भूनकर दरदरा पीसें। Airtight में 15 दिन रखें।",
+    "180C के तवे पर दोसा फैलाएं।",
+    "गीली सतह पर 15 g पोडी छिड़कें, फिर उस पर 15 g पिघला घी डालें ताकि पोडी खिल जाए।",
+    "Crisp होने तक सेकें, तिकोना मोड़ें।",
+    "नारियल चटनी और सांभर के साथ दें। Ticket 5 min।"
+   ]
+  },
+  "SOP_SI_GheePodiMasala": {
+   "title_en": "Ghee Podi Masala Dosa",
+   "steps_en": [
+    "Combination of the two best sellers - podi layer plus potato palya.",
+    "Spread the dosa, dust 15 g podi, drizzle 15 g ghee.",
+    "Spoon 80 g palya down the centre.",
+    "Fold and press lightly so the podi adheres to the potato.",
+    "Serve with sambar and 3 chutneys. Highest-value dosa on the board - lead with it. Ticket 7 min."
+   ],
+   "steps_hi": [
+    "दो सबसे ज़्यादा बिकने वाले दोसों का मेल - पोडी की परत और आलू का पल्या।",
+    "दोसा फैलाएं, 15 g पोडी छिड़कें, 15 g घी डालें।",
+    "बीच में 80 g पल्या की लकीर बनाएं।",
+    "मोड़ें और हल्का दबाएं ताकि पोडी आलू से चिपक जाए।",
+    "सांभर और 3 चटनी के साथ दें। Board का सबसे ज़्यादा दाम वाला दोसा - इसे सबसे पहले बताएं। Ticket 7 min।"
+   ]
+  },
+  "SOP_SI_GheePodiThatte": {
+   "title_en": "Ghee Podi Thatte Idli",
+   "steps_en": [
+    "Steam thatte idli per the standard SOP.",
+    "While still hot, spoon 15 g ghee over each plate.",
+    "Dust 10 g podi generously over the ghee - the ghee must go first or the podi will not stick.",
+    "Rest 30 sec so the podi absorbs.",
+    "Serve with sambar and coconut chutney. Highest-margin idli on the board. Ticket 4 min from batch."
+   ],
+   "steps_hi": [
+    "आम SOP के हिसाब से थट्टे इडली steam करें।",
+    "गरम रहते ही हर plate पर 15 g घी डालें।",
+    "घी के ऊपर 10 g पोडी खुलकर छिड़कें - घी पहले जाना चाहिए वरना पोडी चिपकेगी नहीं।",
+    "30 second रखें ताकि पोडी सोख ले।",
+    "सांभर और नारियल चटनी के साथ दें। Board की सबसे ज़्यादा margin वाली इडली। Batch से ticket 4 min।"
+   ]
+  },
+  "SOP_SI_GheeRoast": {
+   "title_en": "Ghee Roast Dosa",
+   "steps_en": [
+    "Spread the batter thin and wide - a roast is about surface area.",
+    "Drizzle 25 g ghee around the edges and across the face.",
+    "Cook 3-4 min on medium; do not rush with high heat or it browns before it crisps.",
+    "Fold into a triangle or roll into a cone.",
+    "Serve with sambar and 3 chutneys. Ticket 5 min."
+   ],
+   "steps_hi": [
+    "घोल पतला और चौड़ा फैलाएं - roast में सतह का फैलाव ही सब कुछ है।",
+    "किनारों पर और पूरी सतह पर 25 g घी डालें।",
+    "मध्यम आंच पर 3-4 min सेकें; तेज़ आंच पर जल्दबाज़ी न करें वरना crisp होने से पहले ही भूरा हो जाएगा।",
+    "तिकोना मोड़ें या cone की तरह लपेटें।",
+    "सांभर और 3 चटनी के साथ दें। Ticket 5 min।"
+   ]
+  },
+  "SOP_SI_GheeThatte": {
+   "title_en": "Ghee Thatte Idli",
+   "steps_en": [
+    "Thatte idli uses a WIDER, SHALLOWER plate mould - the shape is the product, do not substitute a normal tray.",
+    "Batter is slightly coarser (more idli rava) than standard idli.",
+    "Steam 12-14 min - thicker plate, longer steam.",
+    "Demould, then pour 15 g melted ghee over the top so it soaks in while hot.",
+    "Serve 2 plates with sambar and coconut chutney. Ticket 4 min from batch."
+   ],
+   "steps_hi": [
+    "थट्टे इडली के लिए चौड़ा और उथला plate का सांचा लगता है - यही आकार इसकी पहचान है, आम tray से काम न चलाएं।",
+    "घोल आम इडली से थोड़ा दरदरा होता है (इडली रवा ज़्यादा)।",
+    "12-14 min steam करें - plate मोटी है इसलिए समय ज़्यादा।",
+    "सांचे से निकालें, फिर ऊपर 15 g पिघला घी डालें ताकि गरम रहते ही सोख ले।",
+    "2 plate सांभर और नारियल चटनी के साथ दें। Batch से ticket 4 min।"
+   ]
+  },
+  "SOP_SI_HighProtein": {
+   "title_en": "Nomad's High-Protein Dosa",
+   "steps_en": [
+    "Batter: urad + moong dal + chana dal + oats + a little rice. Higher dal ratio means a softer set - ferment 10-12 hrs.",
+    "Filling: paneer bhurji + steamed sprouts + green peas, spiced light.",
+    "Spread on the tawa with a touch of ghee (less benne than the classics, keeps the fat honest).",
+    "Add filling, fold.",
+    "Print the actual protein number per plate on the menu - do not overclaim. Serve with sambar and chutney. Ticket 7 min."
+   ],
+   "steps_hi": [
+    "घोल: उड़द + मूंग दाल + चना दाल + oats + थोड़ा चावल। दाल ज़्यादा होने से घोल नरम जमता है - 10-12 घंटे ferment करें।",
+    "भरावन: पनीर भुर्जी + steam की स्प्राउट + हरे मटर, हल्के मसाले के साथ।",
+    "तवे पर थोड़े घी के साथ फैलाएं (आम दोसों से कम मक्खन, ताकि fat की बात सच रहे)।",
+    "भरावन डालें, मोड़ें।",
+    "Menu पर हर plate का असली protein number लिखें - बढ़ाकर न बताएं। सांभर और चटनी के साथ दें। Ticket 7 min।"
+   ]
+  },
+  "SOP_SI_IdliVadaPlate": {
+   "title_en": "Idli Vada Combination Plate",
+   "steps_en": [
+    "Plate 2 idli + 1 vada - the standard combination plate.",
+    "Fire the vada to order; take the idli from the 45-minute batch.",
+    "Serve with a generous bowl of sambar - the sambar should cover, not garnish.",
+    "2 chutneys: coconut and red.",
+    "Best-value breakfast plate; lead with it before 11 am. Ticket 6 min."
+   ],
+   "steps_hi": [
+    "Plate में 2 इडली + 1 वड़ा - यही आम combination plate है।",
+    "वड़ा order पर ही तलें; इडली 45 मिनट वाले batch से लें।",
+    "सांभर का भरा हुआ कटोरा दें - सांभर ढकने के लिए है, सजावट के लिए नहीं।",
+    "2 चटनी: नारियल और लाल।",
+    "सबसे अच्छे दाम वाली नाश्ते की plate; 11 बजे से पहले सबसे पहले यही बताएं। Ticket 6 min।"
+   ]
+  },
+  "SOP_SI_KidsChocHazelnut": {
+   "title_en": "Kids' Chocolate Hazelnut Dosa",
+   "steps_en": [
+    "Make a slightly thicker, paler dosa - cook it soft, not crisp, so it folds without cracking.",
+    "Use butter on the tawa, no podi, no salt-forward chutney association.",
+    "Spread 30 g chocolate-hazelnut spread while the dosa is still hot on the tawa.",
+    "Add sliced banana and crushed nuts if ordered.",
+    "Roll, cut into 3, dust cocoa. Serve WITHOUT sambar - plate it as a dessert. Ticket 5 min."
+   ],
+   "steps_hi": [
+    "थोड़ा मोटा और हल्के रंग का दोसा बनाएं - नरम सेकें, crisp नहीं, ताकि मोड़ने पर टूटे नहीं।",
+    "तवे पर butter लगाएं, पोडी नहीं, और नमकीन चटनी के साथ न दें।",
+    "दोसा तवे पर गरम रहते ही 30 g chocolate-hazelnut spread फैलाएं।",
+    "Order हो तो कटा केला और कुटे मेवे डालें।",
+    "लपेटें, 3 टुकड़े करें, cocoa छिड़कें। सांभर के बिना दें - इसे dessert की तरह plate करें। Ticket 5 min।"
+   ]
+  },
+  "SOP_SI_MeduVada": {
+   "title_en": "Medu Vada",
+   "steps_en": [
+    "Grind urad dal thick with minimum water; the batter must hold a peak. Watery batter is why vada absorbs oil.",
+    "Whip the batter by hand 5 min to aerate - this makes it light.",
+    "Fold in onion, green chilli, ginger, curry leaf, crushed pepper at the LAST moment (salt and onion added early will loosen it).",
+    "Shape on a wet palm with a clean hole. Fry at 170C till deep golden, 4-5 min.",
+    "Drain on a rack, serve immediately with sambar and chutney. Ticket 6 min."
+   ],
+   "steps_hi": [
+    "उड़द दाल कम से कम पानी में गाढ़ा पीसें; घोल ऐसा हो कि चोटी बनाकर टिक जाए। पतले घोल की वजह से ही वड़ा तेल पीता है।",
+    "घोल को हाथ से 5 min फेंटें ताकि हवा भरे - इसी से वड़ा हल्का बनता है।",
+    "प्याज, हरी मिर्च, अदरक, करी पत्ता और कुटी काली मिर्च बिल्कुल आखिर में मिलाएं (नमक और प्याज पहले डालने से घोल ढीला हो जाता है)।",
+    "गीली हथेली पर आकार दें और बीच में साफ छेद करें। 170C पर गहरा सुनहरा होने तक 4-5 min तलें।",
+    "Rack पर तेल निकालें, तुरंत सांभर और चटनी के साथ दें। Ticket 6 min।"
+   ]
+  },
+  "SOP_SI_MixedVegUttapam": {
+   "title_en": "Mixed Veg Uttapam",
+   "steps_en": [
+    "Uttapam batter is THICKER than dosa batter and slightly less fermented - keep a separate tub.",
+    "Pour 120 ml on a moderately hot tawa; do NOT spread thin.",
+    "Scatter onion, tomato, capsicum, carrot, coriander, green chilli on the WET top and press in with the ladle.",
+    "Drizzle oil or ghee around the edge, cover 2 min, then flip for 1 min.",
+    "Serve topping-side up with sambar and chutney. Ticket 7 min."
+   ],
+   "steps_hi": [
+    "उत्तपम का घोल दोसे से गाढ़ा और थोड़ा कम ferment किया होता है - इसका अलग डिब्बा रखें।",
+    "मध्यम गरम तवे पर 120 ml डालें; पतला न फैलाएं।",
+    "गीली ऊपरी सतह पर प्याज, टमाटर, शिमला मिर्च, गाजर, धनिया और हरी मिर्च बिखेरें और करछी से दबाएं।",
+    "किनारों पर तेल या घी डालें, 2 min ढकें, फिर पलटकर 1 min।",
+    "Topping वाली तरफ ऊपर रखते हुए सांभर और चटनी के साथ दें। Ticket 7 min।"
+   ]
+  },
+  "SOP_SI_NeerMor": {
+   "title_en": "Neer Mor",
+   "steps_en": [
+    "Whisk curd with chilled water 1:2 - thinner than north Indian chaas.",
+    "Add finely chopped ginger, green chilli, curry leaf, coriander, asafoetida.",
+    "TEMPER: mustard seed, curry leaf, dry red chilli in a little oil, cooled, then stirred in. This tempering is what makes it neer mor and not chaas.",
+    "Season with black salt; chill hard and hold below 5C.",
+    "Batch max 2 litres; serve in a chilled glass. Ticket 2 min."
+   ],
+   "steps_hi": [
+    "दही को ठंडे पानी के साथ 1:2 में फेंटें - उत्तर भारत की छाछ से पतला।",
+    "बारीक कटा अदरक, हरी मिर्च, करी पत्ता, धनिया और हींग डालें।",
+    "तड़का: थोड़े तेल में राई, करी पत्ता और सूखी लाल मिर्च, ठंडा करके मिलाएं। यही तड़का इसे नीर मोर बनाता है, छाछ नहीं।",
+    "काला नमक डालें; खूब ठंडा करें और 5C से नीचे रखें।",
+    "एक बार में 2 litre से ज़्यादा न बनाएं; ठंडे glass में दें। Ticket 2 min।"
+   ]
+  },
+  "SOP_SI_OnionTomatoUttapam": {
+   "title_en": "Onion Tomato Uttapam",
+   "steps_en": [
+    "Use the thicker uttapam batter.",
+    "Pour 120 ml, keep it thick and pancake-like.",
+    "Press finely chopped onion and deseeded tomato into the wet surface - deseeding matters, tomato water makes the uttapam soggy.",
+    "Ghee around the edge, cover 2 min, flip 1 min.",
+    "Serve with sambar and coconut chutney. Ticket 6 min."
+   ],
+   "steps_hi": [
+    "गाढ़ा उत्तपम वाला घोल लें।",
+    "120 ml डालें, इसे मोटा और pancake जैसा रखें।",
+    "गीली सतह में बारीक कटी प्याज और बीज निकाला टमाटर दबाएं - बीज निकालना ज़रूरी है, टमाटर का पानी उत्तपम को गीला कर देता है।",
+    "किनारों पर घी, 2 min ढकें, 1 min के लिए पलटें।",
+    "सांभर और नारियल चटनी के साथ दें। Ticket 6 min।"
+   ]
+  },
+  "SOP_SI_SteamedIdli": {
+   "title_en": "Steamed Idli",
+   "steps_en": [
+    "Idli batter is SEPARATE from dosa batter: idli rice/rava + urad, ground fluffy, fermented 8-10 hrs.",
+    "Grease moulds lightly, fill three-quarters.",
+    "Steam 10-12 min. Test with a toothpick - it must come out clean.",
+    "Rest 3 min before demoulding or they tear.",
+    "BATCH EVERY 45 MINUTES. Nothing is carried to the next day. Serve 3 pcs with sambar and 2 chutneys. Ticket 3 min."
+   ],
+   "steps_hi": [
+    "इडली का घोल दोसे के घोल से अलग होता है: इडली चावल/रवा + उड़द, फूला हुआ पीसकर 8-10 घंटे ferment करें।",
+    "सांचों पर हल्का तेल लगाएं, तीन-चौथाई भरें।",
+    "10-12 min steam करें। Toothpick डालकर देखें - वह साफ निकलनी चाहिए।",
+    "निकालने से पहले 3 min रखें वरना इडली फट जाती है।",
+    "हर 45 मिनट पर नया batch बनाएं। कुछ भी अगले दिन के लिए नहीं रखा जाता। 3 नग सांभर और 2 चटनी के साथ दें। Ticket 3 min।"
+   ]
+  },
+  "SOP_SI_ThechaCheese": {
+   "title_en": "Thecha Cheese Dosa",
+   "steps_en": [
+    "Uses the same stone-pounded thecha batch as the Indian Kitchen - one prep serving two kiosks.",
+    "Spread the dosa, smear 20 g thecha.",
+    "Scatter 40 g mozzarella over the thecha and cover the tawa 45 sec so the cheese melts without burning the base.",
+    "Fold in half; cut on the bias at pass so the cheese pull shows.",
+    "Serve with coconut chutney to cool it. Cross-kiosk signature. Ticket 7 min."
+   ],
+   "steps_hi": [
+    "इसमें Indian Kitchen वाला ही सिलबट्टे पर कूटा ठेचा batch लगता है - एक prep, दो kiosk।",
+    "दोसा फैलाएं, 20 g ठेचा लगाएं।",
+    "ठेचे के ऊपर 40 g mozzarella बिखेरें और तवा 45 second ढक दें ताकि cheese पिघले और नीचे से जले नहीं।",
+    "आधा मोड़ें; pass पर तिरछा काटें ताकि cheese की तार दिखे।",
+    "ठंडक के लिए नारियल चटनी के साथ दें। दोनों kiosk को जोड़ने वाला signature। Ticket 7 min।"
+   ]
+  }
+ }
+}

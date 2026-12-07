@@ -52,9 +52,16 @@ line (FOREST NOMAD in sequence, not stacked).
 
 ## Source
 
-These pages are generated from a Claude Design canvas; the source of the SOP
-text is `Forest_Nomad_Combined_Menu__Final.xlsx`. Edit the dish steps there
-and regenerate rather than hand-editing the HTML.
+**The menu lives in Postgres** — database `forest_nomad` in the
+`n8n-postgres` container. Every kitchen, group, dish and SOP on this site is
+generated from it. Do not hand-edit the HTML: change the SOP in the database
+and republish.
+
+    python3 .tools/db/sop.py set SOP_CF_Americano --en steps.txt --note "why"
+    .tools/db/publish.sh "Americano: why"
+
+Changing an SOP retires the current version and inserts a new one, so the
+history is never lost. See [.tools/db/README.md](.tools/db/README.md).
 
 ## Known gap
 

@@ -181,9 +181,8 @@ class Component extends DCLogic {
     const EN = { title: 'South Indian', count: '19 SOPs · 5 groups', g: ['Dosa · Benne', 'Vada', 'Idli', 'Uttapam', 'Drinks'] };
     const HI = { title: 'साउथ इंडियन', count: '19 SOP · 5 ग्रुप', g: ['दोसा · बेन्ने', 'वड़ा', 'इडली', 'उत्तपम', 'ड्रिंक्स'] };
     const L = hi ? HI : EN;
-    return {
+    const out = {
       title: L.title, count: L.count,
-      g1: L.g[0], g2: L.g[1], g3: L.g[2], g4: L.g[3], g5: L.g[4],
       langLabel: hi ? 'ENGLISH' : 'हिंदी',
       flip: () => {
         const next = !hi;
@@ -191,6 +190,8 @@ class Component extends DCLogic {
         this.setState({ hi: next });
       }
     };
+    L.g.forEach(function (name, i) { out['g' + (i + 1)] = name; });
+    return out;
   }
 }
 

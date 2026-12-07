@@ -237,10 +237,8 @@ class Component extends DCLogic {
       g: ['तंदूर स्टार्टर', 'सूप', 'वेज मेन', 'वन पॉट', 'दाल', 'चावल', 'रोटी', 'नान', 'बेक्ड पराठा', 'रायता & छाछ', 'पापड़ & सलाद', 'डेज़र्ट']
     };
     const L = hi ? HI : EN;
-    return {
+    const out = {
       title: L.title, count: L.count,
-      g1: L.g[0], g2: L.g[1], g3: L.g[2], g4: L.g[3], g5: L.g[4],
-      g6: L.g[5], g7: L.g[6], g8: L.g[7], g9: L.g[8], g10: L.g[9],
       langLabel: hi ? 'ENGLISH' : 'हिंदी',
       flip: () => {
         const next = !hi;
@@ -248,6 +246,8 @@ class Component extends DCLogic {
         this.setState({ hi: next });
       }
     };
+    L.g.forEach(function (name, i) { out['g' + (i + 1)] = name; });
+    return out;
   }
 }
 

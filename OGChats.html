@@ -202,9 +202,8 @@ class Component extends DCLogic {
     const EN = { title: 'OG Chats', count: '28 SOPs · 8 groups', g: ['Signature Chaat', 'Tikki & Fried', 'Puri & Golgappa', 'Dahi & Bhalla', 'Pav', 'No-Fry', 'Mini Combos', 'Platters'] };
     const HI = { title: 'OG चाट', count: '28 SOP · 8 ग्रुप', g: ['सिग्नेचर चाट', 'टिक्की & फ्राइड', 'पूरी & गोलगप्पा', 'दही & भल्ला', 'पाव', 'नो-फ्राई', 'मिनी कॉम्बो', 'प्लैटर'] };
     const L = hi ? HI : EN;
-    return {
+    const out = {
       title: L.title, count: L.count,
-      g1: L.g[0], g2: L.g[1], g3: L.g[2], g4: L.g[3], g5: L.g[4], g6: L.g[5],
       langLabel: hi ? 'ENGLISH' : 'हिंदी',
       flip: () => {
         const next = !hi;
@@ -212,6 +211,8 @@ class Component extends DCLogic {
         this.setState({ hi: next });
       }
     };
+    L.g.forEach(function (name, i) { out['g' + (i + 1)] = name; });
+    return out;
   }
 }
 
