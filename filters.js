@@ -42,6 +42,25 @@
     var cols = app.querySelector('.cols');
     if (cols) cols.classList.toggle('filtered', active !== 0);
 
+    // once a group is chosen the chips step back to a single swipeable row,
+    // which on a phone is the difference between the dishes fitting and not
+    // a definite height on the page is what lets the dishes share the screen:
+    // with height:auto the flex children have nothing to grow into
+    document.body.classList.toggle('focused', active !== 0);
+
+    var bar = app.querySelector('.filters');
+    if (bar) {
+      bar.classList.toggle('compact', active !== 0);
+      if (active !== 0) {
+        var on = bar.querySelector('.fchip.on');
+        if (on && on.scrollIntoView) {
+          try { on.scrollIntoView({ inline: 'center', block: 'nearest' }); } catch (e) {}
+        }
+      } else {
+        bar.scrollLeft = 0;
+      }
+    }
+
     Array.prototype.forEach.call(app.querySelectorAll('.fchip'), function (c, i) {
       var on = i === active;
       c.classList.toggle('on', on);

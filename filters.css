@@ -90,7 +90,7 @@
    Cafe and 23px Indian Kitchen were overflowing by.
    ------------------------------------------------------------------------ */
 @media (min-width: 1101px) {
-  .grp { margin-bottom: 5px; padding-bottom: 3px; }
-  .col { gap: 8px; }
-  .item { margin-bottom: 7px; }
+  .grp { margin-bottom: 4px; padding-bottom: 3px; }
+  .col { gap: 6px; }
+  .item { margin-bottom: 6px; }
 }
