@@ -177,6 +177,18 @@ table.mise-t td.alt, table.mise-t td.eye { color: #57534e; }
 }
 @media (prefers-reduced-motion: reduce) { .back, .lang, .measure { transition: none; } }
 
+/* ------------------------------------------------------- tall tablet --- */
+/* one column of method with room underneath: spend it on legibility */
+@media (min-width: 681px) and (max-width: 1100px) and (min-height: 900px) {
+  .mstep { padding: 12px 0 13px; grid-template-columns: 36px 1fr; }
+  .mstep .n { width: 36px; height: 36px; font-size: 16px; border-radius: 10px; }
+  .mstep p { font-size: 19.5px; }
+  .mstep .crit { font-size: 15px; }
+  .topline h1 { font-size: 28px; }
+  .watch span { font-size: 14px; }
+  .pass { font-size: 16px; }
+}
+
 /* -------------------------------------------------------------- phone --- */
 @media (max-width: 760px) {
   .method { columns: 1; }
