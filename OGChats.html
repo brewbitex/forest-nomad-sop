@@ -142,29 +142,35 @@
         <a class="item" href="SOP_OG_SevPuri.html">Baked Sev Puri</a>
         <a class="item" href="SOP_OG_MasalaPuri.html">Bangalore Masala Puri</a>
         <a class="item" href="SOP_OG_AnarPani.html">Anar Pani Golgappa</a>
+      </div>
+      <div style="--deep:#E8B007; --edge:#A37B00; --on:#1c1917; --ink:#7A5C00" data-icon="🍶">
+        <h2 class="grp">{{ g4 }}</h2>
         <a class="item" href="SOP_OG_PapdiChaat.html">Baked Papdi Chaat</a>
       </div>
-      <div style="--deep:#E8B007; --edge:#A37B00; --on:#1c1917; --ink:#7A5C00" data-icon="🍞">
-        <h2 class="grp">{{ g4 }}</h2>
+      <div style="--deep:#1F4FA6; --edge:#143869; --on:#ffffff; --ink:#1F4FA6" data-icon="🍞">
+        <h2 class="grp">{{ g5 }}</h2>
         <a class="item" href="SOP_OG_PavBhaji.html">Pav Bhaji (3 Styles)</a>
         <a class="item" href="SOP_OG_PavBhajiFondue.html">Pav Bhaji Fondue</a>
         <a class="item" href="SOP_OG_MatarPav.html">Matar Pav</a>
       </div>
-      <div style="--deep:#1F4FA6; --edge:#143869; --on:#ffffff; --ink:#1F4FA6" data-icon="🥬">
-        <h2 class="grp">{{ g5 }}</h2>
+    </div>
+
+    <div class="col">
+      <div style="--deep:#C01B2E; --edge:#85121F; --on:#ffffff; --ink:#C01B2E" data-icon="🥬">
+        <h2 class="grp">{{ g6 }}</h2>
         <a class="item" href="SOP_OG_JhalMuri.html">Kolkata Jhal Muri</a>
         <a class="item" href="SOP_OG_SpecialBhel.html">Nomad's Special Bhel</a>
         <a class="item" href="SOP_OG_MatarSprout.html">Matar &amp; Sprout Chaat</a>
       </div>
-    </div>
-
-    <div class="col">
-      <div style="--deep:#C01B2E; --edge:#85121F; --on:#ffffff; --ink:#C01B2E" data-icon="🍽️">
-        <h2 class="grp">{{ g6 }}</h2>
+      <div style="--deep:#137A3C; --edge:#0C5227; --on:#ffffff; --ink:#137A3C" data-icon="🍱">
+        <h2 class="grp">{{ g7 }}</h2>
         <a class="item" href="SOP_OG_MiniCombo1.html">Mini Combo 1</a>
         <a class="item" href="SOP_OG_MiniCombo2.html">Mini Combo 2</a>
         <a class="item" href="SOP_OG_MiniCombo3.html">Mini Combo 3</a>
         <a class="item" href="SOP_OG_MiniCombo4.html">Mini Combo 4</a>
+      </div>
+      <div style="--deep:#E8B007; --edge:#A37B00; --on:#1c1917; --ink:#7A5C00" data-icon="🍽️">
+        <h2 class="grp">{{ g8 }}</h2>
         <a class="item" href="SOP_OG_Platter1.html">Platter 1 · Classics</a>
         <a class="item" href="SOP_OG_Platter2.html">Platter 2 · No-Fry</a>
         <a class="item" href="SOP_OG_Platter3.html">Platter 3 · Fondue</a>
@@ -193,8 +199,8 @@ class Component extends DCLogic {
   }
   renderVals() {
     const hi = this.state ? !!this.state.hi : false;
-    const EN = { title: 'OG Chats', count: '28 SOPs · 6 groups', g: ['Signature Chaat', 'Tikki & Fried', 'Puri & Dahi', 'Pav', 'No-Fry', 'Combos & Platters'] };
-    const HI = { title: 'OG चाट', count: '28 SOP · 6 ग्रुप', g: ['सिग्नेचर चाट', 'टिक्की & फ्राइड', 'पूरी & दही', 'पाव', 'नो-फ्राई', 'कॉम्बो & प्लेटर'] };
+    const EN = { title: 'OG Chats', count: '28 SOPs · 8 groups', g: ['Signature Chaat', 'Tikki & Fried', 'Puri & Golgappa', 'Dahi & Bhalla', 'Pav', 'No-Fry', 'Mini Combos', 'Platters'] };
+    const HI = { title: 'OG चाट', count: '28 SOP · 8 ग्रुप', g: ['सिग्नेचर चाट', 'टिक्की & फ्राइड', 'पूरी & गोलगप्पा', 'दही & भल्ला', 'पाव', 'नो-फ्राई', 'मिनी कॉम्बो', 'प्लैटर'] };
     const L = hi ? HI : EN;
     return {
       title: L.title, count: L.count,

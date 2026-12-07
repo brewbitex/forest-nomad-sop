@@ -156,14 +156,14 @@
     </div>
 
     <div class="col">
-      <div style="--deep:#E8B007; --edge:#A37B00; --on:#1c1917; --ink:#7A5C00" data-icon="🥘">
+      <div style="--deep:#C01B2E; --edge:#85121F; --on:#ffffff; --ink:#C01B2E" data-icon="🥘">
         <h2 class="grp">{{ g5 }}</h2>
         <a class="item" href="SOP_IK_Chainsoo.html">Garhwali Chainsoo</a>
         <a class="item" href="SOP_IK_DalFry.html">Dal Fry</a>
         <a class="item" href="SOP_IK_DalTadka.html">Dal Tadka</a>
         <a class="item" href="SOP_IK_DalMakhani.html">Dal Makhani</a>
       </div>
-      <div style="--deep:#1F4FA6; --edge:#143869; --on:#ffffff; --ink:#1F4FA6" data-icon="🍚">
+      <div style="--deep:#E8B007; --edge:#A37B00; --on:#1c1917; --ink:#7A5C00" data-icon="🍚">
         <h2 class="grp">{{ g6 }}</h2>
         <a class="item" href="SOP_IK_SteamedRice.html">Steamed Basmati</a>
         <a class="item" href="SOP_IK_JeeraRice.html">Jeera Rice</a>
@@ -174,29 +174,35 @@
         <a class="item" href="SOP_IK_MilletRoti.html">Millet Roti</a>
         <a class="item" href="SOP_IK_MultigrainRoti.html">Multigrain Roti</a>
         <a class="item" href="SOP_IK_WheatRoti.html">Wheat Roti (4 Styles)</a>
+      </div>
+      <div style="--deep:#1F4FA6; --edge:#143869; --on:#ffffff; --ink:#1F4FA6" data-icon="🥖">
+        <h2 class="grp">{{ g8 }}</h2>
         <a class="item" href="SOP_IK_Naan.html">Naan (4 Styles)</a>
       </div>
     </div>
 
     <div class="col">
-      <div style="--deep:#1F4FA6; --edge:#143869; --on:#ffffff; --ink:#1F4FA6" data-icon="🥣">
-        <h2 class="grp">{{ g8 }}</h2>
-        <a class="item" href="SOP_IK_SannataRaita.html">Marwari Sannata Raita</a>
-        <a class="item" href="SOP_IK_PapadChuri.html">Marwari Papad Churi</a>
-        <a class="item" href="SOP_IK_AvocadoPapad.html">Avocado Salsa Papad</a>
-        <a class="item" href="SOP_IK_Raita.html">Raita</a>
-        <a class="item" href="SOP_IK_Chaas.html">Chaas</a>
-        <a class="item" href="SOP_IK_GreenSalad.html">Garden Green Salad</a>
-        <a class="item" href="SOP_IK_SalsaPapad.html">Salsa Roasted Papad</a>
-      </div>
       <div style="--deep:#C01B2E; --edge:#85121F; --on:#ffffff; --ink:#C01B2E" data-icon="🧈">
         <h2 class="grp">{{ g9 }}</h2>
         <a class="item" href="SOP_IK_AlooPyazParatha.html">Baked Aloo-Pyaz</a>
         <a class="item" href="SOP_IK_HerbedPaneerParatha.html">Baked Herbed Paneer</a>
         <a class="item" href="SOP_IK_ThechaCheeseParatha.html">Baked Thecha Cheese</a>
       </div>
-      <div style="--deep:#E8B007; --edge:#A37B00; --on:#1c1917; --ink:#7A5C00" data-icon="🍮">
+      <div style="--deep:#E8B007; --edge:#A37B00; --on:#1c1917; --ink:#7A5C00" data-icon="🥛">
         <h2 class="grp">{{ g10 }}</h2>
+        <a class="item" href="SOP_IK_SannataRaita.html">Marwari Sannata Raita</a>
+        <a class="item" href="SOP_IK_Raita.html">Raita</a>
+        <a class="item" href="SOP_IK_Chaas.html">Chaas</a>
+      </div>
+      <div style="--deep:#137A3C; --edge:#0C5227; --on:#ffffff; --ink:#137A3C" data-icon="🥗">
+        <h2 class="grp">{{ g11 }}</h2>
+        <a class="item" href="SOP_IK_PapadChuri.html">Marwari Papad Churi</a>
+        <a class="item" href="SOP_IK_AvocadoPapad.html">Avocado Salsa Papad</a>
+        <a class="item" href="SOP_IK_SalsaPapad.html">Salsa Roasted Papad</a>
+        <a class="item" href="SOP_IK_GreenSalad.html">Garden Green Salad</a>
+      </div>
+      <div style="--deep:#1F4FA6; --edge:#143869; --on:#ffffff; --ink:#1F4FA6" data-icon="🍮">
+        <h2 class="grp">{{ g12 }}</h2>
         <a class="item" href="SOP_IK_GajarHalwa.html">Gajar Halwa Sizzler</a>
       </div>
     </div>
@@ -223,12 +229,12 @@ class Component extends DCLogic {
   renderVals() {
     const hi = this.state ? !!this.state.hi : false;
     const EN = {
-      title: 'Indian Kitchen', count: '42 SOPs · 10 groups',
-      g: ['Tandoor Starter', 'Soup', 'Veg Main', 'One Pot', 'Dal', 'Rice', 'Roti & Naan', 'Sides & Raita', 'Baked Paratha', 'Dessert']
+      title: 'Indian Kitchen', count: '42 SOPs · 12 groups',
+      g: ['Tandoor Starter', 'Soup', 'Veg Main', 'One Pot', 'Dal', 'Rice', 'Roti', 'Naan', 'Baked Paratha', 'Raita & Chaas', 'Papad & Salad', 'Dessert']
     };
     const HI = {
-      title: 'इंडियन किचन', count: '42 SOP · 10 ग्रुप',
-      g: ['तंदूर स्टार्टर', 'सूप', 'वेज मेन', 'वन पॉट', 'दाल', 'चावल', 'रोटी & नान', 'साइड & रायता', 'बेक्ड पराठा', 'डेज़र्ट']
+      title: 'इंडियन किचन', count: '42 SOP · 12 ग्रुप',
+      g: ['तंदूर स्टार्टर', 'सूप', 'वेज मेन', 'वन पॉट', 'दाल', 'चावल', 'रोटी', 'नान', 'बेक्ड पराठा', 'रायता & छाछ', 'पापड़ & सलाद', 'डेज़र्ट']
     };
     const L = hi ? HI : EN;
     return {

@@ -81,3 +81,16 @@
   .ficon { font-size: 15px; }
   .cols.filtered .col > div { grid-template-columns: 1fr; }
 }
+
+/* ---- paying for the finer groups ---------------------------------------
+   Splitting the compound groups added headings, and each heading costs
+   vertical space the 720px tablet does not have spare. Tighten the heading
+   block and the gaps on wide screens only, so the phone keeps its roomy
+   46px buttons. Measured: this returns ~32px per column, against the 21px
+   Cafe and 23px Indian Kitchen were overflowing by.
+   ------------------------------------------------------------------------ */
+@media (min-width: 1101px) {
+  .grp { margin-bottom: 5px; padding-bottom: 3px; }
+  .col { gap: 8px; }
+  .item { margin-bottom: 7px; }
+}

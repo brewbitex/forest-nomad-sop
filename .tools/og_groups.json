@@ -1,0 +1,18 @@
+{ "page": "OGChats.html", "ncols": 3, "groups": [
+ {"en":"Signature Chaat","hi":"सिग्नेचर चाट","colour":"blue","icon":"⭐",
+  "items":["SOP_OG_AvocadoSprout.html","SOP_OG_AvocadoPapadi.html","SOP_OG_TokriChaat.html","SOP_OG_RajKachori.html","SOP_OG_PalakPatta.html","SOP_OG_DalPakwan.html"]},
+ {"en":"Tikki & Fried","hi":"टिक्की & फ्राइड","colour":"red","icon":"🥔",
+  "items":["SOP_OG_AlooTikki.html","SOP_OG_AlooKachalu.html","SOP_OG_KhichiyaPapad.html"]},
+ {"en":"Puri & Golgappa","hi":"पूरी & गोलगप्पा","colour":"green","icon":"🥟",
+  "items":["SOP_OG_DahiPuri.html","SOP_OG_SevPuri.html","SOP_OG_MasalaPuri.html","SOP_OG_AnarPani.html"]},
+ {"en":"Dahi & Bhalla","hi":"दही & भल्ला","colour":"yellow","icon":"🍶",
+  "items":["SOP_OG_PapdiChaat.html"]},
+ {"en":"Pav","hi":"पाव","colour":"blue","icon":"🍞",
+  "items":["SOP_OG_PavBhaji.html","SOP_OG_PavBhajiFondue.html","SOP_OG_MatarPav.html"]},
+ {"en":"No-Fry","hi":"नो-फ्राई","colour":"red","icon":"🥬",
+  "items":["SOP_OG_JhalMuri.html","SOP_OG_SpecialBhel.html","SOP_OG_MatarSprout.html"]},
+ {"en":"Mini Combos","hi":"मिनी कॉम्बो","colour":"green","icon":"🍱",
+  "items":["SOP_OG_MiniCombo1.html","SOP_OG_MiniCombo2.html","SOP_OG_MiniCombo3.html","SOP_OG_MiniCombo4.html"]},
+ {"en":"Platters","hi":"प्लैटर","colour":"yellow","icon":"🍽️",
+  "items":["SOP_OG_Platter1.html","SOP_OG_Platter2.html","SOP_OG_Platter3.html","SOP_OG_Platter4.html"]}
+]}
