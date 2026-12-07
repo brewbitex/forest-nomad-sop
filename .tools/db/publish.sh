@@ -8,8 +8,10 @@ MSG="${1:-Update SOPs from the database}"
 echo "== regenerating from the database =="
 python3 .tools/db/generate.py
 
-if [ -z "$(git status --porcelain -- '*.html')" ]; then
-  echo "nothing changed - the site already matches the database"
+# any change counts, not just the pages: a stylesheet or script edit is a
+# publish too, and the HTML-only check used to swallow those silently
+if [ -z "$(git status --porcelain)" ]; then
+  echo "nothing to publish - no changes in the working tree"
   exit 0
 fi
 
