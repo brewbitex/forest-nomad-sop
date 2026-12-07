@@ -129,23 +129,22 @@
 
 /* --------------------------------------------------------------- phone --- */
 @media (max-width: 680px) {
-  /* chips give up room: compact in the "ALL" view, and a single swipeable
-     row once a group is chosen, so the dishes get the screen */
-  .filters { gap: 6px; }
-  .fchip { height: 32px; font-size: 12px; padding: 0 12px; gap: 6px; }
-  .ficon { font-size: 14px; }
+  /* every group stays on screen and wrapped, never a single scrolling row.
+     Once a group is chosen the chips shrink instead, which buys the room
+     the dishes need without hiding any of them. */
+  .filters { gap: 5px; }
+  .fchip { height: 30px; font-size: 12px; padding: 0 11px; gap: 5px; }
+  .ficon { font-size: 13px; }
 
-  .filters.compact {
-    flex-wrap: nowrap;
-    justify-content: flex-start;
-    overflow-x: auto;
-    overscroll-behavior-x: contain;
-    scrollbar-width: none;
-    -webkit-overflow-scrolling: touch;
-    padding-bottom: 1px;
+  .filters.compact { gap: 4px; }
+  .filters.compact .fchip {
+    height: 25px;
+    font-size: 10.5px;
+    padding: 0 8px;
+    gap: 4px;
+    letter-spacing: 0;
   }
-  .filters.compact::-webkit-scrollbar { display: none; }
-  .filters.compact .fchip { flex: 0 0 auto; height: 30px; }
+  .filters.compact .ficon { font-size: 11px; }
 
   /* the chosen group fills the screen: no scrolling to reach a dish.
      the page needs a definite height here, or the dishes have nothing to

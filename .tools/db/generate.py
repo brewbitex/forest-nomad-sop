@@ -27,7 +27,7 @@ SELECT json_agg(k ORDER BY k.position) FROM (
             SELECT gg.position, gg.name_en, gg.name_hi, gg.colour, gg.icon,
                    (SELECT json_agg(d ORDER BY d.position) FROM (
                       SELECT dd.position, dd.slug, dd.label_en, dd.title_en,
-                             s.steps_en, s.steps_hi, s.version
+                             s.steps_en, s.steps_hi, s.version, s.layout
                       FROM dish dd
                       JOIN sop s ON s.dish_id = dd.id AND s.is_current
                       WHERE dd.group_id = gg.id) d) AS items
@@ -104,6 +104,147 @@ def kitchen_page(k, src):
     return src
 
 
+
+PALETTE_VARS = {
+    "blue":   "--tint:#E4EDF9;--edge:#A9C4EA;--deep:#1F4FA6;--on:#ffffff;--ink:#1F4FA6",
+    "red":    "--tint:#FBE5E8;--edge:#EDA6AF;--deep:#C01B2E;--on:#ffffff;--ink:#C01B2E",
+    "green":  "--tint:#E1F3E7;--edge:#9CD5B0;--deep:#137A3C;--on:#ffffff;--ink:#137A3C",
+    "yellow": "--tint:#FDF4D8;--edge:#F0D78A;--deep:#E8B007;--on:#1c1917;--ink:#7A5C00",
+}
+
+RICH_PAGE = """<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2F3C2C">
+<meta name="description" content="Forest Nomad kitchen SOP - {title}">
+<title>SOP &middot; {title}</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;family=Noto+Sans+Devanagari:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="sop-rich.css">
+</head>
+<body>
+<div class="wrap" style="{vars}" id="app"></div>
+<script>
+var DATA = {data};
+var BACK = "{back}";
+var TITLE = "{title_js}";
+
+function lang() {{
+  try {{ return localStorage.getItem('fn_sop_lang') === 'hi' ? 'hi' : 'en'; }} catch (e) {{ return 'en'; }}
+}}
+function el(tag, cls, text) {{
+  var n = document.createElement(tag);
+  if (cls) n.className = cls;
+  if (text != null) n.textContent = text;
+  return n;
+}}
+function render() {{
+  var L = lang(), d = DATA[L] || DATA.en;
+  var app = document.getElementById('app');
+  app.innerHTML = '';
+
+  var top = el('div', 'topline');
+  var back = el('a', 'back'); back.href = BACK;
+  back.innerHTML = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true">' +
+    '<path d="M20 12H4m0 0 6-6m-6 6 6 6" stroke="currentColor" stroke-width="2.5" ' +
+    'stroke-linecap="round" stroke-linejoin="round"/></svg>BACK';
+  top.appendChild(back);
+  top.appendChild(el('h1', null, TITLE));
+  top.appendChild(el('span', 'badge', d.portion));
+  top.appendChild(el('span', 'badge ghost', d.time));
+  var lb = el('button', 'lang', L === 'hi' ? 'ENGLISH' : '\u0939\u093f\u0902\u0926\u0940');
+  lb.type = 'button';
+  lb.addEventListener('click', function () {{
+    try {{ localStorage.setItem('fn_sop_lang', L === 'hi' ? 'en' : 'hi'); }} catch (e) {{}}
+    render();
+  }});
+  top.appendChild(lb);
+  app.appendChild(top);
+
+  var bar = el('div', 'flagbar');
+  ['#1F4FA6', '#ffffff', '#C01B2E', '#137A3C', '#E8B007'].forEach(function (c) {{
+    var sp = el('span');
+    sp.style.background = c;
+    if (c === '#ffffff') sp.style.boxShadow = 'inset 0 0 0 1px #e7e5e4';
+    bar.appendChild(sp);
+  }});
+  app.appendChild(bar);
+
+  var cols = el('div', 'cols2');
+
+  var mise = el('section', 'mise');
+  mise.appendChild(el('h2', 'sect', d.miseTitle));
+  mise.appendChild(el('p', 'misenote', d.miseNote));
+  var t = el('table', 'mise-t');
+  var thead = el('thead'), hr = el('tr');
+  d.cols.forEach(function (c) {{ hr.appendChild(el('th', null, c)); }});
+  thead.appendChild(hr); t.appendChild(thead);
+  var tb = el('tbody');
+  d.mise.forEach(function (row) {{
+    var tr = el('tr');
+    tr.appendChild(el('td', null, row[0]));
+    tr.appendChild(el('td', 'num', row[1]));
+    tr.appendChild(el('td', 'alt', row[2]));
+    tr.appendChild(el('td', 'eye', row[3]));
+    tb.appendChild(tr);
+  }});
+  t.appendChild(tb); mise.appendChild(t);
+  var kit = el('div', 'kit');
+  d.equipment.forEach(function (k) {{ kit.appendChild(el('span', null, k)); }});
+  mise.appendChild(kit);
+  cols.appendChild(mise);
+
+  var right = el('section');
+  right.appendChild(el('h2', 'sect', d.stepsTitle));
+  var steps = el('div', 'steps');
+  d.steps.forEach(function (s, i) {{
+    var a = el('article', 'rstep');
+    a.appendChild(el('span', 'n', String(i + 1)));
+    var body = el('div');
+    body.appendChild(el('h3', null, s.t));
+    body.appendChild(el('p', null, s.d));
+    var meta = el('div', 'meta');
+    if (s.m) meta.appendChild(el('span', 'tchip', s.m));
+    if (s.c) meta.appendChild(el('span', 'cchip', s.c));
+    body.appendChild(meta);
+    a.appendChild(body);
+    steps.appendChild(a);
+  }});
+  right.appendChild(steps);
+  cols.appendChild(right);
+  app.appendChild(cols);
+
+  var ch = el('div', 'check');
+  ch.appendChild(el('h2', null, d.checkTitle));
+  var ul = el('ul');
+  d.check.forEach(function (c) {{ ul.appendChild(el('li', null, c)); }});
+  ch.appendChild(ul);
+  app.appendChild(ch);
+
+  document.documentElement.lang = L;
+}}
+render();
+</script>
+</body>
+</html>
+"""
+
+
+def rich_page(it, colour, back, title):
+    import json as _json
+    return RICH_PAGE.format(
+        title=H.escape(title, quote=False),
+        title_js=title.replace("\\", "\\\\").replace('"', '\\"'),
+        vars=PALETTE_VARS[colour],
+        back=back,
+        data=_json.dumps(it["layout"], ensure_ascii=False),
+    )
+
+
 def sop_page(it, src):
     src = re.sub(r"<h1>.*?</h1>", "<h1>%s</h1>" % H.escape(it["title_en"], quote=False), src, count=1, flags=re.S)
 
@@ -136,8 +277,11 @@ def main():
         for g in k["groups"]:
             for it in g["items"]:
                 sp = os.path.join(SITE, it["slug"] + ".html")
-                s2 = open(sp).read()
-                n2 = sop_page(it, s2)
+                s2 = open(sp).read() if os.path.exists(sp) else ""
+                if it.get("layout"):
+                    n2 = rich_page(it, g["colour"], k["page"], it["title_en"])
+                else:
+                    n2 = sop_page(it, s2)
                 if n2 != s2:
                     changed.append(it["slug"] + ".html")
                     if not check: open(sp, "w").write(n2)

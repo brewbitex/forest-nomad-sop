@@ -33,6 +33,20 @@ python3 .tools/db/sop.py revert SOP_CF_Americano 2     # bring v2 back as a new 
 A partial unique index (`sop_one_current_per_dish`) makes "exactly one live
 version per dish" a guarantee of the database, not a convention.
 
+## A richer SOP for one dish
+
+A dish can carry a `layout` (jsonb on `sop`): ingredients with three ways to
+measure each one — weighed, by spoon and by eye — plus steps with a time and
+a thing to watch for. `generate.py` renders those pages from `sop-rich.css`
+instead of the plain step list. Arrabbiata Basil Pasta is the first.
+
+```
+python3 -c "import json;print(open('.tools/db/arrabbiata.json').read())"   # the shape
+```
+
+Set one with `set_sop_layout(slug, layout, note)`, which derives the flat
+`steps_en` / `steps_hi` from the layout so the two can never drift apart.
+
 ## Files
 
 | file | what it does |
