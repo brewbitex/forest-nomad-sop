@@ -126,8 +126,9 @@ RICH_PAGE = """<!doctype html>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;family=Noto+Sans+Devanagari:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="sop-rich.css">
 </head>
-<body>
-<div class="wrap" style="{vars}" id="app"></div>
+<body style="{vars}">
+<div class="wrap" id="app"></div>
+<div class="sheet" id="sheet" hidden></div>
 <script>
 var DATA = {data};
 var BACK = "{back}";
@@ -142,6 +143,48 @@ function el(tag, cls, text) {{
   if (text != null) n.textContent = text;
   return n;
 }}
+
+function renderSheet(d) {{
+  var sheet = document.getElementById('sheet');
+  sheet.innerHTML = '';
+  var card = el('div', 'card');
+  card.appendChild(el('h2', null, d.miseTitle));
+  card.appendChild(el('p', 'note', d.miseNote));
+
+  var t = el('table', 'mise-t');
+  var thead = el('thead'), hr = el('tr');
+  d.cols.forEach(function (c) {{ hr.appendChild(el('th', null, c)); }});
+  thead.appendChild(hr); t.appendChild(thead);
+  var tb = el('tbody');
+  d.mise.forEach(function (row) {{
+    var tr = el('tr');
+    tr.appendChild(el('td', null, row[0]));
+    tr.appendChild(el('td', 'num', row[1]));
+    tr.appendChild(el('td', 'alt', row[2]));
+    tr.appendChild(el('td', 'eye', row[3]));
+    tb.appendChild(tr);
+  }});
+  t.appendChild(tb);
+  card.appendChild(t);
+
+  var kit = el('div', 'kit');
+  kit.appendChild(el('b', null, d.equipTitle));
+  d.equipment.forEach(function (k) {{ kit.appendChild(el('span', null, k)); }});
+  card.appendChild(kit);
+
+  var close = el('button', 'close', d.close);
+  close.type = 'button';
+  close.addEventListener('click', hideSheet);
+  card.appendChild(close);
+
+  card.addEventListener('click', function (e) {{ e.stopPropagation(); }});
+  sheet.appendChild(card);
+  sheet.addEventListener('click', hideSheet);
+}}
+function showSheet() {{ document.getElementById('sheet').hidden = false; }}
+function hideSheet() {{ document.getElementById('sheet').hidden = true; }}
+document.addEventListener('keydown', function (e) {{ if (e.key === 'Escape') hideSheet(); }});
+
 function render() {{
   var L = lang(), d = DATA[L] || DATA.en;
   var app = document.getElementById('app');
@@ -156,6 +199,12 @@ function render() {{
   top.appendChild(el('h1', null, TITLE));
   top.appendChild(el('span', 'badge', d.portion));
   top.appendChild(el('span', 'badge ghost', d.time));
+
+  var mb = el('button', 'measure', d.measureLabel);
+  mb.type = 'button';
+  mb.addEventListener('click', showSheet);
+  top.appendChild(mb);
+
   var lb = el('button', 'lang', L === 'hi' ? 'ENGLISH' : '\u0939\u093f\u0902\u0926\u0940');
   lb.type = 'button';
   lb.addEventListener('click', function () {{
@@ -174,57 +223,27 @@ function render() {{
   }});
   app.appendChild(bar);
 
-  var cols = el('div', 'cols2');
-
-  var mise = el('section', 'mise');
-  mise.appendChild(el('h2', 'sect', d.miseTitle));
-  mise.appendChild(el('p', 'misenote', d.miseNote));
-  var t = el('table', 'mise-t');
-  var thead = el('thead'), hr = el('tr');
-  d.cols.forEach(function (c) {{ hr.appendChild(el('th', null, c)); }});
-  thead.appendChild(hr); t.appendChild(thead);
-  var tb = el('tbody');
-  d.mise.forEach(function (row) {{
-    var tr = el('tr');
-    tr.appendChild(el('td', null, row[0]));
-    tr.appendChild(el('td', 'num', row[1]));
-    tr.appendChild(el('td', 'alt', row[2]));
-    tr.appendChild(el('td', 'eye', row[3]));
-    tb.appendChild(tr);
-  }});
-  t.appendChild(tb); mise.appendChild(t);
-  var kit = el('div', 'kit');
-  d.equipment.forEach(function (k) {{ kit.appendChild(el('span', null, k)); }});
-  mise.appendChild(kit);
-  cols.appendChild(mise);
-
-  var right = el('section');
-  right.appendChild(el('h2', 'sect', d.stepsTitle));
-  var steps = el('div', 'steps');
-  d.steps.forEach(function (s, i) {{
-    var a = el('article', 'rstep');
-    a.appendChild(el('span', 'n', String(i + 1)));
+  var m = el('div', 'method');
+  d.method.forEach(function (s, i) {{
+    var row = el('div', 'mstep');
+    row.appendChild(el('span', 'n', String(i + 1)));
     var body = el('div');
-    body.appendChild(el('h3', null, s.t));
     body.appendChild(el('p', null, s.d));
-    var meta = el('div', 'meta');
-    if (s.m) meta.appendChild(el('span', 'tchip', s.m));
-    if (s.c) meta.appendChild(el('span', 'cchip', s.c));
-    body.appendChild(meta);
-    a.appendChild(body);
-    steps.appendChild(a);
+    if (s.crit) body.appendChild(el('span', 'crit', s.crit));
+    row.appendChild(body);
+    m.appendChild(row);
   }});
-  right.appendChild(steps);
-  cols.appendChild(right);
-  app.appendChild(cols);
+  app.appendChild(m);
 
-  var ch = el('div', 'check');
-  ch.appendChild(el('h2', null, d.checkTitle));
-  var ul = el('ul');
-  d.check.forEach(function (c) {{ ul.appendChild(el('li', null, c)); }});
-  ch.appendChild(ul);
-  app.appendChild(ch);
+  var foot = el('div', 'footrow');
+  var w = el('div', 'watch');
+  w.appendChild(el('b', null, d.watchTitle));
+  d.watch.forEach(function (x) {{ w.appendChild(el('span', null, x)); }});
+  foot.appendChild(w);
+  foot.appendChild(el('div', 'pass', d.pass));
+  app.appendChild(foot);
 
+  renderSheet(d);
   document.documentElement.lang = L;
 }}
 render();

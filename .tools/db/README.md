@@ -35,10 +35,13 @@ version per dish" a guarantee of the database, not a convention.
 
 ## A richer SOP for one dish
 
-A dish can carry a `layout` (jsonb on `sop`): ingredients with three ways to
-measure each one — weighed, by spoon and by eye — plus steps with a time and
-a thing to watch for. `generate.py` renders those pages from `sop-rich.css`
-instead of the plain step list. Arrabbiata Basil Pasta is the first.
+A dish can carry a `layout` (jsonb on `sop`) and `generate.py` renders it as
+a line-cook card instead of a plain step list: the method in short imperative
+lines on one screen, the few things that ruin the dish called out in red, a
+non-negotiable strip and the ticket time. The measurements — each ingredient
+weighed, by spoon and by eye — sit behind the Measurements pill, because
+nobody weighs anything while the pan is hot. Arrabbiata Basil Pasta is the
+first; styling is in `sop-rich.css`.
 
 ```
 python3 -c "import json;print(open('.tools/db/arrabbiata.json').read())"   # the shape
