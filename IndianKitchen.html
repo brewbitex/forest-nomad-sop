@@ -94,6 +94,7 @@
 
 </style>
 <link rel="stylesheet" href="responsive.css">
+<link rel="stylesheet" href="filters.css">
 </head>
 <body>
 <div id="app"></div>
@@ -112,10 +113,12 @@
     <span style="background:#1F4FA6"></span><span style="background:#ffffff;box-shadow:inset 0 0 0 1px #e7e5e4"></span><span style="background:#C01B2E"></span><span style="background:#137A3C"></span><span style="background:#E8B007"></span>
   </div>
 
-  <div class="cols">
+  
+  <div class="filters" role="group" aria-label="Filter by group"></div>
+<div class="cols">
 
     <div class="col">
-      <div style="--deep:#C01B2E; --edge:#85121F; --on:#ffffff; --ink:#C01B2E">
+      <div style="--deep:#C01B2E; --edge:#85121F; --on:#ffffff; --ink:#C01B2E" data-icon="🔥">
         <h2 class="grp">{{ g1 }}</h2>
         <a class="item" href="SOP_IK_ChimichurriTikka.html">Chimichurri Tikka</a>
         <a class="item" href="SOP_IK_ThechaTikka.html">Kolhapuri Thecha Tikka</a>
@@ -124,7 +127,7 @@
         <a class="item" href="SOP_IK_ClassicTikka.html">Classic Tandoori Tikka</a>
         <a class="item" href="SOP_IK_MalaiTikka.html">Malai Tikka</a>
       </div>
-      <div style="--deep:#E8B007; --edge:#A37B00; --on:#1c1917; --ink:#7A5C00">
+      <div style="--deep:#E8B007; --edge:#A37B00; --on:#1c1917; --ink:#7A5C00" data-icon="🍲">
         <h2 class="grp">{{ g2 }}</h2>
         <a class="item" href="SOP_IK_Shorba.html">Tomato Garlic Shorba</a>
         <a class="item" href="SOP_IK_Thukpa.html">Himalayan Veg Thukpa</a>
@@ -133,7 +136,7 @@
     </div>
 
     <div class="col">
-      <div style="--deep:#137A3C; --edge:#0C5227; --on:#ffffff; --ink:#137A3C">
+      <div style="--deep:#137A3C; --edge:#0C5227; --on:#ffffff; --ink:#137A3C" data-icon="🍛">
         <h2 class="grp">{{ g3 }}</h2>
         <a class="item" href="SOP_IK_GheeRoast.html">Mangalore Ghee Roast</a>
         <a class="item" href="SOP_IK_PaneerBhurji.html">Amritsari Paneer Bhurji</a>
@@ -144,7 +147,7 @@
         <a class="item" href="SOP_IK_Paneer4.html">Paneer (4 Styles)</a>
         <a class="item" href="SOP_IK_MalaiMethiKofta.html">Malai Methi / Kofta</a>
       </div>
-      <div style="--deep:#1F4FA6; --edge:#143869; --on:#ffffff; --ink:#1F4FA6">
+      <div style="--deep:#1F4FA6; --edge:#143869; --on:#ffffff; --ink:#1F4FA6" data-icon="🍳">
         <h2 class="grp">{{ g4 }}</h2>
         <a class="item" href="SOP_IK_PaneerSlab.html">Tandoori Paneer Slab</a>
         <a class="item" href="SOP_IK_ChimichurriPot.html">Chimichurri Cheese Pot</a>
@@ -153,20 +156,20 @@
     </div>
 
     <div class="col">
-      <div style="--deep:#E8B007; --edge:#A37B00; --on:#1c1917; --ink:#7A5C00">
+      <div style="--deep:#E8B007; --edge:#A37B00; --on:#1c1917; --ink:#7A5C00" data-icon="🥘">
         <h2 class="grp">{{ g5 }}</h2>
         <a class="item" href="SOP_IK_Chainsoo.html">Garhwali Chainsoo</a>
         <a class="item" href="SOP_IK_DalFry.html">Dal Fry</a>
         <a class="item" href="SOP_IK_DalTadka.html">Dal Tadka</a>
         <a class="item" href="SOP_IK_DalMakhani.html">Dal Makhani</a>
       </div>
-      <div style="--deep:#1F4FA6; --edge:#143869; --on:#ffffff; --ink:#1F4FA6">
+      <div style="--deep:#1F4FA6; --edge:#143869; --on:#ffffff; --ink:#1F4FA6" data-icon="🍚">
         <h2 class="grp">{{ g6 }}</h2>
         <a class="item" href="SOP_IK_SteamedRice.html">Steamed Basmati</a>
         <a class="item" href="SOP_IK_JeeraRice.html">Jeera Rice</a>
         <a class="item" href="SOP_IK_VegPulao.html">Nomad Veg Pulao</a>
       </div>
-      <div style="--deep:#137A3C; --edge:#0C5227; --on:#ffffff; --ink:#137A3C">
+      <div style="--deep:#137A3C; --edge:#0C5227; --on:#ffffff; --ink:#137A3C" data-icon="🫓">
         <h2 class="grp">{{ g7 }}</h2>
         <a class="item" href="SOP_IK_MilletRoti.html">Millet Roti</a>
         <a class="item" href="SOP_IK_MultigrainRoti.html">Multigrain Roti</a>
@@ -176,7 +179,7 @@
     </div>
 
     <div class="col">
-      <div style="--deep:#1F4FA6; --edge:#143869; --on:#ffffff; --ink:#1F4FA6">
+      <div style="--deep:#1F4FA6; --edge:#143869; --on:#ffffff; --ink:#1F4FA6" data-icon="🥣">
         <h2 class="grp">{{ g8 }}</h2>
         <a class="item" href="SOP_IK_SannataRaita.html">Marwari Sannata Raita</a>
         <a class="item" href="SOP_IK_PapadChuri.html">Marwari Papad Churi</a>
@@ -186,13 +189,13 @@
         <a class="item" href="SOP_IK_GreenSalad.html">Garden Green Salad</a>
         <a class="item" href="SOP_IK_SalsaPapad.html">Salsa Roasted Papad</a>
       </div>
-      <div style="--deep:#C01B2E; --edge:#85121F; --on:#ffffff; --ink:#C01B2E">
+      <div style="--deep:#C01B2E; --edge:#85121F; --on:#ffffff; --ink:#C01B2E" data-icon="🧈">
         <h2 class="grp">{{ g9 }}</h2>
         <a class="item" href="SOP_IK_AlooPyazParatha.html">Baked Aloo-Pyaz</a>
         <a class="item" href="SOP_IK_HerbedPaneerParatha.html">Baked Herbed Paneer</a>
         <a class="item" href="SOP_IK_ThechaCheeseParatha.html">Baked Thecha Cheese</a>
       </div>
-      <div style="--deep:#E8B007; --edge:#A37B00; --on:#1c1917; --ink:#7A5C00">
+      <div style="--deep:#E8B007; --edge:#A37B00; --on:#1c1917; --ink:#7A5C00" data-icon="🍮">
         <h2 class="grp">{{ g10 }}</h2>
         <a class="item" href="SOP_IK_GajarHalwa.html">Gajar Halwa Sizzler</a>
       </div>
@@ -271,5 +274,6 @@ class Component extends DCLogic {
 })();
 </script>
 
+<script src="filters.js"></script>
 </body>
 </html>

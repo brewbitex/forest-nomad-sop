@@ -1,0 +1,83 @@
+/* ===========================================================================
+   Forest Nomad SOP — group filter bar (kitchen pages only)
+
+   A row of small chips under the flag stripe: ALL first, then one per group,
+   each carrying its own group colour so the bar doubles as the colour key.
+   Picking a group shows only that group, laid out across the full width.
+   Loaded after responsive.css.
+   =========================================================================== */
+
+.filters {
+  flex: 0 0 auto;
+  display: flex;
+  flex-wrap: wrap;          /* spills onto a second line by itself */
+  align-items: center;
+  gap: 4px;
+  /* the tablet's vertical budget is tight: claw back the wrap gap above */
+  margin: -3px 0 -2px;
+}
+
+.fchip {
+  font-family: inherit;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  cursor: pointer;
+  border: none;
+  height: 22px;
+  padding: 0 9px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #44403c;
+  background: #ffffff;
+  box-shadow: 0 1px 2px rgba(28,25,23,.14), 0 0 0 1px rgba(28,25,23,.07);
+  transition: transform 90ms ease, box-shadow 90ms ease,
+              background 90ms ease, color 90ms ease;
+}
+.fchip:focus-visible { outline: 2px solid #1c1917; outline-offset: 2px; }
+
+/* the selected chip takes its group's own colour */
+.fchip.on {
+  color: var(--on, #ffffff);
+  background: var(--deep, #1c1917);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.28), 0 3px 0 var(--edge, #000000);
+  transform: translateY(-1px);
+}
+.fchip.on:active { transform: translateY(2px); box-shadow: inset 0 2px 3px rgba(0,0,0,0.28), 0 0 0 var(--edge, #000); }
+
+.ficon { font-size: 11px; line-height: 1; }
+
+@media (hover: hover) {
+  .fchip:hover { box-shadow: 0 2px 5px rgba(28,25,23,.2), 0 0 0 1px rgba(28,25,23,.09); }
+  .fchip.on:hover { filter: brightness(1.08); background: var(--deep, #1c1917); }
+}
+@media (prefers-reduced-motion: reduce) { .fchip { transition: none; } }
+
+/* ---- one group showing: give it the whole width ------------------------ */
+.cols.filtered { display: block; }
+.cols.filtered > .col { width: 100%; }
+
+/* items flow across the page instead of down one narrow column */
+.cols.filtered .col > div {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  column-gap: 10px;
+  align-content: start;
+}
+.cols.filtered .col > div > .grp { grid-column: 1 / -1; }
+
+/* on a phone there is room to breathe, so the chips match the reference:
+   larger white pills, centred, with a clear lift on the selected one */
+@media (max-width: 680px) {
+  .filters { gap: 8px; justify-content: center; margin: 2px 0 0; }
+  .fchip { font-size: 13px; height: 36px; padding: 0 16px; letter-spacing: .01em;
+           text-transform: none; font-weight: 700; gap: 7px;
+           box-shadow: 0 2px 6px rgba(28,25,23,.16), 0 0 0 1px rgba(28,25,23,.05); }
+  .fchip.on { box-shadow: 0 3px 10px rgba(28,25,23,.26), inset 0 1px 0 rgba(255,255,255,.28); transform: none; }
+  .ficon { font-size: 15px; }
+  .cols.filtered .col > div { grid-template-columns: 1fr; }
+}

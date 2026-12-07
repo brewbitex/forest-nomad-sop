@@ -97,6 +97,7 @@
 
 </style>
 <link rel="stylesheet" href="responsive.css">
+<link rel="stylesheet" href="filters.css">
 </head>
 <body>
 <div id="app"></div>
@@ -115,10 +116,12 @@
     <span style="background:#1F4FA6"></span><span style="background:#ffffff;box-shadow:inset 0 0 0 1px #e7e5e4"></span><span style="background:#C01B2E"></span><span style="background:#137A3C"></span><span style="background:#E8B007"></span>
   </div>
 
-  <div class="cols">
+  
+  <div class="filters" role="group" aria-label="Filter by group"></div>
+<div class="cols">
 
     <div class="col">
-      <div style="--deep:#C01B2E; --edge:#85121F; --on:#ffffff; --ink:#C01B2E">
+      <div style="--deep:#C01B2E; --edge:#85121F; --on:#ffffff; --ink:#C01B2E" data-icon="☕">
         <h2 class="grp">{{ g1 }}</h2>
         <a class="item" href="SOP_CF_CafeLatte.html">Cafe Latte</a>
         <a class="item" href="SOP_CF_VanillaLatte.html">Vanilla Latte</a>
@@ -130,7 +133,7 @@
         <a class="item" href="SOP_CF_HazelnutCortado.html">Hazelnut Cortado</a>
         <a class="item" href="SOP_CF_Affogato.html">Affogato</a>
       </div>
-      <div style="--deep:#E8B007; --edge:#A37B00; --on:#1c1917; --ink:#7A5C00">
+      <div style="--deep:#E8B007; --edge:#A37B00; --on:#1c1917; --ink:#7A5C00" data-icon="🍫">
         <h2 class="grp">{{ g2 }}</h2>
         <a class="item" href="SOP_CF_HotChocClassic.html">Classic</a>
         <a class="item" href="SOP_CF_HotChocDark.html">Dark 65%</a>
@@ -139,7 +142,7 @@
     </div>
 
     <div class="col">
-      <div style="--deep:#1F4FA6; --edge:#143869; --on:#ffffff; --ink:#1F4FA6">
+      <div style="--deep:#1F4FA6; --edge:#143869; --on:#ffffff; --ink:#1F4FA6" data-icon="🧊">
         <h2 class="grp">{{ g3 }}</h2>
         <a class="item" href="SOP_CF_ColdBrewClassic.html">Classic Cold Brew</a>
         <a class="item" href="SOP_CF_SweetCreamColdBrew.html">Sweet Cream</a>
@@ -154,7 +157,7 @@
     </div>
 
     <div class="col">
-      <div style="--deep:#1F4FA6; --edge:#143869; --on:#ffffff; --ink:#1F4FA6">
+      <div style="--deep:#1F4FA6; --edge:#143869; --on:#ffffff; --ink:#1F4FA6" data-icon="🥤">
         <h2 class="grp">{{ g4 }}</h2>
         <a class="item" href="SOP_CF_SaltedCaramelIced.html">Salted Caramel</a>
         <a class="item" href="SOP_CF_BrownButterIced.html">Brown Butter</a>
@@ -163,7 +166,7 @@
         <a class="item" href="SOP_CF_HazelnutIced.html">Hazelnut</a>
         <a class="item" href="SOP_CF_ClassicIced.html">Classic</a>
       </div>
-      <div style="--deep:#137A3C; --edge:#0C5227; --on:#ffffff; --ink:#137A3C">
+      <div style="--deep:#137A3C; --edge:#0C5227; --on:#ffffff; --ink:#137A3C" data-icon="🍵">
         <h2 class="grp">{{ g5 }}</h2>
         <a class="item" href="SOP_CF_BlueberryMatcha.html">Blueberry</a>
         <a class="item" href="SOP_CF_StrawberryMatcha.html">Strawberry</a>
@@ -175,7 +178,7 @@
     </div>
 
     <div class="col">
-      <div style="--deep:#E8B007; --edge:#A37B00; --on:#1c1917; --ink:#7A5C00">
+      <div style="--deep:#E8B007; --edge:#A37B00; --on:#1c1917; --ink:#7A5C00" data-icon="🧋">
         <h2 class="grp">{{ g6 }}</h2>
         <a class="item" href="SOP_CF_FrappeClassic.html">Classic</a>
         <a class="item" href="SOP_CF_FrappeIrish.html">Irish Cream</a>
@@ -185,7 +188,7 @@
         <a class="item" href="SOP_CF_FrappeDoubleChoc.html">Double Choc Chip</a>
         <a class="item" href="SOP_CF_FrappeCaramel.html">Caramel</a>
       </div>
-      <div style="--deep:#137A3C; --edge:#0C5227; --on:#ffffff; --ink:#137A3C">
+      <div style="--deep:#137A3C; --edge:#0C5227; --on:#ffffff; --ink:#137A3C" data-icon="🫖">
         <h2 class="grp">{{ g7 }}</h2>
         <a class="item" href="SOP_CF_KadakChai.html">Kadak Chai</a>
         <a class="item" href="SOP_CF_LemonHoneyGinger.html">Lemon Honey Ginger</a>
@@ -197,7 +200,7 @@
     </div>
 
     <div class="col">
-      <div style="--deep:#C01B2E; --edge:#85121F; --on:#ffffff; --ink:#C01B2E">
+      <div style="--deep:#C01B2E; --edge:#85121F; --on:#ffffff; --ink:#C01B2E" data-icon="🥛">
         <h2 class="grp">{{ g8 }}</h2>
         <a class="item" href="SOP_CF_VanillaShake.html">Vanilla Shake</a>
         <a class="item" href="SOP_CF_HazelnutShake.html">Hazelnut Choc Shake</a>
@@ -212,7 +215,7 @@
     </div>
 
     <div class="col">
-      <div style="--deep:#E8B007; --edge:#A37B00; --on:#1c1917; --ink:#7A5C00">
+      <div style="--deep:#E8B007; --edge:#A37B00; --on:#1c1917; --ink:#7A5C00" data-icon="🥪">
         <h2 class="grp">{{ g9 }}</h2>
         <a class="item" href="SOP_CF_BombayVegCheese.html">Bombay Veg Cheese</a>
         <a class="item" href="SOP_CF_GarlicChutneyCheese.html">Garlic Chutney Cheese</a>
@@ -229,7 +232,7 @@
     </div>
 
     <div class="col">
-      <div style="--deep:#C01B2E; --edge:#85121F; --on:#ffffff; --ink:#C01B2E">
+      <div style="--deep:#C01B2E; --edge:#85121F; --on:#ffffff; --ink:#C01B2E" data-icon="🍕">
         <h2 class="grp">{{ g10 }}</h2>
         <a class="item" href="SOP_CF_MargheritaClassic.html">Margherita Classic</a>
         <a class="item" href="SOP_CF_MargheritaThin.html">Margherita Thin</a>
@@ -238,7 +241,7 @@
         <a class="item" href="SOP_CF_PestoPaneerClassic.html">Pesto Paneer Classic</a>
         <a class="item" href="SOP_CF_PestoPaneerThin.html">Pesto Paneer Thin</a>
       </div>
-      <div style="--deep:#1F4FA6; --edge:#143869; --on:#ffffff; --ink:#1F4FA6">
+      <div style="--deep:#1F4FA6; --edge:#143869; --on:#ffffff; --ink:#1F4FA6" data-icon="🍝">
         <h2 class="grp">{{ g11 }}</h2>
         <a class="item" href="SOP_CF_Arrabbiata.html">Arrabbiata Basil</a>
         <a class="item" href="SOP_CF_Alfredo.html">Alfredo Cream</a>
@@ -251,7 +254,7 @@
     </div>
 
     <div class="col">
-      <div style="--deep:#137A3C; --edge:#0C5227; --on:#ffffff; --ink:#137A3C">
+      <div style="--deep:#137A3C; --edge:#0C5227; --on:#ffffff; --ink:#137A3C" data-icon="🥗">
         <h2 class="grp">{{ g12 }}</h2>
         <a class="item" href="SOP_CF_ProteinBowl.html">Nomad High-Protein</a>
         <a class="item" href="SOP_CF_TandooriPaneerSalad.html">Tandoori Paneer</a>
@@ -342,5 +345,6 @@ class Component extends DCLogic {
 })();
 </script>
 
+<script src="filters.js"></script>
 </body>
 </html>

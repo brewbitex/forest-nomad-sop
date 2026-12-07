@@ -94,6 +94,7 @@
 
 </style>
 <link rel="stylesheet" href="responsive.css">
+<link rel="stylesheet" href="filters.css">
 </head>
 <body>
 <div id="app"></div>
@@ -112,10 +113,12 @@
     <span style="background:#1F4FA6"></span><span style="background:#ffffff;box-shadow:inset 0 0 0 1px #e7e5e4"></span><span style="background:#C01B2E"></span><span style="background:#137A3C"></span><span style="background:#E8B007"></span>
   </div>
 
-  <div class="cols">
+  
+  <div class="filters" role="group" aria-label="Filter by group"></div>
+<div class="cols">
 
     <div class="col">
-      <div style="--deep:#E8B007; --edge:#A37B00; --on:#1c1917; --ink:#7A5C00">
+      <div style="--deep:#E8B007; --edge:#A37B00; --on:#1c1917; --ink:#7A5C00" data-icon="🥞">
         <h2 class="grp">{{ g1 }}</h2>
         <a class="item" href="SOP_SI_BenneMasala.html">Benne Masala</a>
         <a class="item" href="SOP_SI_BennePlain.html">Benne Plain</a>
@@ -127,26 +130,26 @@
         <a class="item" href="SOP_SI_ThechaCheese.html">Thecha Cheese</a>
         <a class="item" href="SOP_SI_KidsChocHazelnut.html">Kids' Choc Hazelnut</a>
       </div>
-      <div style="--deep:#C01B2E; --edge:#85121F; --on:#ffffff; --ink:#C01B2E">
+      <div style="--deep:#C01B2E; --edge:#85121F; --on:#ffffff; --ink:#C01B2E" data-icon="🍩">
         <h2 class="grp">{{ g2 }}</h2>
         <a class="item" href="SOP_SI_MeduVada.html">Medu Vada</a>
       </div>
     </div>
 
     <div class="col">
-      <div style="--deep:#1F4FA6; --edge:#143869; --on:#ffffff; --ink:#1F4FA6">
+      <div style="--deep:#1F4FA6; --edge:#143869; --on:#ffffff; --ink:#1F4FA6" data-icon="🍘">
         <h2 class="grp">{{ g3 }}</h2>
         <a class="item" href="SOP_SI_SteamedIdli.html">Steamed Idli</a>
         <a class="item" href="SOP_SI_GheeThatte.html">Ghee Thatte Idli</a>
         <a class="item" href="SOP_SI_GheePodiThatte.html">Ghee Podi Thatte</a>
         <a class="item" href="SOP_SI_IdliVadaPlate.html">Idli Vada Plate</a>
       </div>
-      <div style="--deep:#137A3C; --edge:#0C5227; --on:#ffffff; --ink:#137A3C">
+      <div style="--deep:#137A3C; --edge:#0C5227; --on:#ffffff; --ink:#137A3C" data-icon="🫓">
         <h2 class="grp">{{ g4 }}</h2>
         <a class="item" href="SOP_SI_MixedVegUttapam.html">Mixed Veg</a>
         <a class="item" href="SOP_SI_OnionTomatoUttapam.html">Onion Tomato</a>
       </div>
-      <div style="--deep:#C01B2E; --edge:#85121F; --on:#ffffff; --ink:#C01B2E">
+      <div style="--deep:#C01B2E; --edge:#85121F; --on:#ffffff; --ink:#C01B2E" data-icon="☕">
         <h2 class="grp">{{ g5 }}</h2>
         <a class="item" href="SOP_SI_FilterCoffee.html">Filter Coffee</a>
         <a class="item" href="SOP_SI_BunMaska.html">Bun Maska &amp; Badam Milk</a>
@@ -220,5 +223,6 @@ class Component extends DCLogic {
 })();
 </script>
 
+<script src="filters.js"></script>
 </body>
 </html>
